@@ -1,0 +1,21 @@
+{
+  "name": "sqe-inventree-team",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Independent team verification for the InvenTree Sales Orders workflows",
+  "scripts": {
+    "test": "playwright test --config playwright.config.ts",
+    "test:list": "playwright test --config playwright.config.ts --list",
+    "a11y": "node scripts/accessibility.mjs",
+    "prepare:accounts": "node scripts/prepare.mjs",
+    "build:recipe": "node scripts/build-image.mjs",
+    "versions": "node scripts/versions.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.1",
+    "@axe-core/playwright": "4.11.0",
+    "lighthouse": "13.0.1",
+    "yarn": "1.22.22"
+  }
+}

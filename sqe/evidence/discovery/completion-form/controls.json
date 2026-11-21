@@ -1,0 +1,352 @@
+[
+  {
+    "tag": "BUTTON",
+    "role": null,
+    "type": "button",
+    "aria": "navigation-menu",
+    "title": null,
+    "text": "",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "A",
+    "role": "tab",
+    "type": "button",
+    "aria": null,
+    "title": null,
+    "text": "Dashboard",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "A",
+    "role": "tab",
+    "type": "button",
+    "aria": null,
+    "title": null,
+    "text": "Parts",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "A",
+    "role": "tab",
+    "type": "button",
+    "aria": null,
+    "title": null,
+    "text": "Stock",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "A",
+    "role": "tab",
+    "type": "button",
+    "aria": null,
+    "title": null,
+    "text": "Sales",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "BUTTON",
+    "role": null,
+    "type": "button",
+    "aria": "open-search",
+    "title": null,
+    "text": "",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "BUTTON",
+    "role": null,
+    "type": "button",
+    "aria": "open-spotlight",
+    "title": null,
+    "text": "",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "BUTTON",
+    "role": null,
+    "type": "button",
+    "aria": "barcode-scan-button-any",
+    "title": null,
+    "text": "",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "BUTTON",
+    "role": null,
+    "type": "button",
+    "aria": "open-notifications",
+    "title": null,
+    "text": "",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "BUTTON",
+    "role": null,
+    "type": "button",
+    "aria": null,
+    "title": null,
+    "text": "sqe_operator",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "A",
+    "role": null,
+    "type": null,
+    "aria": "breadcrumb-0-sales",
+    "title": null,
+    "text": "Sales",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "A",
+    "role": null,
+    "type": null,
+    "aria": "breadcrumb-1-sqe-57fb9a7bb270c1793e61f8c1",
+    "title": null,
+    "text": "SQE-57fb9a7bb270c1793e61f8c1",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "BUTTON",
+    "role": null,
+    "type": "button",
+    "aria": null,
+    "title": null,
+    "text": "Send Shipment",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "BUTTON",
+    "role": null,
+    "type": "button",
+    "aria": "action-menu-barcode-actions",
+    "title": null,
+    "text": "",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "BUTTON",
+    "role": null,
+    "type": "button",
+    "aria": "action-menu-printing-actions",
+    "title": null,
+    "text": "",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "BUTTON",
+    "role": null,
+    "type": "button",
+    "aria": "action-menu-shipment-actions",
+    "title": null,
+    "text": "",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "A",
+    "role": "tab",
+    "type": "button",
+    "aria": null,
+    "title": null,
+    "text": "Shipment Details",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "A",
+    "role": "tab",
+    "type": "button",
+    "aria": null,
+    "title": null,
+    "text": "Allocated Stock",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "A",
+    "role": "tab",
+    "type": "button",
+    "aria": null,
+    "title": null,
+    "text": "Parameters",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "A",
+    "role": "tab",
+    "type": "button",
+    "aria": null,
+    "title": null,
+    "text": "Attachments",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "A",
+    "role": "tab",
+    "type": "button",
+    "aria": null,
+    "title": null,
+    "text": "Notes",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "BUTTON",
+    "role": null,
+    "type": "button",
+    "aria": null,
+    "title": null,
+    "text": "",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "A",
+    "role": null,
+    "type": null,
+    "aria": null,
+    "title": null,
+    "text": "SQE-57fb9a7bb270c1793e61f8c1",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "A",
+    "role": null,
+    "type": null,
+    "aria": null,
+    "title": null,
+    "text": "SQE-57fb9a7bb270c1793e61f8c1",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "BUTTON",
+    "role": null,
+    "type": "button",
+    "aria": null,
+    "title": null,
+    "text": "",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "BUTTON",
+    "role": null,
+    "type": "button",
+    "aria": null,
+    "title": null,
+    "text": "",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "BUTTON",
+    "role": null,
+    "type": "button",
+    "aria": null,
+    "title": null,
+    "text": "",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "INPUT",
+    "role": null,
+    "type": null,
+    "aria": "date-field-shipment_date",
+    "title": null,
+    "text": "",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "BUTTON",
+    "role": null,
+    "type": "button",
+    "aria": null,
+    "title": null,
+    "text": "",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "INPUT",
+    "role": null,
+    "type": "hidden",
+    "aria": null,
+    "title": null,
+    "text": "",
+    "disabled": false,
+    "visible": false
+  },
+  {
+    "tag": "INPUT",
+    "role": null,
+    "type": "string",
+    "aria": "text-field-tracking_number",
+    "title": null,
+    "text": "",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "INPUT",
+    "role": null,
+    "type": "string",
+    "aria": "text-field-invoice_number",
+    "title": null,
+    "text": "",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "INPUT",
+    "role": null,
+    "type": "url",
+    "aria": "text-field-link",
+    "title": null,
+    "text": "",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "BUTTON",
+    "role": null,
+    "type": "button",
+    "aria": null,
+    "title": null,
+    "text": "Cancel",
+    "disabled": false,
+    "visible": true
+  },
+  {
+    "tag": "BUTTON",
+    "role": null,
+    "type": "button",
+    "aria": null,
+    "title": null,
+    "text": "Submit",
+    "disabled": false,
+    "visible": true
+  }
+]

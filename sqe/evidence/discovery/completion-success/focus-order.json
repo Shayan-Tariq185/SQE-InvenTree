@@ -1,0 +1,56 @@
+[
+  {
+    "tag": "INPUT",
+    "aria": "date-field-shipment_date",
+    "text": "",
+    "type": null
+  },
+  {
+    "tag": "BUTTON",
+    "aria": null,
+    "text": "",
+    "type": "button"
+  },
+  {
+    "tag": "INPUT",
+    "aria": "text-field-tracking_number",
+    "text": "",
+    "type": "string"
+  },
+  {
+    "tag": "INPUT",
+    "aria": "text-field-invoice_number",
+    "text": "",
+    "type": "string"
+  },
+  {
+    "tag": "INPUT",
+    "aria": "text-field-link",
+    "text": "",
+    "type": "url"
+  },
+  {
+    "tag": "BUTTON",
+    "aria": null,
+    "text": "Cancel",
+    "type": "button"
+  },
+  {
+    "tag": "BUTTON",
+    "aria": null,
+    "text": "Submit",
+    "type": "button"
+  },
+  {
+    "tag": "BUTTON",
+    "aria": null,
+    "text": "",
+    "type": "button"
+  },
+  {
+    "tag": "INPUT",
+    "aria": "date-field-shipment_date",
+    "text": "",
+    "type": null
+  }
+]

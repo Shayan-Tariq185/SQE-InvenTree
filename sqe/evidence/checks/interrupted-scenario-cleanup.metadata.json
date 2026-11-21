@@ -1,0 +1,12 @@
+{
+  "command": "node",
+  "args": [
+    "-e",
+    "import('./shared/environment.mjs').then(({scenario})=>{const r=scenario('cleanup','SQE-a7a31a44671019994476a887');console.log(JSON.stringify(r,null,2));if(r.remaining!==0)process.exitCode=1;})"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-21T12:09:26.848Z",
+  "finished": "2026-11-21T12:09:36.825Z",
+  "exitCode": 0,
+  "signal": null
+}

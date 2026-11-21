@@ -1,0 +1,96 @@
+SQE browser evidence: C:\Users\PC\Desktop\5th Semester\Software Quality Engineering\Project\SQE-InvenTree\sqe\evidence\browser\passive-02
+
+Running 13 tests using 1 worker
+
+SQE browser evidence: C:\Users\PC\Desktop\5th Semester\Software Quality Engineering\Project\SQE-InvenTree\sqe\evidence\browser\passive-02
+  ok  1 [chromium] › tests\member3\access.spec.ts:8:3 › Read-only reviewer › AC03: reviewer allocation is denied by the server with no persisted change (2.0m)
+  ok  2 [chromium] › tests\member3\access.spec.ts:24:3 › Read-only reviewer › AC04: reviewer completion is denied even when all business preconditions hold (1.9m)
+  ok  3 [chromium] › tests\member3\access.spec.ts:39:3 › Read-only reviewer › AC05 and AC06: reviewer can read the order and shipment through the browser (2.1m)
+  x   4 [chromium] › tests\member3\allocation.spec.ts:4:1 › UC-M3-01-M main: allocate four units to the pending shipment [AC01] (1.6m)
+SQE browser evidence: C:\Users\PC\Desktop\5th Semester\Software Quality Engineering\Project\SQE-InvenTree\sqe\evidence\browser\passive-02
+  x   5 [chromium] › tests\member3\allocation.spec.ts:10:1 › UC-M3-01-A1 alternative: reserve only two of the four required units (1.6m)
+SQE browser evidence: C:\Users\PC\Desktop\5th Semester\Software Quality Engineering\Project\SQE-InvenTree\sqe\evidence\browser\passive-02
+  ok  6 [chromium] › tests\member3\allocation.spec.ts:17:3 › Available stock boundary › UC-M3-01-A2 alternative: allocate exactly all ten available units (1.8m)
+  ok  7 [chromium] › tests\member3\allocation.spec.ts:23:1 › UC-M3-01-E1 exception: zero quantity is explained and does not reserve stock (2.2m)
+  ok  8 [chromium] › tests\member3\allocation.spec.ts:37:1 › UC-M3-01-E2 exception and correction: eleven is rejected, four succeeds (2.6m)
+  ok  9 [chromium] › tests\member3\completion.spec.ts:5:1 › UC-M3-02-M main: complete the same browser allocation using the keyboard [AC02] (2.3m)
+  ok 10 [chromium] › tests\member3\completion.spec.ts:29:1 › UC-M3-02-A1 alternative: persist tracking and invoice metadata (2.0m)
+  ok 11 [chromium] › tests\member3\completion.spec.ts:44:3 › Full stock completion › UC-M3-02-A2 alternative: ship all ten units without creating a remainder (1.9m)
+  ok 12 [chromium] › tests\member3\completion.spec.ts:55:1 › UC-M3-02-E1 exception: an empty shipment cannot be completed (1.9m)
+  ok 13 [chromium] › tests\member3\completion.spec.ts:65:3 › Checking requirement › UC-M3-02-E2 exception and correction: check the shipment before sending (3.4m)
+
+
+  1) [chromium] › tests\member3\allocation.spec.ts:4:1 › UC-M3-01-M main: allocate four units to the pending shipment [AC01] 
+
+    Error: expect(locator).toBeFocused() failed
+
+    Locator: getByRole('dialog').getByRole('switch', { name: 'Keep form open', exact: true })
+    Expected: focused
+    Timeout: 15000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeFocused" with timeout 15000ms
+      - waiting for getByRole('dialog').getByRole('switch', { name: 'Keep form open', exact: true })
+
+
+       at ..\shared\workflows.ts:56
+
+      54 |     await expect(dialog.getByLabel('related-field-shipment', { exact: true })).toBeFocused();
+      55 |     await page.keyboard.press('Tab');
+    > 56 |     await expect(dialog.getByRole('switch', { name: 'Keep form open', exact: true })).toBeFocused();
+         |                                                                                       ^
+      57 |     await page.keyboard.press('Tab');
+      58 |     await expect(dialog.getByRole('button', { name: 'Cancel', exact: true })).toBeFocused();
+      59 |     await page.keyboard.press('Tab');
+        at allocate (C:\Users\PC\Desktop\5th Semester\Software Quality Engineering\Project\SQE-InvenTree\sqe\shared\workflows.ts:56:87)
+        at C:\Users\PC\Desktop\5th Semester\Software Quality Engineering\Project\SQE-InvenTree\sqe\tests\member3\allocation.spec.ts:5:3
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence\browser\passive-02\artifacts\member3-allocation-UC-M3-0-cdda1--the-pending-shipment-AC01--chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence\browser\passive-02\artifacts\member3-allocation-UC-M3-0-cdda1--the-pending-shipment-AC01--chromium\error-context.md
+
+  2) [chromium] › tests\member3\allocation.spec.ts:10:1 › UC-M3-01-A1 alternative: reserve only two of the four required units 
+
+    Error: expect(locator).toHaveValue(expected) failed
+
+    Locator:  getByRole('dialog').getByLabel('number-field-quantity', { exact: true })
+    Expected: "2"
+    Received: "4"
+    Timeout:  15000ms
+
+    Call log:
+      - Expect "toHaveValue" with timeout 15000ms
+      - waiting for getByRole('dialog').getByLabel('number-field-quantity', { exact: true })
+        33 × locator resolved to <input value="4" type="text" inputmode="decimal" data-variant="default" id="mantine-xgjy67et3" aria-label="number-field-quantity" class="m_8fb7ebe7 mantine-Input-input mantine-NumberInput-input"/>
+           - unexpected value "4"
+
+
+       at ..\shared\workflows.ts:34
+
+      32 |   // This controlled numeric component preserves multi-digit values with normal key events.
+      33 |   await page.keyboard.type(String(quantity), { delay: 100 });
+    > 34 |   await expect(input).toHaveValue(String(quantity));
+         |                       ^
+      35 | }
+      36 |
+      37 | export async function allocate(page: Page, data: Scenario, quantity = data.required, keyboard = false) {
+        at setAllocationQuantity (C:\Users\PC\Desktop\5th Semester\Software Quality Engineering\Project\SQE-InvenTree\sqe\shared\workflows.ts:34:23)
+        at allocate (C:\Users\PC\Desktop\5th Semester\Software Quality Engineering\Project\SQE-InvenTree\sqe\shared\workflows.ts:63:5)
+        at C:\Users\PC\Desktop\5th Semester\Software Quality Engineering\Project\SQE-InvenTree\sqe\tests\member3\allocation.spec.ts:11:3
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence\browser\passive-02\artifacts\member3-allocation-UC-M3-0-cfa97--of-the-four-required-units-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence\browser\passive-02\artifacts\member3-allocation-UC-M3-0-cfa97--of-the-four-required-units-chromium\error-context.md
+
+  Slow test file: [chromium] › tests\member3\completion.spec.ts (11.4m)
+  Slow test file: [chromium] › tests\member3\access.spec.ts (6.0m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  2 failed
+    [chromium] › tests\member3\allocation.spec.ts:4:1 › UC-M3-01-M main: allocate four units to the pending shipment [AC01] 
+    [chromium] › tests\member3\allocation.spec.ts:10:1 › UC-M3-01-A1 alternative: reserve only two of the four required units 
+  11 passed (27.3m)

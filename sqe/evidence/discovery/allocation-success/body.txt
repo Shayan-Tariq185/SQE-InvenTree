@@ -1,0 +1,103 @@
+Dashboard
+Parts
+Stock
+Sales
+
+sqe_operator
+
+Sales
+
+Sales Order: SQE-57fb9a7bb270c1793e61f8c1
+
+SQE-57fb9a7bb270c1793e61f8c1
+
+PENDING
+Issue Order
+Order Details
+Line Items
+Shipments
+Allocated Stock
+Parameters
+Attachments
+Notes
+
+Line Items
+
+Line Items
+
+	
+Line Item
+	
+Part
+	
+IPN
+	
+Description
+	
+Reference
+	
+Quantity
+	
+Sale Price
+	
+Total Price
+	
+Target Date
+	
+Available Stock
+	
+Allocated
+	
+Shipped
+	
+Notes
+	
+
+
+		
+SQE-57fb9a7bb270c1793e61f8c1
+		
+Synthetic SQE part
+		4			-	
+
+6
+
+	
+
+4 / 4
+
+	
+
+0 / 4
+
+		
+1 - 1 / 1
+Records per page
+25
+1
+No records found
+
+Extra Line Items
+
+	
+Line Item
+	
+Reference
+	
+Description
+	
+Quantity
+	
+Unit Price
+	
+Total Price
+	
+Note
+	
+
+
+No records found
+Success
+Stock items allocated
+
+Allocate Stock

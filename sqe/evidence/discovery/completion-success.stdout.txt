@@ -1,0 +1,18 @@
+{
+  "data": {
+    "customer": 1,
+    "initial_stock": 10,
+    "line": 1,
+    "location": 1,
+    "name": "SQE-57fb9a7bb270c1793e61f8c1",
+    "order": 1,
+    "part": 1,
+    "required": 4,
+    "shipment": 1,
+    "stock": 1
+  },
+  "url": "http://localhost:5173/web/sales/shipment/1/detail",
+  "errors": [],
+  "visibleControlCount": 25,
+  "output": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\evidence\\discovery\\completion-success"
+}

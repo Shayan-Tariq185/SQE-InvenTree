@@ -1,0 +1,16 @@
+{
+  "command": "node",
+  "args": [
+    ".runtime/npm-cache/_npx/db52655fa99ef31e/node_modules/@biomejs/biome/bin/biome",
+    "format",
+    "--write",
+    "../src/frontend/src/components/images/ApiImage.tsx",
+    "../src/frontend/src/components/details/DetailsImage.tsx",
+    "../src/frontend/src/pages/sales/SalesOrderShipmentDetailsPanel.tsx"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-21T10:29:51.793Z",
+  "finished": "2026-11-21T10:29:52.034Z",
+  "exitCode": 0,
+  "signal": null
+}

@@ -1,0 +1,11 @@
+{
+  "command": "node",
+  "args": [
+    "scripts/probe-allocation-input.mjs"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-21T10:23:12.376Z",
+  "finished": "2026-11-21T10:24:13.633Z",
+  "exitCode": 0,
+  "signal": null
+}

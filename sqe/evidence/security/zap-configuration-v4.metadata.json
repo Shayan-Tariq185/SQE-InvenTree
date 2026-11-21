@@ -1,0 +1,12 @@
+{
+  "command": "node",
+  "args": [
+    "scripts/zap-api.mjs",
+    "configure"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-21T09:52:25.663Z",
+  "finished": "2026-11-21T09:52:25.809Z",
+  "exitCode": 0,
+  "signal": null
+}

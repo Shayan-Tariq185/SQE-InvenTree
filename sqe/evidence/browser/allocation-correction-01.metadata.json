@@ -1,0 +1,14 @@
+{
+  "command": "node",
+  "args": [
+    "scripts/run-browser.mjs",
+    "allocation-correction-01",
+    "--grep",
+    "UC-M3-01|UC-M3-02-M"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-21T11:58:11.150Z",
+  "finished": "2026-11-21T12:07:36.458Z",
+  "exitCode": 0,
+  "signal": null
+}

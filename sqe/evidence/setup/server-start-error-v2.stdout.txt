@@ -1,0 +1,8 @@
+server-1  | Traceback (most recent call last):
+server-1  |   File "/home/inventree/sqe/scripts/server.py", line 16, in <module>
+server-1  |     shutil.copyfile(root / 'src/backend/InvenTree/InvenTree/config_template.yaml', config)
+server-1  |     ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+server-1  |   File "/usr/local/lib/python3.14/shutil.py", line 313, in copyfile
+server-1  |     with open(src, 'rb') as fsrc:
+server-1  |          ~~~~^^^^^^^^^^^
+server-1  | FileNotFoundError: [Errno 2] No such file or directory: '/home/inventree/src/backend/InvenTree/InvenTree/config_template.yaml'

@@ -1,0 +1,10 @@
+file:///C:/Users/PC/Desktop/5th%20Semester/Software%20Quality%20Engineering/Project/SQE-InvenTree/sqe/scripts/zap-api.mjs:10
+  if (!response.ok || data.code) throw new Error(`ZAP ${component}/${name}: ${JSON.stringify(data)}`);
+                                       ^
+
+Error: ZAP network/httpProxyExclusions: {"code":"bad_view","message":"Bad View"}
+    at zap (file:///C:/Users/PC/Desktop/5th%20Semester/Software%20Quality%20Engineering/Project/SQE-InvenTree/sqe/scripts/zap-api.mjs:10:40)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///C:/Users/PC/Desktop/5th%20Semester/Software%20Quality%20Engineering/Project/SQE-InvenTree/sqe/scripts/zap-api.mjs:27:25
+
+Node.js v26.13.1

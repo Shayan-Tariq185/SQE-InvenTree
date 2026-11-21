@@ -1,0 +1,17 @@
+SQE browser evidence: C:\Users\PC\Desktop\5th Semester\Software Quality Engineering\Project\SQE-InvenTree\sqe\evidence\browser\passive-01
+
+Running 13 tests using 1 worker
+
+SQE browser evidence: C:\Users\PC\Desktop\5th Semester\Software Quality Engineering\Project\SQE-InvenTree\sqe\evidence\browser\passive-01
+  ok  1 [chromium] › tests\member3\access.spec.ts:8:3 › Read-only reviewer › AC03: reviewer allocation is denied by the server with no persisted change (1.3m)
+  ok  2 [chromium] › tests\member3\access.spec.ts:24:3 › Read-only reviewer › AC04: reviewer completion is denied even when all business preconditions hold (1.6m)
+  ok  3 [chromium] › tests\member3\access.spec.ts:39:3 › Read-only reviewer › AC05 and AC06: reviewer can read the order and shipment through the browser (1.7m)
+  x   4 [chromium] › tests\member3\allocation.spec.ts:4:1 › UC-M3-01-M main: allocate four units to the pending shipment [AC01] (3.0m)
+SQE browser evidence: C:\Users\PC\Desktop\5th Semester\Software Quality Engineering\Project\SQE-InvenTree\sqe\evidence\browser\passive-01
+  ok  5 [chromium] › tests\member3\allocation.spec.ts:10:1 › UC-M3-01-A1 alternative: reserve only two of the four required units (1.4m)
+  x   6 [chromium] › tests\member3\allocation.spec.ts:17:3 › Available stock boundary › UC-M3-01-A2 alternative: allocate exactly all ten available units (3.0m)
+SQE browser evidence: C:\Users\PC\Desktop\5th Semester\Software Quality Engineering\Project\SQE-InvenTree\sqe\evidence\browser\passive-01
+  x   7 [chromium] › tests\member3\allocation.spec.ts:23:1 › UC-M3-01-E1 exception: zero quantity is explained and does not reserve stock (3.0m)
+SQE browser evidence: C:\Users\PC\Desktop\5th Semester\Software Quality Engineering\Project\SQE-InvenTree\sqe\evidence\browser\passive-01
+  x   8 [chromium] › tests\member3\allocation.spec.ts:37:1 › UC-M3-01-E2 exception and correction: eleven is rejected, four succeeds (1.8m)
+SQE browser evidence: C:\Users\PC\Desktop\5th Semester\Software Quality Engineering\Project\SQE-InvenTree\sqe\evidence\browser\passive-01

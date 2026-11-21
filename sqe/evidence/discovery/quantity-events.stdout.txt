@@ -1,0 +1,149 @@
+[
+  {
+    "mode": "keyboard",
+    "requested": "2",
+    "immediate": "2",
+    "events": [
+      {
+        "event": "focusin",
+        "value": "4"
+      },
+      {
+        "event": "keydown",
+        "key": "Control",
+        "value": "4"
+      },
+      {
+        "event": "keydown",
+        "key": "A",
+        "value": "4"
+      },
+      {
+        "event": "keydown",
+        "key": "2",
+        "value": "4"
+      },
+      {
+        "event": "input",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "afterBlur": "2"
+  },
+  {
+    "mode": "fill",
+    "requested": "2",
+    "immediate": "2",
+    "events": [
+      {
+        "event": "change",
+        "value": "2"
+      },
+      {
+        "event": "focusout",
+        "value": "2"
+      },
+      {
+        "event": "keydown",
+        "key": "Tab",
+        "value": "2"
+      },
+      {
+        "event": "focusin",
+        "value": "2"
+      },
+      {
+        "event": "input",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "afterBlur": "2"
+  },
+  {
+    "mode": "sequential",
+    "requested": "11",
+    "immediate": "11",
+    "events": [
+      {
+        "event": "focusout",
+        "value": "2"
+      },
+      {
+        "event": "keydown",
+        "key": "Tab",
+        "value": "2"
+      },
+      {
+        "event": "focusin",
+        "value": "2"
+      },
+      {
+        "event": "keydown",
+        "key": "Control",
+        "value": "2"
+      },
+      {
+        "event": "keydown",
+        "key": "A",
+        "value": "2"
+      },
+      {
+        "event": "keydown",
+        "key": "1",
+        "value": "2"
+      },
+      {
+        "event": "input",
+        "value": "1"
+      },
+      {
+        "event": "keydown",
+        "key": "1",
+        "value": "1"
+      },
+      {
+        "event": "input",
+        "value": "11"
+      }
+    ]
+  },
+  {
+    "afterBlur": "11"
+  },
+  {
+    "mode": "fill",
+    "requested": "0",
+    "immediate": "0",
+    "events": [
+      {
+        "event": "change",
+        "value": "11"
+      },
+      {
+        "event": "focusout",
+        "value": "11"
+      },
+      {
+        "event": "keydown",
+        "key": "Tab",
+        "value": "11"
+      },
+      {
+        "event": "focusin",
+        "value": "11"
+      },
+      {
+        "event": "input",
+        "value": "0"
+      }
+    ]
+  },
+  {
+    "afterBlur": "0"
+  }
+]
+Scoped cleanup: { name: 'SQE-d8c1510954a91a8da5da6f36', remaining: 0 }

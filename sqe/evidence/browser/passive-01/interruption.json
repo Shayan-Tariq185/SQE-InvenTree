@@ -1,0 +1,6 @@
+{
+  "recorded": "2026-11-21T10:11:18.987Z",
+  "exitCode": 1,
+  "interrupted": true,
+  "reason": "Stopped diagnostic run after repeated page-setup failures and excessive passive scanning of Vite modules. Last emitted cases: 4 passed, 4 failed; remaining 5 not verified. Raw terminal output and failure artifacts retained."
+}

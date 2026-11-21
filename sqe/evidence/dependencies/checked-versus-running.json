@@ -1,0 +1,11 @@
+{
+  "auditedEntries": 177,
+  "runningPackages": 178,
+  "differences": [],
+  "extraRuntimePackages": [
+    {
+      "name": "pip",
+      "version": "26.2.2"
+    }
+  ]
+}

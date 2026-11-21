@@ -1,0 +1,36 @@
+{
+  "allocations": [],
+  "lines": [
+    {
+      "pk": 2,
+      "quantity": "4.00000",
+      "shipped": "0.00000"
+    }
+  ],
+  "orders": [
+    {
+      "pk": 2,
+      "reference": "SQE-7213fd213c132bcfe5d45dec",
+      "status": 10
+    }
+  ],
+  "shipments": [
+    {
+      "checked_by_id": 2,
+      "invoice_number": "",
+      "pk": 2,
+      "shipment_date": null,
+      "tracking_number": ""
+    }
+  ],
+  "stock": [
+    {
+      "customer_id": null,
+      "location_id": 2,
+      "parent_id": null,
+      "pk": 3,
+      "quantity": "10.00000",
+      "sales_order_id": null
+    }
+  ]
+}

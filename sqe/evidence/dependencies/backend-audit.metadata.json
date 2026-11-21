@@ -1,0 +1,20 @@
+{
+  "command": "docker",
+  "args": [
+    "run",
+    "--rm",
+    "--entrypoint",
+    "/bin/bash",
+    "-v",
+    "C:/Users/PC/Desktop/5th Semester/Software Quality Engineering/Project/SQE-InvenTree:/repo:ro",
+    "-v",
+    "C:/Users/PC/Desktop/5th Semester/Software Quality Engineering/Project/SQE-InvenTree/sqe/evidence/dependencies/backend:/evidence",
+    "sqe-inventree:baseline",
+    "/repo/sqe/scripts/audit-backend.sh"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-21T08:04:45.097Z",
+  "finished": "2026-11-21T08:06:14.926Z",
+  "exitCode": 1,
+  "signal": null
+}

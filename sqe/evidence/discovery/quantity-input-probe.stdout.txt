@@ -1,0 +1,19 @@
+[
+  {
+    "mode": "fill",
+    "immediate": "4"
+  },
+  {
+    "mode": "fill",
+    "afterOneSecond": "4"
+  },
+  {
+    "mode": "keyboard",
+    "immediate": "11"
+  },
+  {
+    "mode": "keyboard",
+    "afterOneSecond": "11"
+  }
+]
+Owned scenario cleanup: { name: 'SQE-e12740fd7b14a5eb9bdd6ccc', remaining: 0 }

@@ -1,0 +1,13 @@
+{
+  "command": "node",
+  "args": [
+    "scripts/discover.mjs",
+    "completion-form",
+    "complete-form"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-21T08:06:42.986Z",
+  "finished": "2026-11-21T08:07:06.919Z",
+  "exitCode": 0,
+  "signal": null
+}

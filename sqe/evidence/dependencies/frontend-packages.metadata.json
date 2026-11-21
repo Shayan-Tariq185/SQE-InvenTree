@@ -1,0 +1,15 @@
+{
+  "command": "node",
+  "args": [
+    "node_modules/yarn/bin/yarn.js",
+    "--cwd",
+    "../src/frontend",
+    "list",
+    "--json"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-21T07:47:32.939Z",
+  "finished": "2026-11-21T07:47:33.815Z",
+  "exitCode": 0,
+  "signal": null
+}

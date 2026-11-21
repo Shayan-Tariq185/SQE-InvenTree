@@ -1,0 +1,953 @@
+{
+  "generated": "2026-11-21T12:08:07.259Z",
+  "method": "Latest execution per unique project and test title, using runs in the explicit supplied order. This is a consolidated result across runs, not a claim that a failed full run passed.",
+  "runs": [
+    {
+      "run": "passive-02",
+      "basisStarted": "2026-11-21T10:30:08.086Z",
+      "execution": {
+        "finished": "2026-11-21T10:57:29.821Z",
+        "exitCode": 1,
+        "signal": null
+      },
+      "stats": {
+        "startTime": "2026-11-21T10:30:08.930Z",
+        "duration": 1640576.4610000001,
+        "expected": 11,
+        "skipped": 0,
+        "unexpected": 2,
+        "flaky": 0
+      },
+      "passed": 11,
+      "total": 13
+    },
+    {
+      "run": "allocation-correction-01",
+      "basisStarted": "2026-11-21T11:58:11.276Z",
+      "execution": {
+        "finished": "2026-11-21T12:07:36.446Z",
+        "exitCode": 0,
+        "signal": null
+      },
+      "stats": {
+        "startTime": "2026-11-21T11:58:12.133Z",
+        "duration": 564176.6540000001,
+        "expected": 6,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "passed": 6,
+      "total": 6
+    }
+  ],
+  "total": 13,
+  "passed": 13,
+  "failedOrUnverified": 0,
+  "workflowCases": 10,
+  "reviewerCases": 3,
+  "allCleanupVerified": true,
+  "allActorsNonStaff": true,
+  "cases": [
+    {
+      "title": "AC03: reviewer allocation is denied by the server with no persisted change",
+      "file": "member3/access.spec.ts",
+      "line": 8,
+      "run": "passive-02",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "durationMs": 117116,
+      "role": {
+        "role": "reviewer",
+        "username": "sqe_reviewer",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "scenario": {
+        "customer": 22,
+        "initial_stock": 10,
+        "line": 22,
+        "location": 22,
+        "name": "SQE-566293e8835e77e3e2ce9aca",
+        "order": 22,
+        "part": 22,
+        "required": 4,
+        "shipment": 22,
+        "stock": 26
+      },
+      "cleanup": {
+        "name": "SQE-566293e8835e77e3e2ce9aca",
+        "remaining": 0
+      },
+      "attachmentNames": [
+        "verified-test-role",
+        "synthetic-record-ids",
+        "access-decision",
+        "access-denied-screen",
+        "access-denied-persisted-state",
+        "persisted-state-before-cleanup",
+        "cleanup-result",
+        "final-visible-screen"
+      ],
+      "errors": [],
+      "report": "../../browser/passive-02/html/index.html"
+    },
+    {
+      "title": "AC04: reviewer completion is denied even when all business preconditions hold",
+      "file": "member3/access.spec.ts",
+      "line": 24,
+      "run": "passive-02",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "durationMs": 113972,
+      "role": {
+        "role": "reviewer",
+        "username": "sqe_reviewer",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "scenario": {
+        "customer": 23,
+        "initial_stock": 10,
+        "line": 23,
+        "location": 23,
+        "name": "SQE-b6ee86cba9096fc1d6c4317b",
+        "order": 23,
+        "part": 23,
+        "required": 4,
+        "shipment": 23,
+        "stock": 27
+      },
+      "cleanup": {
+        "name": "SQE-b6ee86cba9096fc1d6c4317b",
+        "remaining": 0
+      },
+      "attachmentNames": [
+        "verified-test-role",
+        "synthetic-record-ids",
+        "access-decision",
+        "access-denied-screen",
+        "access-denied-persisted-state",
+        "persisted-state-before-cleanup",
+        "cleanup-result",
+        "final-visible-screen"
+      ],
+      "errors": [],
+      "report": "../../browser/passive-02/html/index.html"
+    },
+    {
+      "title": "AC05 and AC06: reviewer can read the order and shipment through the browser",
+      "file": "member3/access.spec.ts",
+      "line": 39,
+      "run": "passive-02",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "durationMs": 127188,
+      "role": {
+        "role": "reviewer",
+        "username": "sqe_reviewer",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "scenario": {
+        "customer": 24,
+        "initial_stock": 10,
+        "line": 24,
+        "location": 24,
+        "name": "SQE-1b892c31977f6e3d58d9a68a",
+        "order": 24,
+        "part": 24,
+        "required": 4,
+        "shipment": 24,
+        "stock": 28
+      },
+      "cleanup": {
+        "name": "SQE-1b892c31977f6e3d58d9a68a",
+        "remaining": 0
+      },
+      "attachmentNames": [
+        "verified-test-role",
+        "synthetic-record-ids",
+        "AC05-visible-screen",
+        "AC06-visible-screen",
+        "access-decisions",
+        "persisted-state-before-cleanup",
+        "cleanup-result",
+        "final-visible-screen"
+      ],
+      "errors": [],
+      "report": "../../browser/passive-02/html/index.html"
+    },
+    {
+      "title": "UC-M3-01-M main: allocate four units to the pending shipment [AC01]",
+      "file": "member3/allocation.spec.ts",
+      "line": 4,
+      "run": "allocation-correction-01",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "durationMs": 99028,
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "scenario": {
+        "customer": 37,
+        "initial_stock": 10,
+        "line": 37,
+        "location": 37,
+        "name": "SQE-f3933890a996d70054864cdc",
+        "order": 37,
+        "part": 37,
+        "required": 4,
+        "shipment": 37,
+        "stock": 44
+      },
+      "cleanup": {
+        "name": "SQE-f3933890a996d70054864cdc",
+        "remaining": 0
+      },
+      "attachmentNames": [
+        "verified-test-role",
+        "synthetic-record-ids",
+        "keyboard-order",
+        "allocation-screen",
+        "allocation-persisted-state",
+        "persisted-state-before-cleanup",
+        "cleanup-result",
+        "final-visible-screen"
+      ],
+      "errors": [],
+      "report": "../../browser/allocation-correction-01/html/index.html"
+    },
+    {
+      "title": "UC-M3-01-A1 alternative: reserve only two of the four required units",
+      "file": "member3/allocation.spec.ts",
+      "line": 10,
+      "run": "allocation-correction-01",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "durationMs": 101351,
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "scenario": {
+        "customer": 38,
+        "initial_stock": 10,
+        "line": 38,
+        "location": 38,
+        "name": "SQE-cf4975854da0d5b01c75b976",
+        "order": 38,
+        "part": 38,
+        "required": 4,
+        "shipment": 38,
+        "stock": 45
+      },
+      "cleanup": {
+        "name": "SQE-cf4975854da0d5b01c75b976",
+        "remaining": 0
+      },
+      "attachmentNames": [
+        "verified-test-role",
+        "synthetic-record-ids",
+        "allocation-screen",
+        "allocation-persisted-state",
+        "persisted-state-before-cleanup",
+        "cleanup-result",
+        "final-visible-screen"
+      ],
+      "errors": [],
+      "report": "../../browser/allocation-correction-01/html/index.html"
+    },
+    {
+      "title": "UC-M3-01-E1 exception: zero quantity is explained and does not reserve stock",
+      "file": "member3/allocation.spec.ts",
+      "line": 23,
+      "run": "allocation-correction-01",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "durationMs": 105561,
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "scenario": {
+        "customer": 40,
+        "initial_stock": 10,
+        "line": 40,
+        "location": 40,
+        "name": "SQE-4246f5bf5266d6b4125187c3",
+        "order": 40,
+        "part": 40,
+        "required": 4,
+        "shipment": 40,
+        "stock": 47
+      },
+      "cleanup": {
+        "name": "SQE-4246f5bf5266d6b4125187c3",
+        "remaining": 0
+      },
+      "attachmentNames": [
+        "verified-test-role",
+        "synthetic-record-ids",
+        "zero-rejected-screen",
+        "zero-rejected-persisted-state",
+        "persisted-state-before-cleanup",
+        "cleanup-result",
+        "final-visible-screen"
+      ],
+      "errors": [],
+      "report": "../../browser/allocation-correction-01/html/index.html"
+    },
+    {
+      "title": "UC-M3-01-E2 exception and correction: eleven is rejected, four succeeds",
+      "file": "member3/allocation.spec.ts",
+      "line": 37,
+      "run": "allocation-correction-01",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "durationMs": 88346,
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "scenario": {
+        "customer": 41,
+        "initial_stock": 10,
+        "line": 41,
+        "location": 41,
+        "name": "SQE-bbabd4d2dfff6de666ce5d6a",
+        "order": 41,
+        "part": 41,
+        "required": 4,
+        "shipment": 41,
+        "stock": 48
+      },
+      "cleanup": {
+        "name": "SQE-bbabd4d2dfff6de666ce5d6a",
+        "remaining": 0
+      },
+      "attachmentNames": [
+        "verified-test-role",
+        "synthetic-record-ids",
+        "overstock-rejected-screen",
+        "overstock-rejected-persisted-state",
+        "allocation-screen",
+        "allocation-persisted-state",
+        "persisted-state-before-cleanup",
+        "cleanup-result",
+        "final-visible-screen"
+      ],
+      "errors": [],
+      "report": "../../browser/allocation-correction-01/html/index.html"
+    },
+    {
+      "title": "UC-M3-01-A2 alternative: allocate exactly all ten available units",
+      "file": "member3/allocation.spec.ts",
+      "line": 17,
+      "run": "allocation-correction-01",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "durationMs": 90969,
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "scenario": {
+        "customer": 39,
+        "initial_stock": 10,
+        "line": 39,
+        "location": 39,
+        "name": "SQE-beccc4ba41509b624efb7708",
+        "order": 39,
+        "part": 39,
+        "required": 10,
+        "shipment": 39,
+        "stock": 46
+      },
+      "cleanup": {
+        "name": "SQE-beccc4ba41509b624efb7708",
+        "remaining": 0
+      },
+      "attachmentNames": [
+        "verified-test-role",
+        "synthetic-record-ids",
+        "allocation-screen",
+        "allocation-persisted-state",
+        "persisted-state-before-cleanup",
+        "cleanup-result",
+        "final-visible-screen"
+      ],
+      "errors": [],
+      "report": "../../browser/allocation-correction-01/html/index.html"
+    },
+    {
+      "title": "UC-M3-02-M main: complete the same browser allocation using the keyboard [AC02]",
+      "file": "member3/completion.spec.ts",
+      "line": 5,
+      "run": "allocation-correction-01",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "durationMs": 76837,
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "scenario": {
+        "customer": 42,
+        "initial_stock": 10,
+        "line": 42,
+        "location": 42,
+        "name": "SQE-68f3b4cb203385d45030c316",
+        "order": 42,
+        "part": 42,
+        "required": 4,
+        "shipment": 42,
+        "stock": 49
+      },
+      "cleanup": {
+        "name": "SQE-68f3b4cb203385d45030c316",
+        "remaining": 0
+      },
+      "attachmentNames": [
+        "verified-test-role",
+        "synthetic-record-ids",
+        "keyboard-order",
+        "completion-screen",
+        "completion-persisted-state",
+        "persisted-state-before-cleanup",
+        "cleanup-result",
+        "final-visible-screen"
+      ],
+      "errors": [],
+      "report": "../../browser/allocation-correction-01/html/index.html"
+    },
+    {
+      "title": "UC-M3-02-A1 alternative: persist tracking and invoice metadata",
+      "file": "member3/completion.spec.ts",
+      "line": 29,
+      "run": "passive-02",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "durationMs": 117488,
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "scenario": {
+        "customer": 33,
+        "initial_stock": 10,
+        "line": 33,
+        "location": 33,
+        "name": "SQE-014f40351503803c006f6082",
+        "order": 33,
+        "part": 33,
+        "required": 4,
+        "shipment": 33,
+        "stock": 38
+      },
+      "cleanup": {
+        "name": "SQE-014f40351503803c006f6082",
+        "remaining": 0
+      },
+      "attachmentNames": [
+        "verified-test-role",
+        "synthetic-record-ids",
+        "completion-screen",
+        "completion-persisted-state",
+        "persisted-state-before-cleanup",
+        "cleanup-result",
+        "final-visible-screen"
+      ],
+      "errors": [],
+      "report": "../../browser/passive-02/html/index.html"
+    },
+    {
+      "title": "UC-M3-02-E1 exception: an empty shipment cannot be completed",
+      "file": "member3/completion.spec.ts",
+      "line": 55,
+      "run": "passive-02",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "durationMs": 113892,
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "scenario": {
+        "customer": 35,
+        "initial_stock": 10,
+        "line": 35,
+        "location": 35,
+        "name": "SQE-286dc5221c3506a2b43998ce",
+        "order": 35,
+        "part": 35,
+        "required": 4,
+        "shipment": 35,
+        "stock": 41
+      },
+      "cleanup": {
+        "name": "SQE-286dc5221c3506a2b43998ce",
+        "remaining": 0
+      },
+      "attachmentNames": [
+        "verified-test-role",
+        "synthetic-record-ids",
+        "empty-rejected-screen",
+        "empty-rejected-persisted-state",
+        "persisted-state-before-cleanup",
+        "cleanup-result",
+        "final-visible-screen"
+      ],
+      "errors": [],
+      "report": "../../browser/passive-02/html/index.html"
+    },
+    {
+      "title": "UC-M3-02-A2 alternative: ship all ten units without creating a remainder",
+      "file": "member3/completion.spec.ts",
+      "line": 44,
+      "run": "passive-02",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "durationMs": 113731,
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "scenario": {
+        "customer": 34,
+        "initial_stock": 10,
+        "line": 34,
+        "location": 34,
+        "name": "SQE-401f3316e3e7ca407bfde7ed",
+        "order": 34,
+        "part": 34,
+        "required": 10,
+        "shipment": 34,
+        "stock": 40
+      },
+      "cleanup": {
+        "name": "SQE-401f3316e3e7ca407bfde7ed",
+        "remaining": 0
+      },
+      "attachmentNames": [
+        "verified-test-role",
+        "synthetic-record-ids",
+        "completion-screen",
+        "completion-persisted-state",
+        "persisted-state-before-cleanup",
+        "cleanup-result",
+        "final-visible-screen"
+      ],
+      "errors": [],
+      "report": "../../browser/passive-02/html/index.html"
+    },
+    {
+      "title": "UC-M3-02-E2 exception and correction: check the shipment before sending",
+      "file": "member3/completion.spec.ts",
+      "line": 65,
+      "run": "passive-02",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "durationMs": 203428,
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "scenario": {
+        "customer": 36,
+        "initial_stock": 10,
+        "line": 36,
+        "location": 36,
+        "name": "SQE-52a3be5acb72dd513d92f707",
+        "order": 36,
+        "part": 36,
+        "required": 4,
+        "shipment": 36,
+        "stock": 42
+      },
+      "cleanup": {
+        "name": "SQE-52a3be5acb72dd513d92f707",
+        "remaining": 0
+      },
+      "attachmentNames": [
+        "verified-test-role",
+        "synthetic-record-ids",
+        "unchecked-rejected-screen",
+        "unchecked-rejected-persisted-state",
+        "completion-screen",
+        "completion-persisted-state",
+        "persisted-state-before-cleanup",
+        "cleanup-result",
+        "final-visible-screen"
+      ],
+      "errors": [],
+      "report": "../../browser/passive-02/html/index.html"
+    }
+  ]
+}

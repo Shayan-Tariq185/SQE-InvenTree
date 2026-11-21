@@ -1,0 +1,4 @@
+NAME                   IMAGE                                                                     COMMAND                  SERVICE   CREATED          STATUS                    PORTS
+sqe-member3-db-1       postgres:17                                                               "docker-entrypoint.s…"   db        17 minutes ago   Up 17 minutes (healthy)   5432/tcp
+sqe-member3-server-1   sha256:9f7e10310c45a7cdb7b6fe9877199dc2c66fbf8218ed459b306f5fdf988b5b46   "python sqe/scripts/…"   server    5 minutes ago    Up 4 minutes (healthy)    127.0.0.1:8000->8000/tcp
+sqe-member3-worker-1   sha256:9f7e10310c45a7cdb7b6fe9877199dc2c66fbf8218ed459b306f5fdf988b5b46   "invoke worker"          worker    5 minutes ago    Up 41 seconds             8000/tcp

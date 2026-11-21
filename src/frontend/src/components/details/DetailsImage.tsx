@@ -40,6 +40,7 @@ import { ApiImage } from '../images/ApiImage';
 export type DetailImageProps = {
   appRole?: UserRoles;
   src: string;
+  alt?: string;
   thumbnail?: string;
   apiPath: string;
   refresh?: () => void;
@@ -430,7 +431,14 @@ export function DetailsImage(props: Readonly<DetailImageProps>) {
   const expandImage = (event: any) => {
     cancelEvent(event);
     modals.open({
-      children: <ApiImage src={img} thumbnail={props.thumbnail} mah='85vh' />,
+      children: (
+        <ApiImage
+          src={img}
+          alt={props.alt}
+          thumbnail={props.thumbnail}
+          mah='85vh'
+        />
+      ),
       size: '90vw',
       withCloseButton: false
     });
@@ -449,6 +457,7 @@ export function DetailsImage(props: Readonly<DetailImageProps>) {
           <>
             <ApiImage
               src={img}
+              alt={props.alt}
               thumbnail={props.thumbnail}
               mah={IMAGE_DIMENSION}
               maw={IMAGE_DIMENSION}

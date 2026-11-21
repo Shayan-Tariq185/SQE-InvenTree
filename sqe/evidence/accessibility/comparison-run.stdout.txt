@@ -1,0 +1,52 @@
+{
+  "allocation": {
+    "counts": {
+      "before": 11,
+      "after": 11,
+      "overlapBefore": 6,
+      "overlapAfter": 6
+    },
+    "resolved": [],
+    "new": [],
+    "scores": {
+      "accessibility": {
+        "before": 0.78,
+        "after": 0.78
+      },
+      "best-practices": {
+        "before": 1,
+        "after": 1
+      },
+      "seo": {
+        "before": 0.83,
+        "after": 0.83
+      }
+    }
+  },
+  "completion": {
+    "counts": {
+      "before": 10,
+      "after": 9,
+      "overlapBefore": 5,
+      "overlapAfter": 4
+    },
+    "resolved": [
+      "image-alt"
+    ],
+    "new": [],
+    "scores": {
+      "accessibility": {
+        "before": 0.78,
+        "after": 0.84
+      },
+      "best-practices": {
+        "before": 1,
+        "after": 1
+      },
+      "seo": {
+        "before": 0.75,
+        "after": 0.83
+      }
+    }
+  }
+}
