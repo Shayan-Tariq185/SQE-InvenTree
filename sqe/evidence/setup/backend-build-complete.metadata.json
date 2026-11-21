@@ -1,0 +1,20 @@
+{
+  "command": "docker",
+  "args": [
+    "build",
+    "--progress",
+    "plain",
+    "--target",
+    "sqe_backend",
+    "--tag",
+    "sqe-inventree:baseline",
+    "--file",
+    ".runtime/Dockerfile.backend",
+    ".."
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-21T07:56:14.083Z",
+  "finished": "2026-11-21T07:56:24.727Z",
+  "exitCode": 0,
+  "signal": null
+}

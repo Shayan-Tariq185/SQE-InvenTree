@@ -1,0 +1,14 @@
+{
+  "command": "node",
+  "args": [
+    "scripts/summarize-browser.mjs",
+    "member3-final",
+    "passive-02",
+    "allocation-correction-01"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-21T12:08:07.172Z",
+  "finished": "2026-11-21T12:08:07.282Z",
+  "exitCode": 0,
+  "signal": null
+}

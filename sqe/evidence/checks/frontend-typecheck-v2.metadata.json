@@ -1,0 +1,14 @@
+{
+  "command": "node",
+  "args": [
+    "../src/frontend/node_modules/typescript/bin/tsc",
+    "-p",
+    "../src/frontend/tsconfig.json",
+    "--noEmit"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-21T09:50:03.673Z",
+  "finished": "2026-11-21T09:50:21.721Z",
+  "exitCode": 0,
+  "signal": null
+}

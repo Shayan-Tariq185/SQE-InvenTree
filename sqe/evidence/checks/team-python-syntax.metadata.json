@@ -1,0 +1,19 @@
+{
+  "command": "docker",
+  "args": [
+    "compose",
+    "-f",
+    "compose.yml",
+    "exec",
+    "-T",
+    "server",
+    "python",
+    "-c",
+    "import ast,pathlib; files=list(pathlib.Path('sqe/scripts').glob('*.py')); [ast.parse(p.read_text(), filename=str(p)) for p in files]; print(str(len(files))+' team Python modules parse successfully')"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-21T12:08:17.230Z",
+  "finished": "2026-11-21T12:08:17.499Z",
+  "exitCode": 0,
+  "signal": null
+}

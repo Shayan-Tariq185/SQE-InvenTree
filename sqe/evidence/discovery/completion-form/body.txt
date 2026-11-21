@@ -1,0 +1,96 @@
+Dashboard
+Parts
+Stock
+Sales
+
+sqe_operator
+
+Sales
+
+>
+
+SQE-57fb9a7bb270c1793e61f8c1
+
+Sales Order Shipment: S1
+
+Sales Order: SQE-57fb9a7bb270c1793e61f8c1
+
+PENDING
+CHECKED
+Send Shipment
+Shipment Details
+Allocated Stock
+Parameters
+Attachments
+Notes
+
+Shipment Details
+
+Sales Order
+
+	
+
+SQE-57fb9a7bb270c1793e61f8c1
+
+	
+
+
+Customer
+
+	
+
+SQE-57fb9a7bb270c1793e61f8c1
+
+	
+
+Shipment Reference
+
+	
+
+S1
+
+	
+
+
+
+Tracking Number
+
+	
+---
+	
+
+
+Invoice Number
+
+	
+---
+	
+
+Shipping Address
+
+	
+
+Not specified
+
+	
+
+Allocated Items
+
+	
+
+1
+
+	
+
+
+Checked By
+
+	
+
+sqe_operator
+
+	
+Logged In
+Successfully logged in
+
+Complete Shipment

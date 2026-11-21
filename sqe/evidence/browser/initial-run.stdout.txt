@@ -1,0 +1,78 @@
+SQE browser evidence: C:\Users\PC\Desktop\5th Semester\Software Quality Engineering\Project\SQE-InvenTree\sqe\evidence\browser\2026-11-21T08-14-54-024Z
+
+Running 10 tests using 1 worker
+
+SQE browser evidence: C:\Users\PC\Desktop\5th Semester\Software Quality Engineering\Project\SQE-InvenTree\sqe\evidence\browser\2026-11-21T08-14-54-380Z
+  ok  1 [chromium] › tests\member3\allocation.spec.ts:4:1 › UC-M3-01-M main: allocate four units to the pending shipment [AC01] (51.1s)
+  ok  2 [chromium] › tests\member3\allocation.spec.ts:9:1 › UC-M3-01-A1 alternative: reserve only two of the four required units (53.5s)
+  ok  3 [chromium] › tests\member3\allocation.spec.ts:16:3 › Available stock boundary › UC-M3-01-A2 alternative: allocate exactly all ten available units (52.0s)
+  ok  4 [chromium] › tests\member3\allocation.spec.ts:22:1 › UC-M3-01-E1 exception: zero quantity is explained and does not reserve stock (1.1m)
+  x   5 [chromium] › tests\member3\allocation.spec.ts:31:1 › UC-M3-01-E2 exception and correction: eleven is rejected, four succeeds (1.4m)
+SQE browser evidence: C:\Users\PC\Desktop\5th Semester\Software Quality Engineering\Project\SQE-InvenTree\sqe\evidence\browser\2026-11-21T08-20-00-214Z
+  ok  6 [chromium] › tests\member3\completion.spec.ts:5:1 › UC-M3-02-M main: complete the same browser allocation using the keyboard [AC02] (1.3m)
+  ok  7 [chromium] › tests\member3\completion.spec.ts:29:1 › UC-M3-02-A1 alternative: persist tracking and invoice metadata (1.1m)
+  ok  8 [chromium] › tests\member3\completion.spec.ts:44:3 › Full stock completion › UC-M3-02-A2 alternative: ship all ten units without creating a remainder (1.0m)
+  ok  9 [chromium] › tests\member3\completion.spec.ts:55:1 › UC-M3-02-E1 exception: an empty shipment cannot be completed (1.0m)
+  x  10 [chromium] › tests\member3\completion.spec.ts:65:3 › Checking requirement › UC-M3-02-E2 exception and correction: check the shipment before sending (2.3m)
+
+
+  1) [chromium] › tests\member3\allocation.spec.ts:31:1 › UC-M3-01-E2 exception and correction: eleven is rejected, four succeeds 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('dialog').getByText(/Available quantity \(10\) exceeded/).first()
+    Expected: visible
+    Timeout: 15000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 15000ms
+      - waiting for getByRole('dialog').getByText(/Available quantity \(10\) exceeded/).first()
+
+
+      34 |   await dialog.getByLabel('number-field-quantity', { exact: true }).fill('11');
+      35 |   await dialog.getByRole('button', { name: 'Submit', exact: true }).click();
+    > 36 |   await expect(dialog.getByText(/Available quantity \(10\) exceeded/).first()).toBeVisible();
+         |                                                                                ^
+      37 |   expect(await evidence(page, info, 'overstock-rejected', caseData)).toEqual(before);
+      38 |   await dialog.getByLabel('number-field-quantity', { exact: true }).fill('4');
+      39 |   await dialog.getByRole('button', { name: 'Submit', exact: true }).click();
+        at C:\Users\PC\Desktop\5th Semester\Software Quality Engineering\Project\SQE-InvenTree\sqe\tests\member3\allocation.spec.ts:36:80
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence\browser\2026-11-21T08-14-54-380Z\artifacts\member3-allocation-UC-M3-0-3bebd-n-is-rejected-four-succeeds-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence\browser\2026-11-21T08-14-54-380Z\artifacts\member3-allocation-UC-M3-0-3bebd-n-is-rejected-four-succeeds-chromium\error-context.md
+
+  2) [chromium] › tests\member3\completion.spec.ts:65:3 › Checking requirement › UC-M3-02-E2 exception and correction: check the shipment before sending 
+
+    Test timeout of 120000ms exceeded.
+
+    Error: locator.click: Test timeout of 120000ms exceeded.
+    Call log:
+      - waiting for getByRole('menuitem', { name: /^Check$/ })
+
+
+      72 |     await dialog.getByRole('button', { name: 'Cancel', exact: true }).click();
+      73 |     await page.getByRole('button', { name: 'action-menu-shipment-actions', exact: true }).click();
+    > 74 |     await page.getByRole('menuitem', { name: /^Check$/ }).click();
+         |                                                           ^
+      75 |     await page.getByRole('dialog').getByRole('button', { name: 'Submit', exact: true }).click();
+      76 |     await expect(page.getByText('Shipment marked as checked', { exact: true })).toBeVisible();
+      77 |     const checked = snapshot(caseData);
+        at C:\Users\PC\Desktop\5th Semester\Software Quality Engineering\Project\SQE-InvenTree\sqe\tests\member3\completion.spec.ts:74:59
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence\browser\2026-11-21T08-20-00-214Z\artifacts\member3-completion-Checkin-f577b-the-shipment-before-sending-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence\browser\2026-11-21T08-20-00-214Z\artifacts\member3-completion-Checkin-f577b-the-shipment-before-sending-chromium\error-context.md
+
+  Slow test file: [chromium] › tests\member3\completion.spec.ts (6.8m)
+  Slow test file: [chromium] › tests\member3\allocation.spec.ts (5.1m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  2 failed
+    [chromium] › tests\member3\allocation.spec.ts:31:1 › UC-M3-01-E2 exception and correction: eleven is rejected, four succeeds 
+    [chromium] › tests\member3\completion.spec.ts:65:3 › Checking requirement › UC-M3-02-E2 exception and correction: check the shipment before sending 
+  8 passed (11.9m)

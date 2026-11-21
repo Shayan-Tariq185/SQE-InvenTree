@@ -1,0 +1,8 @@
+file:///C:/Users/PC/Desktop/5th%20Semester/Software%20Quality%20Engineering/Project/SQE-InvenTree/sqe/scripts/zap-api.mjs:20
+  if (!ready) throw new Error('ZAP API did not become ready');
+                    ^
+
+Error: ZAP API did not become ready
+    at file:///C:/Users/PC/Desktop/5th%20Semester/Software%20Quality%20Engineering/Project/SQE-InvenTree/sqe/scripts/zap-api.mjs:20:21
+
+Node.js v26.13.1

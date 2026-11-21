@@ -1,0 +1,13 @@
+{
+  "status": 201,
+  "body": {
+    "items": [
+      {
+        "line_item": 1,
+        "stock_item": 1,
+        "quantity": "4.00000"
+      }
+    ],
+    "shipment": 1
+  }
+}

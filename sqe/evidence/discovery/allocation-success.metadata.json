@@ -1,0 +1,13 @@
+{
+  "command": "node",
+  "args": [
+    "scripts/discover.mjs",
+    "allocation-success",
+    "allocate"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-21T08:06:02.671Z",
+  "finished": "2026-11-21T08:06:30.235Z",
+  "exitCode": 0,
+  "signal": null
+}

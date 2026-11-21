@@ -1,0 +1,390 @@
+{
+  "captured": "2026-11-21T12:02:47.456Z",
+  "browserRun": "passive-02",
+  "browserExitCode": 1,
+  "mode": {
+    "mode": "safe"
+  },
+  "version": {
+    "version": "2.17.0"
+  },
+  "passiveQueue": {
+    "recordsToScan": "0"
+  },
+  "activeScans": {
+    "scans": []
+  },
+  "spiderScans": {
+    "scans": []
+  },
+  "rawAlertCount": 234,
+  "distinctAlertCount": 233,
+  "duplicateAlertEntries": 1,
+  "rawWorkflowMessageEntries": 227,
+  "duplicateWorkflowEntries": 1,
+  "relevantAlertInstances": 232,
+  "alertGroups": [
+    {
+      "pluginId": "10112",
+      "alert": "Session Management Response Identified",
+      "risk": "Informational",
+      "confidence": "Medium",
+      "count": 3,
+      "urls": [
+        "http://localhost:8000/api/auth/v1/auth/session",
+        "http://localhost:8000/api/auth/v1/auth/login",
+        "http://localhost:8000/api/auth/v1/config"
+      ]
+    },
+    {
+      "pluginId": "10010",
+      "alert": "Cookie No HttpOnly Flag",
+      "risk": "Low",
+      "confidence": "Medium",
+      "count": 3,
+      "urls": [
+        "http://localhost:8000/api/auth/v1/auth/session",
+        "http://localhost:8000/api/auth/v1/auth/login",
+        "http://localhost:8000/api/auth/v1/config"
+      ]
+    },
+    {
+      "pluginId": "10054",
+      "alert": "Cookie without SameSite Attribute",
+      "risk": "Low",
+      "confidence": "Medium",
+      "count": 4,
+      "urls": [
+        "http://localhost:8000/api/auth/v1/auth/session",
+        "http://localhost:8000/api/auth/v1/auth/login",
+        "http://localhost:8000/api/auth/v1/config"
+      ]
+    },
+    {
+      "pluginId": "10036",
+      "alert": "Server Leaks Version Information via \"Server\" HTTP Response Header Field",
+      "risk": "Low",
+      "confidence": "High",
+      "count": 87,
+      "urls": [
+        "http://localhost:8000/api/auth/v1/auth/session",
+        "http://localhost:8000/api/auth/v1/auth/login",
+        "http://localhost:8000/api/auth/v1/config",
+        "http://localhost:8000/auth/",
+        "http://localhost:8000/api/order/so/22/?customer_detail=true&tags=true",
+        "http://localhost:8000/api/order/so-line/?order=22&part_detail=true",
+        "http://localhost:8000/api/order/so-extra-line/?order=22",
+        "http://localhost:8000/api/order/so-line/?order=22&part_detail=true&limit=25&offset=0&ordering=line",
+        "http://localhost:8000/api/order/so-extra-line/?order=22&limit=25&offset=0&ordering=line",
+        "http://localhost:8000/api/order/so/22/allocate/",
+        "http://localhost:8000/api/order/so/23/allocate/",
+        "http://localhost:8000/api/order/so/shipment/23/?order_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/23/",
+        "http://localhost:8000/api/order/so/shipment/23/ship/",
+        "http://localhost:8000/api/order/so/24/?customer_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/shipment/24/?order_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/24/",
+        "http://localhost:8000/api/order/so/25/?customer_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/25/allocate/",
+        "http://localhost:8000/api/order/so/shipment/?shipped=false&order_detail=true&order=25&limit=1&offset=0",
+        "http://localhost:8000/api/order/so/26/?customer_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/26/allocate/",
+        "http://localhost:8000/api/order/so/27/?customer_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/27/allocate/",
+        "http://localhost:8000/api/order/so/28/?customer_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/28/allocate/",
+        "http://localhost:8000/api/order/so/30/?customer_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/30/allocate/",
+        "http://localhost:8000/api/order/so/32/?customer_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/32/allocate/",
+        "http://localhost:8000/api/order/so/shipment/32/?order_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/32/",
+        "http://localhost:8000/api/order/so/shipment/32/ship/",
+        "http://localhost:8000/api/order/so/33/allocate/",
+        "http://localhost:8000/api/order/so/shipment/33/?order_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/33/",
+        "http://localhost:8000/api/order/so/shipment/33/ship/",
+        "http://localhost:8000/api/order/so/34/allocate/",
+        "http://localhost:8000/api/order/so/shipment/34/?order_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/34/",
+        "http://localhost:8000/api/order/so/shipment/34/ship/",
+        "http://localhost:8000/api/order/so/shipment/35/?order_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/35/",
+        "http://localhost:8000/api/order/so/shipment/35/ship/",
+        "http://localhost:8000/api/order/so/36/allocate/",
+        "http://localhost:8000/api/order/so/shipment/36/?order_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/36/",
+        "http://localhost:8000/api/order/so/shipment/36/ship/",
+        "http://localhost:8000/api/order/so/shipment/36/"
+      ]
+    },
+    {
+      "pluginId": "10111",
+      "alert": "Authentication Request Identified",
+      "risk": "Informational",
+      "confidence": "High",
+      "count": 2,
+      "urls": [
+        "http://localhost:8000/api/auth/v1/auth/login"
+      ]
+    },
+    {
+      "pluginId": "10096",
+      "alert": "Timestamp Disclosure - Unix",
+      "risk": "Low",
+      "confidence": "Low",
+      "count": 26,
+      "urls": [
+        "http://localhost:8000/api/auth/v1/auth/login",
+        "http://localhost:8000/api/auth/v1/auth/session"
+      ]
+    },
+    {
+      "pluginId": "10038",
+      "alert": "Content Security Policy (CSP) Header Not Set",
+      "risk": "Medium",
+      "confidence": "High",
+      "count": 58,
+      "urls": [
+        "http://localhost:8000/api/auth/v1/config",
+        "http://localhost:8000/api/auth/v1/auth/session",
+        "http://localhost:8000/auth/",
+        "http://localhost:5173/web/sales/sales-order/22/line-items",
+        "http://localhost:8000/api/order/so/22/?customer_detail=true&tags=true",
+        "http://localhost:8000/api/order/so-line/?order=22&part_detail=true",
+        "http://localhost:8000/api/order/so-extra-line/?order=22",
+        "http://localhost:8000/api/order/so-line/?order=22&part_detail=true&limit=25&offset=0&ordering=line",
+        "http://localhost:8000/api/order/so-extra-line/?order=22&limit=25&offset=0&ordering=line",
+        "http://localhost:5173/web/sales/shipment/23/detail",
+        "http://localhost:8000/api/order/so/shipment/23/?order_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/23/",
+        "http://localhost:5173/web/sales/sales-order/24/line-items",
+        "http://localhost:8000/api/order/so/24/?customer_detail=true&tags=true",
+        "http://localhost:5173/web/sales/shipment/24/detail",
+        "http://localhost:8000/api/order/so/shipment/24/?order_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/24/",
+        "http://localhost:5173/web/sales/sales-order/25/line-items",
+        "http://localhost:8000/api/order/so/25/?customer_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/25/allocate/",
+        "http://localhost:8000/api/order/so/shipment/?shipped=false&order_detail=true&order=25&limit=1&offset=0",
+        "http://localhost:5173/web/sales/sales-order/26/line-items",
+        "http://localhost:8000/api/order/so/26/?customer_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/26/allocate/",
+        "http://localhost:5173/web/sales/sales-order/27/line-items",
+        "http://localhost:8000/api/order/so/27/?customer_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/27/allocate/",
+        "http://localhost:5173/web/sales/sales-order/28/line-items",
+        "http://localhost:8000/api/order/so/28/?customer_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/28/allocate/",
+        "http://localhost:5173/web/sales/sales-order/30/line-items",
+        "http://localhost:8000/api/order/so/30/?customer_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/30/allocate/",
+        "http://localhost:5173/web/sales/sales-order/32/line-items",
+        "http://localhost:8000/api/order/so/32/?customer_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/32/allocate/",
+        "http://localhost:5173/web/sales/shipment/32/detail",
+        "http://localhost:8000/api/order/so/shipment/32/?order_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/32/",
+        "http://localhost:8000/api/order/so/shipment/32/ship/",
+        "http://localhost:5173/web/sales/shipment/33/detail",
+        "http://localhost:8000/api/order/so/shipment/33/?order_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/33/",
+        "http://localhost:8000/api/order/so/shipment/33/ship/",
+        "http://localhost:5173/web/sales/shipment/34/detail",
+        "http://localhost:8000/api/order/so/shipment/34/?order_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/34/",
+        "http://localhost:8000/api/order/so/shipment/34/ship/",
+        "http://localhost:5173/web/sales/shipment/35/detail",
+        "http://localhost:8000/api/order/so/shipment/35/?order_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/35/",
+        "http://localhost:8000/api/order/so/shipment/35/ship/",
+        "http://localhost:5173/web/sales/shipment/36/detail",
+        "http://localhost:8000/api/order/so/shipment/36/?order_detail=true&tags=true",
+        "http://localhost:8000/api/order/so/36/",
+        "http://localhost:8000/api/order/so/shipment/36/ship/",
+        "http://localhost:8000/api/order/so/shipment/36/"
+      ]
+    },
+    {
+      "pluginId": "10020",
+      "alert": "Missing Anti-clickjacking Header",
+      "risk": "Medium",
+      "confidence": "Medium",
+      "count": 15,
+      "urls": [
+        "http://localhost:5173/web/sales/sales-order/22/line-items",
+        "http://localhost:5173/web/sales/shipment/23/detail",
+        "http://localhost:5173/web/sales/sales-order/24/line-items",
+        "http://localhost:5173/web/sales/shipment/24/detail",
+        "http://localhost:5173/web/sales/sales-order/25/line-items",
+        "http://localhost:5173/web/sales/sales-order/26/line-items",
+        "http://localhost:5173/web/sales/sales-order/27/line-items",
+        "http://localhost:5173/web/sales/sales-order/28/line-items",
+        "http://localhost:5173/web/sales/sales-order/30/line-items",
+        "http://localhost:5173/web/sales/sales-order/32/line-items",
+        "http://localhost:5173/web/sales/shipment/32/detail",
+        "http://localhost:5173/web/sales/shipment/33/detail",
+        "http://localhost:5173/web/sales/shipment/34/detail",
+        "http://localhost:5173/web/sales/shipment/35/detail",
+        "http://localhost:5173/web/sales/shipment/36/detail"
+      ]
+    },
+    {
+      "pluginId": "10109",
+      "alert": "Modern Web Application",
+      "risk": "Informational",
+      "confidence": "Medium",
+      "count": 15,
+      "urls": [
+        "http://localhost:5173/web/sales/sales-order/22/line-items",
+        "http://localhost:5173/web/sales/shipment/23/detail",
+        "http://localhost:5173/web/sales/sales-order/24/line-items",
+        "http://localhost:5173/web/sales/shipment/24/detail",
+        "http://localhost:5173/web/sales/sales-order/25/line-items",
+        "http://localhost:5173/web/sales/sales-order/26/line-items",
+        "http://localhost:5173/web/sales/sales-order/27/line-items",
+        "http://localhost:5173/web/sales/sales-order/28/line-items",
+        "http://localhost:5173/web/sales/sales-order/30/line-items",
+        "http://localhost:5173/web/sales/sales-order/32/line-items",
+        "http://localhost:5173/web/sales/shipment/32/detail",
+        "http://localhost:5173/web/sales/shipment/33/detail",
+        "http://localhost:5173/web/sales/shipment/34/detail",
+        "http://localhost:5173/web/sales/shipment/35/detail",
+        "http://localhost:5173/web/sales/shipment/36/detail"
+      ]
+    },
+    {
+      "pluginId": "10021",
+      "alert": "X-Content-Type-Options Header Missing",
+      "risk": "Low",
+      "confidence": "Medium",
+      "count": 15,
+      "urls": [
+        "http://localhost:5173/web/sales/sales-order/22/line-items",
+        "http://localhost:5173/web/sales/shipment/23/detail",
+        "http://localhost:5173/web/sales/sales-order/24/line-items",
+        "http://localhost:5173/web/sales/shipment/24/detail",
+        "http://localhost:5173/web/sales/sales-order/25/line-items",
+        "http://localhost:5173/web/sales/sales-order/26/line-items",
+        "http://localhost:5173/web/sales/sales-order/27/line-items",
+        "http://localhost:5173/web/sales/sales-order/28/line-items",
+        "http://localhost:5173/web/sales/sales-order/30/line-items",
+        "http://localhost:5173/web/sales/sales-order/32/line-items",
+        "http://localhost:5173/web/sales/shipment/32/detail",
+        "http://localhost:5173/web/sales/shipment/33/detail",
+        "http://localhost:5173/web/sales/shipment/34/detail",
+        "http://localhost:5173/web/sales/shipment/35/detail",
+        "http://localhost:5173/web/sales/shipment/36/detail"
+      ]
+    },
+    {
+      "pluginId": "10105",
+      "alert": "Authentication Credentials Captured",
+      "risk": "High",
+      "confidence": "Medium",
+      "count": 4,
+      "urls": [
+        "http://localhost:8000/api/order/so/23/allocate/",
+        "http://localhost:8000/api/order/so/33/allocate/",
+        "http://localhost:8000/api/order/so/34/allocate/",
+        "http://localhost:8000/api/order/so/36/allocate/"
+      ]
+    }
+  ],
+  "filtering": "Local /api/order, /api/auth, /auth and frontend /web/sales routes. Static development assets are excluded from relevant counts; complete raw alerts remain private.",
+  "workflowMessages": 226,
+  "allocationPosts": [
+    {
+      "id": "808",
+      "url": "http://localhost:8000/api/order/so/22/allocate/",
+      "responseStatus": 403
+    },
+    {
+      "id": "1136",
+      "url": "http://localhost:8000/api/order/so/23/allocate/",
+      "responseStatus": 201
+    },
+    {
+      "id": "4485",
+      "url": "http://localhost:8000/api/order/so/27/allocate/",
+      "responseStatus": 201
+    },
+    {
+      "id": "5163",
+      "url": "http://localhost:8000/api/order/so/28/allocate/",
+      "responseStatus": 400
+    },
+    {
+      "id": "5840",
+      "url": "http://localhost:8000/api/order/so/30/allocate/",
+      "responseStatus": 400
+    },
+    {
+      "id": "5842",
+      "url": "http://localhost:8000/api/order/so/30/allocate/",
+      "responseStatus": 201
+    },
+    {
+      "id": "6519",
+      "url": "http://localhost:8000/api/order/so/32/allocate/",
+      "responseStatus": 201
+    },
+    {
+      "id": "7173",
+      "url": "http://localhost:8000/api/order/so/33/allocate/",
+      "responseStatus": 201
+    },
+    {
+      "id": "7841",
+      "url": "http://localhost:8000/api/order/so/34/allocate/",
+      "responseStatus": 201
+    },
+    {
+      "id": "9167",
+      "url": "http://localhost:8000/api/order/so/36/allocate/",
+      "responseStatus": 201
+    }
+  ],
+  "completionPosts": [
+    {
+      "id": "1472",
+      "url": "http://localhost:8000/api/order/so/shipment/23/ship/",
+      "responseStatus": 403
+    },
+    {
+      "id": "6839",
+      "url": "http://localhost:8000/api/order/so/shipment/32/ship/",
+      "responseStatus": 200
+    },
+    {
+      "id": "7507",
+      "url": "http://localhost:8000/api/order/so/shipment/33/ship/",
+      "responseStatus": 200
+    },
+    {
+      "id": "8175",
+      "url": "http://localhost:8000/api/order/so/shipment/34/ship/",
+      "responseStatus": 200
+    },
+    {
+      "id": "8839",
+      "url": "http://localhost:8000/api/order/so/shipment/35/ship/",
+      "responseStatus": 400
+    },
+    {
+      "id": "9500",
+      "url": "http://localhost:8000/api/order/so/shipment/36/ship/",
+      "responseStatus": 400
+    },
+    {
+      "id": "9812",
+      "url": "http://localhost:8000/api/order/so/shipment/36/ship/",
+      "responseStatus": 200
+    }
+  ],
+  "privacy": "Public artifacts are explicitly redacted derivatives. Unedited raw API responses remain under ignored .runtime/zap-observations. No raw requests/cookies should be committed.",
+  "rawSha256": {
+    "alerts": "5ba149e2c75ac8dda0e28f86782b18f6d92c9bd7a77e27e18c0db694abf93e80",
+    "messages": "e1ffe73580b32aa74e93e9c067fd3cb733104d337fcc141e5e114f1eb474daea"
+  }
+}

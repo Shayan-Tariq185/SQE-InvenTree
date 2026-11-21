@@ -194,6 +194,9 @@ export function SalesOrderShipmentDetailsPanel({
             appRole={UserRoles.sales_order}
             apiPath={apiUrl(ApiEndpoints.company_list, customer?.pk)}
             src={customer?.image}
+            alt={
+              customer?.image ? `${t`Customer`}: ${customer?.name ?? ''}` : ''
+            }
             pk={customer?.pk}
             imageActions={{
               selectExisting: false,

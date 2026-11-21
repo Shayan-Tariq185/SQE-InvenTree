@@ -1,0 +1,13 @@
+ Container sqe-member3-db-1 Running 
+ Container sqe-member3-server-1 Recreate 
+ Container sqe-member3-server-1 Recreated 
+ Container sqe-member3-worker-1 Recreate 
+ Container sqe-member3-worker-1 Recreated 
+ Container sqe-member3-db-1 Waiting 
+ Container sqe-member3-db-1 Healthy 
+ Container sqe-member3-server-1 Starting 
+ Container sqe-member3-server-1 Started 
+ Container sqe-member3-server-1 Waiting 
+ Container sqe-member3-server-1 Error dependency server failed to start
+ Container sqe-member3-worker-1 not started: condition "service_healthy" of service "server" not met 
+dependency failed to start: container sqe-member3-server-1 exited (1)

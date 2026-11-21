@@ -1,0 +1,107 @@
+{
+  "started": "2026-11-21T09:45:49.996Z",
+  "label": "after",
+  "browser": "151.0.7922.34",
+  "screens": {
+    "allocation": {
+      "url": "http://localhost:5173/web/sales/sales-order/2/line-items",
+      "axeVersion": "4.11.4",
+      "axeViolations": [
+        {
+          "id": "aria-allowed-attr",
+          "impact": "critical",
+          "nodes": 1
+        },
+        {
+          "id": "aria-progressbar-name",
+          "impact": "serious",
+          "nodes": 2
+        },
+        {
+          "id": "aria-required-children",
+          "impact": "critical",
+          "nodes": 1
+        },
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": 5
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 5
+        },
+        {
+          "id": "empty-table-header",
+          "impact": "minor",
+          "nodes": 2
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 4
+        }
+      ],
+      "lighthouseVersion": "13.0.1",
+      "scores": {
+        "accessibility": 0.78,
+        "best-practices": 1,
+        "seo": 0.83
+      }
+    },
+    "completion": {
+      "url": "http://localhost:5173/web/sales/shipment/3/detail",
+      "axeVersion": "4.11.4",
+      "axeViolations": [
+        {
+          "id": "aria-required-children",
+          "impact": "critical",
+          "nodes": 1
+        },
+        {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": 3
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 9
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 4
+        }
+      ],
+      "lighthouseVersion": "13.0.1",
+      "scores": {
+        "accessibility": 0.84,
+        "best-practices": 1,
+        "seo": 0.83
+      }
+    }
+  },
+  "finished": "2026-11-21T09:47:03.392Z"
+}

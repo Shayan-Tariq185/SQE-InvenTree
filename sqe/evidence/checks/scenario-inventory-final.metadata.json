@@ -1,0 +1,18 @@
+{
+  "command": "docker",
+  "args": [
+    "compose",
+    "-f",
+    "compose.yml",
+    "exec",
+    "-T",
+    "server",
+    "python",
+    "sqe/scripts/inventory-scenarios.py"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-21T12:12:26.570Z",
+  "finished": "2026-11-21T12:12:36.426Z",
+  "exitCode": 0,
+  "signal": null
+}

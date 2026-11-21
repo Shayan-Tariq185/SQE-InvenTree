@@ -1,0 +1,14 @@
+{
+  "command": "node",
+  "args": [
+    "node_modules/@playwright/test/cli.js",
+    "test",
+    "--config",
+    "playwright.config.ts"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-21T08:14:53.612Z",
+  "finished": "2026-11-21T08:26:47.158Z",
+  "exitCode": 1,
+  "signal": null
+}

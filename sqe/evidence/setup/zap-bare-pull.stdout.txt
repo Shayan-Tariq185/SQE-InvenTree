@@ -1,0 +1,40 @@
+bare: Pulling from zaproxy/zaproxy
+7b229517ed22: Pulling fs layer
+3381cd30c682: Pulling fs layer
+e6b0d0fa06f0: Pulling fs layer
+b644faf4666a: Pulling fs layer
+23bdd61c2b02: Pulling fs layer
+0d18ae2be4ba: Pulling fs layer
+22ecf289fb9c: Pulling fs layer
+8c2877184425: Pulling fs layer
+1071a8311563: Pulling fs layer
+5f5db62b0bec: Pulling fs layer
+f63a8bdddb02: Pulling fs layer
+12760ccee444: Pulling fs layer
+f63a8bdddb02: Already exists
+3381cd30c682: Download complete
+0d18ae2be4ba: Download complete
+7b229517ed22: Download complete
+7b229517ed22: Pull complete
+23bdd61c2b02: Download complete
+e6b0d0fa06f0: Download complete
+e6b0d0fa06f0: Pull complete
+22ecf289fb9c: Download complete
+8c2877184425: Download complete
+5f5db62b0bec: Download complete
+12760ccee444: Download complete
+b644faf4666a: Download complete
+b644faf4666a: Pull complete
+0d18ae2be4ba: Pull complete
+23bdd61c2b02: Pull complete
+22ecf289fb9c: Pull complete
+8c2877184425: Pull complete
+1071a8311563: Download complete
+f63a8bdddb02: Pull complete
+12760ccee444: Pull complete
+1071a8311563: Pull complete
+3381cd30c682: Pull complete
+5f5db62b0bec: Pull complete
+Digest: sha256:30b1344efc23bcb7568c56e61a12b907c6e8072b43a49f86318c3f9b9e56f2a2
+Status: Downloaded newer image for ghcr.io/zaproxy/zaproxy:bare
+ghcr.io/zaproxy/zaproxy:bare

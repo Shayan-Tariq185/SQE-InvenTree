@@ -1,0 +1,11 @@
+{
+  "command": "node",
+  "args": [
+    "scripts/security-controls.mjs"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-21T09:55:58.144Z",
+  "finished": "2026-11-21T09:56:05.043Z",
+  "exitCode": 0,
+  "signal": null
+}

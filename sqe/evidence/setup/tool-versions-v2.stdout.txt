@@ -1,0 +1,20 @@
+{
+  "captured": "2026-11-21T07:47:53.370Z",
+  "platform": "win32",
+  "architecture": "x64",
+  "node": "v26.13.1",
+  "packages": {
+    "@playwright/test": "1.62.1",
+    "@axe-core/playwright": "4.11.0",
+    "axe-core": "4.11.4",
+    "lighthouse": "13.0.1",
+    "yarn": "1.22.22"
+  },
+  "sha256": {
+    "../../src/frontend/yarn.lock": "5bfbdb5420ca5aaccae7fb24dbdd825649c419da9d7eec8af8b3908f62b36b64",
+    "../../src/frontend/package.json": "72e63e573a5379749e2f42656889044f1e0500882a82c46a3656288ad29e62e8",
+    "../../src/backend/requirements.txt": "0739c93320574b2983f332dba0dd180dfca6be241924a16eeb84e52c9e3c7fde",
+    "../../contrib/container/requirements.txt": "1dbe4d6c46c6ac11ab3bc94ad4f40fed65ef080777ca3838b374eb5914e92d67",
+    "../package-lock.json": "9721560655882abd6716e8bc272a8b85c0943676b5b46beed0120225d902f1aa"
+  }
+}

@@ -1,0 +1,1537 @@
+{
+  "countingUnit": "One audit/rule per screen. Overlapping axe and Lighthouse findings count once; every tool-reported element remains listed separately.",
+  "before": "before-steady",
+  "after": "after",
+  "screens": {
+    "allocation": {
+      "beforeFindings": [
+        {
+          "id": "aria-allowed-attr",
+          "screen": "allocation",
+          "description": "Elements must only use supported ARIA attributes",
+          "impact": "critical",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "#mantine-3q1oonuy1"
+              ],
+              "html": "<div class=\"m_4081bf90 mantine-Group-root\" aria-haspopup=\"dialog\" aria-expanded=\"false\" id=\"mantine-3q1oonuy1\" style=\"--group-gap: var(--mantine-spacing-xs); --group-align: left; --group-justify: flex-start; --group-wrap: nowrap;\">",
+              "explanation": "Fix all of the following:\n  ARIA attribute is not allowed: aria-expanded=\"false\""
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "td.m_4e7aa4ef > div.m_4081bf90 > div.m_4081bf90 > div#mantine-rz0rlpdlw",
+              "snippet": "<div class=\"m_4081bf90 mantine-Group-root\" aria-haspopup=\"dialog\" aria-expanded=\"false\" id=\"mantine-rz0rlpdlw\" style=\"--group-gap: var(--mantine-spacing-xs); --group-align: left;\">",
+              "explanation": "Fix all of the following:\n  ARIA attribute is not allowed: aria-expanded=\"false\""
+            }
+          ],
+          "lighthouseDescription": "Each ARIA `role` supports a specific subset of `aria-*` attributes. Mismatching these invalidates the `aria-*` attributes. [Learn how to match ARIA attributes to their roles](https://dequeuniversity.com/rules/axe/4.11/aria-allowed-attr)."
+        },
+        {
+          "id": "aria-progressbar-name",
+          "screen": "allocation",
+          "description": "ARIA progressbar nodes must have an accessible name",
+          "impact": "serious",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                ".mantine-datatable-context-menu-cursor.m_4e7aa4ef.mantine-Table-td:nth-child(12) > .m_6d731127.mantine-Stack-root > .m_db6d6462.mantine-Progress-root[radius=\"sm\"] > .m_2242eb65.mantine-Progress-section[role=\"progressbar\"]"
+              ],
+              "html": "<div class=\"m_2242eb65 mantine-Progress-section\" role=\"progressbar\" aria-valuemax=\"100\" aria-valuemin=\"0\" aria-valuenow=\"0\" aria-valuetext=\"0%\" style=\"--progress-section-size: 0%; --progress-section-color: var(--mantine-color-orange-filled);\"></div>",
+              "explanation": "Fix any of the following:\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+            },
+            {
+              "target": [
+                ".mantine-datatable-context-menu-cursor.m_4e7aa4ef.mantine-Table-td:nth-child(13) > .m_6d731127.mantine-Stack-root > .m_db6d6462.mantine-Progress-root[radius=\"sm\"] > .m_2242eb65.mantine-Progress-section[role=\"progressbar\"]"
+              ],
+              "html": "<div class=\"m_2242eb65 mantine-Progress-section\" role=\"progressbar\" aria-valuemax=\"100\" aria-valuemin=\"0\" aria-valuenow=\"0\" aria-valuetext=\"0%\" style=\"--progress-section-size: 0%; --progress-section-color: var(--mantine-color-orange-filled);\"></div>",
+              "explanation": "Fix any of the following:\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "td.m_4e7aa4ef > div.m_6d731127 > div.m_db6d6462 > div.m_2242eb65",
+              "snippet": "<div class=\"m_2242eb65 mantine-Progress-section\" role=\"progressbar\" aria-valuemax=\"100\" aria-valuemin=\"0\" aria-valuenow=\"0\" aria-valuetext=\"0%\" style=\"--progress-section-size: 0%; --progress-section-color: var(--mantine-color…;\">",
+              "explanation": "Fix any of the following:\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+            },
+            {
+              "selector": "td.m_4e7aa4ef > div.m_6d731127 > div.m_db6d6462 > div.m_2242eb65",
+              "snippet": "<div class=\"m_2242eb65 mantine-Progress-section\" role=\"progressbar\" aria-valuemax=\"100\" aria-valuemin=\"0\" aria-valuenow=\"0\" aria-valuetext=\"0%\" style=\"--progress-section-size: 0%; --progress-section-color: var(--mantine-color…;\">",
+              "explanation": "Fix any of the following:\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+            }
+          ],
+          "lighthouseDescription": "When a `progressbar` element doesn't have an accessible name, screen readers announce it with a generic name, making it unusable for users who rely on screen readers. [Learn how to label `progressbar` elements](https://dequeuniversity.com/rules/axe/4.11/aria-progressbar-name)."
+        },
+        {
+          "id": "aria-required-children",
+          "screen": "allocation",
+          "description": "Certain ARIA roles must contain particular children",
+          "impact": "critical",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "div[aria-orientation=\"vertical\"]"
+              ],
+              "html": "<div class=\"m_576c9d4 m_89d33d6d mantine-Tabs-list\" data-variant=\"default\" data-orientation=\"vertical\" data-placement=\"left\" role=\"tablist\" aria-orientation=\"vertical\" aria-label=\"panel-tabs-salesorder\" style=\"--tabs-justify: left;\">",
+              "explanation": "Fix any of the following:\n  Element has children which are not allowed: [role=separator], button[tabindex]"
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "div.m_6d731127 > div.m_1b7284a3 > div#mantine-wl6aso15m > div.m_576c9d4",
+              "snippet": "<div class=\"m_576c9d4 m_89d33d6d mantine-Tabs-list\" data-variant=\"default\" data-orientation=\"vertical\" data-placement=\"left\" role=\"tablist\" aria-orientation=\"vertical\" aria-label=\"panel-tabs-salesorder\" style=\"--tabs-justify: left;\">",
+              "explanation": "Fix any of the following:\n  Element has children which are not allowed: [role=separator], button[tabindex]"
+            }
+          ],
+          "lighthouseDescription": "Some ARIA parent roles must contain specific child roles to perform their intended accessibility functions. [Learn more about roles and required children elements](https://dequeuniversity.com/rules/axe/4.11/aria-required-children)."
+        },
+        {
+          "id": "button-name",
+          "screen": "allocation",
+          "description": "Buttons must have discernible text",
+          "impact": "critical",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                ".m_8d3f4000.mantine-ActionIcon-root[data-size=\"lg\"]"
+              ],
+              "html": "<button class=\"mantine-focus-auto m...\" data-variant=\"transparent\" data-size=\"lg\" type=\"button\" style=\"--ai-size: var(--ai-...\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "target": [
+                ".__m__-_r_d1_ > .mantine-datatable-header-cell-sortable-text.mantine-datatable-nowrap.mantine-datatable-ellipsis > .m_8d3f4000.mantine-ActionIcon-root[data-variant=\"transparent\"]"
+              ],
+              "html": "<button class=\"mantine-focus-auto m...\" data-variant=\"transparent\" data-size=\"sm\" type=\"button\" style=\"--ai-size: var(--ai-...\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "target": [
+                ".mantine-datatable-context-menu-cursor.m_4e7aa4ef.mantine-Table-td:nth-child(3) > .m_4081bf90.mantine-Group-root > .m_8d3f4000.mantine-ActionIcon-root[data-disabled=\"true\"]"
+              ],
+              "html": "<button class=\"mantine-focus-auto m...\" data-variant=\"transparent\" data-size=\"sm\" data-disabled=\"true\" type=\"button\" disabled=\"\" style=\"--ai-size: var(--ai-...\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "target": [
+                ".__m__-_r_gs_ > .mantine-datatable-header-cell-sortable-text.mantine-datatable-nowrap.mantine-datatable-ellipsis > .m_8d3f4000.mantine-ActionIcon-root[data-variant=\"transparent\"]"
+              ],
+              "html": "<button class=\"mantine-focus-auto m...\" data-variant=\"transparent\" data-size=\"sm\" type=\"button\" style=\"--ai-size: var(--ai-...\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "target": [
+                ".m_220c80f2"
+              ],
+              "html": "<button class=\"mantine-focus-auto mantine-active m_220c80f2 m_919a4d88 mantine-Notification-closeButton m_86a44da5 mantine-CloseButton-root m_87cf2631 mantine-UnstyledButton-root\" data-variant=\"subtle\" type=\"button\" color=\"gray\" style=\"--cb-icon-size: calc(1rem * var(--mantine-scale));\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "div#mantine-wl6aso15m > div.m_576c9d4 > div.m_4081bf90 > button.mantine-focus-auto",
+              "snippet": "<button class=\"mantine-focus-auto mantine-active m_8d3f4000 mantine-ActionIcon-root m_87c…\" data-variant=\"transparent\" data-size=\"lg\" type=\"button\" style=\"--ai-size: var(--ai-size-lg); --ai-bg: transparent; --ai-hover: transparen…;\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "selector": "div.mantine-datatable-header-cell-sortable-group > div.m_8bffd616 > div.mantine-datatable-header-cell-sortable-text > button.mantine-focus-auto",
+              "snippet": "<button class=\"mantine-focus-auto mantine-active m_8d3f4000 mantine-ActionIcon-root m_87c…\" data-variant=\"transparent\" data-size=\"sm\" type=\"button\" style=\"--ai-size: var(--ai-size-sm); --ai-bg: transparent; --ai-hover: transparen…;\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "selector": "tr.m_4e7aa4fd > td.m_4e7aa4ef > div.m_4081bf90 > button.mantine-focus-auto",
+              "snippet": "<button class=\"mantine-focus-auto m_8d3f4000 mantine-ActionIcon-root m_87cf2631 mantine-U…\" data-variant=\"transparent\" data-size=\"sm\" data-disabled=\"true\" type=\"button\" disabled=\"\" style=\"--ai-size: var(--ai-size-sm); --ai-bg: transparent; --ai-hover: transparen…;\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "selector": "div.mantine-datatable-header-cell-sortable-group > div.m_8bffd616 > div.mantine-datatable-header-cell-sortable-text > button.mantine-focus-auto",
+              "snippet": "<button class=\"mantine-focus-auto mantine-active m_8d3f4000 mantine-ActionIcon-root m_87c…\" data-variant=\"transparent\" data-size=\"sm\" type=\"button\" style=\"--ai-size: var(--ai-size-sm); --ai-bg: transparent; --ai-hover: transparen…;\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ],
+          "lighthouseDescription": "When a button doesn't have an accessible name, screen readers announce it as \"button\", making it unusable for users who rely on screen readers. [Learn how to make buttons more accessible](https://dequeuniversity.com/rules/axe/4.11/button-name)."
+        },
+        {
+          "id": "color-contrast",
+          "screen": "allocation",
+          "description": "Elements must meet minimum color contrast ratio thresholds",
+          "impact": "serious",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                ".m_849cf0da > .m_4081bf90.mantine-Group-root > p"
+              ],
+              "html": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\" data-size=\"sm\" style=\"--text-fz: var(--mantine-font-size-sm); --text-lh: var(--mantine-line-height-sm);\">Sales</p>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #4c6ef5, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".m_5add502a"
+              ],
+              "html": "<span class=\"m_5add502a mantine-Badge-label\">Pending</span>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.32 (foreground color: #ffffff, background color: #868e96, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".m_77c9d27d.mantine-Button-root[data-with-left-section=\"true\"] > .m_80f1301b.mantine-Button-inner > .m_811560b9.mantine-Button-label"
+              ],
+              "html": "<span class=\"m_811560b9 mantine-Button-label\">Issue Order</span>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.55 (foreground color: #ffffff, background color: #228be6, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mantine-datatable-empty-state.m_4451eb3a[data-active=\"true\"] > .m_b6d8b162.mantine-Text-root[data-size=\"sm\"]"
+              ],
+              "html": "<div class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\" data-size=\"sm\" style=\"--text-fz: var(--mantine-font-size-sm); --text-lh: var(--mantine-line-height-sm); color: var(--mantine-color-dimmed);\">No records found</div>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.32 (foreground color: #868e96, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "div.m_8b3717df > a.mantine-focus-auto > div.m_4081bf90 > p.mantine-focus-auto",
+              "snippet": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\" data-size=\"sm\" style=\"--text-fz: var(--mantine-font-size-sm); --text-lh: var(--mantine-line-heig…;\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #4c6ef5, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "selector": "div.m_4081bf90 > div.m_4081bf90 > div.m_347db0ec > span.m_5add502a",
+              "snippet": "<span class=\"m_5add502a mantine-Badge-label\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.32 (foreground color: #ffffff, background color: #868e96, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "selector": "div.m_4081bf90 > button.mantine-focus-auto > span.m_80f1301b > span.m_811560b9",
+              "snippet": "<span class=\"m_811560b9 mantine-Button-label\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.55 (foreground color: #ffffff, background color: #228be6, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "selector": "div > div.mantine-datatable > div.mantine-datatable-empty-state > div.mantine-focus-auto",
+              "snippet": "<div class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\" data-size=\"sm\" style=\"--text-fz: var(--mantine-font-size-sm); --text-lh: var(--mantine-line-heig…;\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.32 (foreground color: #868e96, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "lighthouseDescription": "Low-contrast text is difficult or impossible for many users to read. [Learn how to provide sufficient color contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast)."
+        },
+        {
+          "id": "empty-table-header",
+          "screen": "allocation",
+          "description": "Table header text should not be empty",
+          "impact": "minor",
+          "tools": [
+            "axe"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "table[data-striped=\"true\"] > thead > .m_4e7aa4fd.mantine-Table-tr[data-with-row-border=\"true\"] > th[data-accessor=\"--actions--\"][data-pinned=\"right\"][data-pinned-shadow=\"right\"]"
+              ],
+              "html": "<th class=\"m_4e7aa4f3 mantine-Table-th\" data-with-column-border=\"true\" data-accessor=\"--actions--\" style=\"width: 50px; min-width: 50px; max-width: 50px; position: sticky; right: -0.4px; overflow: visible;\" data-pinned=\"right\" data-pinned-shadow=\"right\">",
+              "explanation": "Fix any of the following:\n  Element does not have text that is visible to screen readers"
+            },
+            {
+              "target": [
+                "#mantine-3yd94eye8-panel-extra-items > .m_4ba554d4.mantine-Accordion-content > .m_6d731127.mantine-Stack-root > div:nth-child(2) > .mantine-datatable.mantine-datatable-with-border > .mantine-datatable-scroll-area.m_d57069b5.mantine-ScrollArea-root > .m_c0783ff9.mantine-ScrollArea-viewport[data-scrollbars=\"xy\"] > .m_b1336c6.mantine-ScrollArea-content > table > thead > .m_4e7aa4fd.mantine-Table-tr[data-with-row-border=\"true\"] > th[data-accessor=\"--actions--\"][data-pinned=\"right\"][data-pinned-shadow=\"right\"]"
+              ],
+              "html": "<th class=\"m_4e7aa4f3 mantine-Table-th\" data-with-column-border=\"true\" data-accessor=\"--actions--\" style=\"width: 50px; min-width: 50px; max-width: 50px; position: sticky; right: -0.4px; overflow: visible;\" data-pinned=\"right\" data-pinned-shadow=\"right\">",
+              "explanation": "Fix any of the following:\n  Element does not have text that is visible to screen readers"
+            }
+          ],
+          "lighthouseElements": []
+        },
+        {
+          "id": "landmark-one-main",
+          "screen": "allocation",
+          "description": "Document should have one main landmark",
+          "impact": "moderate",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"en\" data-mantine-color-scheme=\"light\">",
+              "explanation": "Fix all of the following:\n  Document does not have a main landmark"
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "html",
+              "snippet": "<html lang=\"en\" data-mantine-color-scheme=\"light\">",
+              "explanation": "Fix all of the following:\n  Document does not have a main landmark"
+            }
+          ],
+          "lighthouseDescription": "One main landmark helps screen reader users navigate a web page. [Learn more about landmarks](https://dequeuniversity.com/rules/axe/4.11/landmark-one-main)."
+        },
+        {
+          "id": "page-has-heading-one",
+          "screen": "allocation",
+          "description": "Page should contain a level-one heading",
+          "impact": "moderate",
+          "tools": [
+            "axe"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"en\" data-mantine-color-scheme=\"light\">",
+              "explanation": "Fix all of the following:\n  Page must have a level-one heading"
+            }
+          ],
+          "lighthouseElements": []
+        },
+        {
+          "id": "region",
+          "screen": "allocation",
+          "description": "All page content should be contained by landmarks",
+          "impact": "moderate",
+          "tools": [
+            "axe"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "#tip-ftu-nav3"
+              ],
+              "html": "<div class=\"main_tabs__1jb1pko8 m_89d60db1 mantine-Tabs-root\" data-variant=\"default\" data-orientation=\"horizontal\" id=\"tip-ftu-nav3\" style=\"--tabs-radius: var(--mantine-radius-default); --tabs-color: var(--mantine-color-indigo-filled);\">",
+              "explanation": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": [
+                "div[data-testid=\"breadcrumb-list\"]"
+              ],
+              "html": "<div class=\"m_1b7284a3 mantine-Paper-root\" data-testid=\"breadcrumb-list\" style=\"--paper-radius: var(--mantine-radius-xs); --paper-shadow: var(--mantine-shadow-xs); padding: calc(0.4375rem * var(--mantine-scale));\">",
+              "explanation": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": [
+                ".m_1b7284a3.mantine-Paper-root:nth-child(2) > .m_4081bf90.mantine-Group-root > .m_4081bf90.mantine-Group-root:nth-child(1)"
+              ],
+              "html": "<div class=\"m_4081bf90 mantine-Group-root\" style=\"--group-gap: var(--mantine-spacing-md); --group-align: flex-start; --group-justify: space-between; --group-wrap: nowrap; flex-grow: 1;\">",
+              "explanation": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": [
+                "div[aria-label=\"salesorder\"]"
+              ],
+              "html": "<div class=\"m_1b7284a3 mantine-Paper-root\" aria-label=\"salesorder\" style=\"--paper-radius: var(--mantine-radius-xs); --paper-shadow: var(--mantine-shadow-xs); padding: var(--mantine-spacing-sm);\">",
+              "explanation": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ],
+          "lighthouseElements": []
+        },
+        {
+          "id": "meta-description",
+          "screen": "allocation",
+          "description": "Document does not have a meta description",
+          "impact": "review category and user impact",
+          "tools": [
+            "lighthouse"
+          ],
+          "axeElements": [],
+          "lighthouseElements": [],
+          "lighthouseDescription": "Meta descriptions may be included in search results to concisely summarize page content. [Learn more about the meta description](https://developer.chrome.com/docs/lighthouse/seo/meta-description/)."
+        },
+        {
+          "id": "robots-txt",
+          "screen": "allocation",
+          "description": "robots.txt is not valid",
+          "impact": "review category and user impact",
+          "tools": [
+            "lighthouse"
+          ],
+          "axeElements": [],
+          "lighthouseElements": [
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ],
+          "lighthouseDescription": "If your robots.txt file is malformed, crawlers may not be able to understand how you want your website to be crawled or indexed. [Learn more about robots.txt](https://developer.chrome.com/docs/lighthouse/seo/invalid-robots-txt/)."
+        }
+      ],
+      "afterFindings": [
+        {
+          "id": "aria-allowed-attr",
+          "screen": "allocation",
+          "description": "Elements must only use supported ARIA attributes",
+          "impact": "critical",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "#mantine-szjivl98r"
+              ],
+              "html": "<div class=\"m_4081bf90 mantine-Group-root\" aria-haspopup=\"dialog\" aria-expanded=\"false\" id=\"mantine-szjivl98r\" style=\"--group-gap: var(--mantine-spacing-xs); --group-align: left; --group-justify: flex-start; --group-wrap: nowrap;\">",
+              "explanation": "Fix all of the following:\n  ARIA attribute is not allowed: aria-expanded=\"false\""
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "td.m_4e7aa4ef > div.m_4081bf90 > div.m_4081bf90 > div#mantine-3urn8nrvs",
+              "snippet": "<div class=\"m_4081bf90 mantine-Group-root\" aria-haspopup=\"dialog\" aria-expanded=\"false\" id=\"mantine-3urn8nrvs\" style=\"--group-gap: var(--mantine-spacing-xs); --group-align: left;\">",
+              "explanation": "Fix all of the following:\n  ARIA attribute is not allowed: aria-expanded=\"false\""
+            }
+          ],
+          "lighthouseDescription": "Each ARIA `role` supports a specific subset of `aria-*` attributes. Mismatching these invalidates the `aria-*` attributes. [Learn how to match ARIA attributes to their roles](https://dequeuniversity.com/rules/axe/4.11/aria-allowed-attr)."
+        },
+        {
+          "id": "aria-progressbar-name",
+          "screen": "allocation",
+          "description": "ARIA progressbar nodes must have an accessible name",
+          "impact": "serious",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                ".mantine-datatable-context-menu-cursor.m_4e7aa4ef.mantine-Table-td:nth-child(12) > .m_6d731127.mantine-Stack-root > .m_db6d6462.mantine-Progress-root[radius=\"sm\"] > .m_2242eb65.mantine-Progress-section[role=\"progressbar\"]"
+              ],
+              "html": "<div class=\"m_2242eb65 mantine-Progress-section\" role=\"progressbar\" aria-valuemax=\"100\" aria-valuemin=\"0\" aria-valuenow=\"0\" aria-valuetext=\"0%\" style=\"--progress-section-size: 0%; --progress-section-color: var(--mantine-color-orange-filled);\"></div>",
+              "explanation": "Fix any of the following:\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+            },
+            {
+              "target": [
+                ".mantine-datatable-context-menu-cursor.m_4e7aa4ef.mantine-Table-td:nth-child(13) > .m_6d731127.mantine-Stack-root > .m_db6d6462.mantine-Progress-root[radius=\"sm\"] > .m_2242eb65.mantine-Progress-section[role=\"progressbar\"]"
+              ],
+              "html": "<div class=\"m_2242eb65 mantine-Progress-section\" role=\"progressbar\" aria-valuemax=\"100\" aria-valuemin=\"0\" aria-valuenow=\"0\" aria-valuetext=\"0%\" style=\"--progress-section-size: 0%; --progress-section-color: var(--mantine-color-orange-filled);\"></div>",
+              "explanation": "Fix any of the following:\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "td.m_4e7aa4ef > div.m_6d731127 > div.m_db6d6462 > div.m_2242eb65",
+              "snippet": "<div class=\"m_2242eb65 mantine-Progress-section\" role=\"progressbar\" aria-valuemax=\"100\" aria-valuemin=\"0\" aria-valuenow=\"0\" aria-valuetext=\"0%\" style=\"--progress-section-size: 0%; --progress-section-color: var(--mantine-color…;\">",
+              "explanation": "Fix any of the following:\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+            },
+            {
+              "selector": "td.m_4e7aa4ef > div.m_6d731127 > div.m_db6d6462 > div.m_2242eb65",
+              "snippet": "<div class=\"m_2242eb65 mantine-Progress-section\" role=\"progressbar\" aria-valuemax=\"100\" aria-valuemin=\"0\" aria-valuenow=\"0\" aria-valuetext=\"0%\" style=\"--progress-section-size: 0%; --progress-section-color: var(--mantine-color…;\">",
+              "explanation": "Fix any of the following:\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+            }
+          ],
+          "lighthouseDescription": "When a `progressbar` element doesn't have an accessible name, screen readers announce it with a generic name, making it unusable for users who rely on screen readers. [Learn how to label `progressbar` elements](https://dequeuniversity.com/rules/axe/4.11/aria-progressbar-name)."
+        },
+        {
+          "id": "aria-required-children",
+          "screen": "allocation",
+          "description": "Certain ARIA roles must contain particular children",
+          "impact": "critical",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "div[aria-orientation=\"vertical\"]"
+              ],
+              "html": "<div class=\"m_576c9d4 m_89d33d6d mantine-Tabs-list\" data-variant=\"default\" data-orientation=\"vertical\" data-placement=\"left\" role=\"tablist\" aria-orientation=\"vertical\" aria-label=\"panel-tabs-salesorder\" style=\"--tabs-justify: left;\">",
+              "explanation": "Fix any of the following:\n  Element has children which are not allowed: [role=separator], button[tabindex]"
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "div.m_6d731127 > div.m_1b7284a3 > div#mantine-rfsmem9uc > div.m_576c9d4",
+              "snippet": "<div class=\"m_576c9d4 m_89d33d6d mantine-Tabs-list\" data-variant=\"default\" data-orientation=\"vertical\" data-placement=\"left\" role=\"tablist\" aria-orientation=\"vertical\" aria-label=\"panel-tabs-salesorder\" style=\"--tabs-justify: left;\">",
+              "explanation": "Fix any of the following:\n  Element has children which are not allowed: [role=separator], button[tabindex]"
+            }
+          ],
+          "lighthouseDescription": "Some ARIA parent roles must contain specific child roles to perform their intended accessibility functions. [Learn more about roles and required children elements](https://dequeuniversity.com/rules/axe/4.11/aria-required-children)."
+        },
+        {
+          "id": "button-name",
+          "screen": "allocation",
+          "description": "Buttons must have discernible text",
+          "impact": "critical",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                ".m_8d3f4000.mantine-ActionIcon-root[data-size=\"lg\"]"
+              ],
+              "html": "<button class=\"mantine-focus-auto m...\" data-variant=\"transparent\" data-size=\"lg\" type=\"button\" style=\"--ai-size: var(--ai-...\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "target": [
+                ".__m__-_r_d1_ > .mantine-datatable-header-cell-sortable-text.mantine-datatable-nowrap.mantine-datatable-ellipsis > .m_8d3f4000.mantine-ActionIcon-root[data-variant=\"transparent\"]"
+              ],
+              "html": "<button class=\"mantine-focus-auto m...\" data-variant=\"transparent\" data-size=\"sm\" type=\"button\" style=\"--ai-size: var(--ai-...\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "target": [
+                ".mantine-datatable-context-menu-cursor.m_4e7aa4ef.mantine-Table-td:nth-child(3) > .m_4081bf90.mantine-Group-root > .m_8d3f4000.mantine-ActionIcon-root[data-disabled=\"true\"]"
+              ],
+              "html": "<button class=\"mantine-focus-auto m...\" data-variant=\"transparent\" data-size=\"sm\" data-disabled=\"true\" type=\"button\" disabled=\"\" style=\"--ai-size: var(--ai-...\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "target": [
+                ".__m__-_r_gs_ > .mantine-datatable-header-cell-sortable-text.mantine-datatable-nowrap.mantine-datatable-ellipsis > .m_8d3f4000.mantine-ActionIcon-root[data-variant=\"transparent\"]"
+              ],
+              "html": "<button class=\"mantine-focus-auto m...\" data-variant=\"transparent\" data-size=\"sm\" type=\"button\" style=\"--ai-size: var(--ai-...\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "target": [
+                ".m_220c80f2"
+              ],
+              "html": "<button class=\"mantine-focus-auto mantine-active m_220c80f2 m_919a4d88 mantine-Notification-closeButton m_86a44da5 mantine-CloseButton-root m_87cf2631 mantine-UnstyledButton-root\" data-variant=\"subtle\" type=\"button\" color=\"gray\" style=\"--cb-icon-size: calc(1rem * var(--mantine-scale));\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "div#mantine-rfsmem9uc > div.m_576c9d4 > div.m_4081bf90 > button.mantine-focus-auto",
+              "snippet": "<button class=\"mantine-focus-auto mantine-active m_8d3f4000 mantine-ActionIcon-root m_87c…\" data-variant=\"transparent\" data-size=\"lg\" type=\"button\" style=\"--ai-size: var(--ai-size-lg); --ai-bg: transparent; --ai-hover: transparen…;\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "selector": "div.mantine-datatable-header-cell-sortable-group > div.m_8bffd616 > div.mantine-datatable-header-cell-sortable-text > button.mantine-focus-auto",
+              "snippet": "<button class=\"mantine-focus-auto mantine-active m_8d3f4000 mantine-ActionIcon-root m_87c…\" data-variant=\"transparent\" data-size=\"sm\" type=\"button\" style=\"--ai-size: var(--ai-size-sm); --ai-bg: transparent; --ai-hover: transparen…;\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "selector": "tr.m_4e7aa4fd > td.m_4e7aa4ef > div.m_4081bf90 > button.mantine-focus-auto",
+              "snippet": "<button class=\"mantine-focus-auto m_8d3f4000 mantine-ActionIcon-root m_87cf2631 mantine-U…\" data-variant=\"transparent\" data-size=\"sm\" data-disabled=\"true\" type=\"button\" disabled=\"\" style=\"--ai-size: var(--ai-size-sm); --ai-bg: transparent; --ai-hover: transparen…;\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "selector": "div.mantine-datatable-header-cell-sortable-group > div.m_8bffd616 > div.mantine-datatable-header-cell-sortable-text > button.mantine-focus-auto",
+              "snippet": "<button class=\"mantine-focus-auto mantine-active m_8d3f4000 mantine-ActionIcon-root m_87c…\" data-variant=\"transparent\" data-size=\"sm\" type=\"button\" style=\"--ai-size: var(--ai-size-sm); --ai-bg: transparent; --ai-hover: transparen…;\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ],
+          "lighthouseDescription": "When a button doesn't have an accessible name, screen readers announce it as \"button\", making it unusable for users who rely on screen readers. [Learn how to make buttons more accessible](https://dequeuniversity.com/rules/axe/4.11/button-name)."
+        },
+        {
+          "id": "color-contrast",
+          "screen": "allocation",
+          "description": "Elements must meet minimum color contrast ratio thresholds",
+          "impact": "serious",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                ".m_849cf0da > .m_4081bf90.mantine-Group-root > p"
+              ],
+              "html": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\" data-size=\"sm\" style=\"--text-fz: var(--mantine-font-size-sm); --text-lh: var(--mantine-line-height-sm);\">Sales</p>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #4c6ef5, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".m_5add502a"
+              ],
+              "html": "<span class=\"m_5add502a mantine-Badge-label\">Pending</span>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.32 (foreground color: #ffffff, background color: #868e96, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".m_77c9d27d.mantine-Button-root[data-with-left-section=\"true\"] > .m_80f1301b.mantine-Button-inner > .m_811560b9.mantine-Button-label"
+              ],
+              "html": "<span class=\"m_811560b9 mantine-Button-label\">Issue Order</span>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.55 (foreground color: #ffffff, background color: #228be6, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".mantine-datatable-empty-state.m_4451eb3a[data-active=\"true\"] > .m_b6d8b162.mantine-Text-root[data-size=\"sm\"]"
+              ],
+              "html": "<div class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\" data-size=\"sm\" style=\"--text-fz: var(--mantine-font-size-sm); --text-lh: var(--mantine-line-height-sm); color: var(--mantine-color-dimmed);\">No records found</div>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.32 (foreground color: #868e96, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".m_3d733a3a"
+              ],
+              "html": "<div class=\"m_3d733a3a mantine-Notification-description\" data-with-title=\"true\">Successfully logged in</div>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.32 (foreground color: #868e96, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "div.m_8b3717df > a.mantine-focus-auto > div.m_4081bf90 > p.mantine-focus-auto",
+              "snippet": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\" data-size=\"sm\" style=\"--text-fz: var(--mantine-font-size-sm); --text-lh: var(--mantine-line-heig…;\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #4c6ef5, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "selector": "div.m_4081bf90 > div.m_4081bf90 > div.m_347db0ec > span.m_5add502a",
+              "snippet": "<span class=\"m_5add502a mantine-Badge-label\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.32 (foreground color: #ffffff, background color: #868e96, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "selector": "div.m_4081bf90 > button.mantine-focus-auto > span.m_80f1301b > span.m_811560b9",
+              "snippet": "<span class=\"m_811560b9 mantine-Button-label\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.55 (foreground color: #ffffff, background color: #228be6, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "selector": "div > div.mantine-datatable > div.mantine-datatable-empty-state > div.mantine-focus-auto",
+              "snippet": "<div class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\" data-size=\"sm\" style=\"--text-fz: var(--mantine-font-size-sm); --text-lh: var(--mantine-line-heig…;\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.32 (foreground color: #868e96, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "lighthouseDescription": "Low-contrast text is difficult or impossible for many users to read. [Learn how to provide sufficient color contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast)."
+        },
+        {
+          "id": "empty-table-header",
+          "screen": "allocation",
+          "description": "Table header text should not be empty",
+          "impact": "minor",
+          "tools": [
+            "axe"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "table[data-striped=\"true\"] > thead > .m_4e7aa4fd.mantine-Table-tr[data-with-row-border=\"true\"] > th[data-accessor=\"--actions--\"][data-pinned=\"right\"][data-pinned-shadow=\"right\"]"
+              ],
+              "html": "<th class=\"m_4e7aa4f3 mantine-Table-th\" data-with-column-border=\"true\" data-accessor=\"--actions--\" style=\"width: 50px; min-width: 50px; max-width: 50px; position: sticky; right: -0.4px; overflow: visible;\" data-pinned=\"right\" data-pinned-shadow=\"right\">",
+              "explanation": "Fix any of the following:\n  Element does not have text that is visible to screen readers"
+            },
+            {
+              "target": [
+                "#mantine-ua23joiuy-panel-extra-items > .m_4ba554d4.mantine-Accordion-content > .m_6d731127.mantine-Stack-root > div:nth-child(2) > .mantine-datatable.mantine-datatable-with-border > .mantine-datatable-scroll-area.m_d57069b5.mantine-ScrollArea-root > .m_c0783ff9.mantine-ScrollArea-viewport[data-scrollbars=\"xy\"] > .m_b1336c6.mantine-ScrollArea-content > table > thead > .m_4e7aa4fd.mantine-Table-tr[data-with-row-border=\"true\"] > th[data-accessor=\"--actions--\"][data-pinned=\"right\"][data-pinned-shadow=\"right\"]"
+              ],
+              "html": "<th class=\"m_4e7aa4f3 mantine-Table-th\" data-with-column-border=\"true\" data-accessor=\"--actions--\" style=\"width: 50px; min-width: 50px; max-width: 50px; position: sticky; right: -0.4px; overflow: visible;\" data-pinned=\"right\" data-pinned-shadow=\"right\">",
+              "explanation": "Fix any of the following:\n  Element does not have text that is visible to screen readers"
+            }
+          ],
+          "lighthouseElements": []
+        },
+        {
+          "id": "landmark-one-main",
+          "screen": "allocation",
+          "description": "Document should have one main landmark",
+          "impact": "moderate",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"en\" data-mantine-color-scheme=\"light\">",
+              "explanation": "Fix all of the following:\n  Document does not have a main landmark"
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "html",
+              "snippet": "<html lang=\"en\" data-mantine-color-scheme=\"light\">",
+              "explanation": "Fix all of the following:\n  Document does not have a main landmark"
+            }
+          ],
+          "lighthouseDescription": "One main landmark helps screen reader users navigate a web page. [Learn more about landmarks](https://dequeuniversity.com/rules/axe/4.11/landmark-one-main)."
+        },
+        {
+          "id": "page-has-heading-one",
+          "screen": "allocation",
+          "description": "Page should contain a level-one heading",
+          "impact": "moderate",
+          "tools": [
+            "axe"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"en\" data-mantine-color-scheme=\"light\">",
+              "explanation": "Fix all of the following:\n  Page must have a level-one heading"
+            }
+          ],
+          "lighthouseElements": []
+        },
+        {
+          "id": "region",
+          "screen": "allocation",
+          "description": "All page content should be contained by landmarks",
+          "impact": "moderate",
+          "tools": [
+            "axe"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "#tip-ftu-nav3"
+              ],
+              "html": "<div class=\"main_tabs__1jb1pko8 m_89d60db1 mantine-Tabs-root\" data-variant=\"default\" data-orientation=\"horizontal\" id=\"tip-ftu-nav3\" style=\"--tabs-radius: var(--mantine-radius-default); --tabs-color: var(--mantine-color-indigo-filled);\">",
+              "explanation": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": [
+                "div[data-testid=\"breadcrumb-list\"]"
+              ],
+              "html": "<div class=\"m_1b7284a3 mantine-Paper-root\" data-testid=\"breadcrumb-list\" style=\"--paper-radius: var(--mantine-radius-xs); --paper-shadow: var(--mantine-shadow-xs); padding: calc(0.4375rem * var(--mantine-scale));\">",
+              "explanation": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": [
+                ".m_1b7284a3.mantine-Paper-root:nth-child(2) > .m_4081bf90.mantine-Group-root > .m_4081bf90.mantine-Group-root:nth-child(1)"
+              ],
+              "html": "<div class=\"m_4081bf90 mantine-Group-root\" style=\"--group-gap: var(--mantine-spacing-md); --group-align: flex-start; --group-justify: space-between; --group-wrap: nowrap; flex-grow: 1;\">",
+              "explanation": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": [
+                "div[aria-label=\"salesorder\"]"
+              ],
+              "html": "<div class=\"m_1b7284a3 mantine-Paper-root\" aria-label=\"salesorder\" style=\"--paper-radius: var(--mantine-radius-xs); --paper-shadow: var(--mantine-shadow-xs); padding: var(--mantine-spacing-sm);\">",
+              "explanation": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ],
+          "lighthouseElements": []
+        },
+        {
+          "id": "meta-description",
+          "screen": "allocation",
+          "description": "Document does not have a meta description",
+          "impact": "review category and user impact",
+          "tools": [
+            "lighthouse"
+          ],
+          "axeElements": [],
+          "lighthouseElements": [],
+          "lighthouseDescription": "Meta descriptions may be included in search results to concisely summarize page content. [Learn more about the meta description](https://developer.chrome.com/docs/lighthouse/seo/meta-description/)."
+        },
+        {
+          "id": "robots-txt",
+          "screen": "allocation",
+          "description": "robots.txt is not valid",
+          "impact": "review category and user impact",
+          "tools": [
+            "lighthouse"
+          ],
+          "axeElements": [],
+          "lighthouseElements": [
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ],
+          "lighthouseDescription": "If your robots.txt file is malformed, crawlers may not be able to understand how you want your website to be crawled or indexed. [Learn more about robots.txt](https://developer.chrome.com/docs/lighthouse/seo/invalid-robots-txt/)."
+        }
+      ],
+      "counts": {
+        "before": 11,
+        "after": 11,
+        "overlapBefore": 6,
+        "overlapAfter": 6
+      },
+      "resolved": [],
+      "new": [],
+      "scores": {
+        "accessibility": {
+          "before": 0.78,
+          "after": 0.78
+        },
+        "best-practices": {
+          "before": 1,
+          "after": 1
+        },
+        "seo": {
+          "before": 0.83,
+          "after": 0.83
+        }
+      }
+    },
+    "completion": {
+      "beforeFindings": [
+        {
+          "id": "aria-required-children",
+          "screen": "completion",
+          "description": "Certain ARIA roles must contain particular children",
+          "impact": "critical",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "div[aria-orientation=\"vertical\"]"
+              ],
+              "html": "<div class=\"m_576c9d4 m_89d33d6d mantine-Tabs-list\" data-variant=\"default\" data-orientation=\"vertical\" data-placement=\"left\" role=\"tablist\" aria-orientation=\"vertical\" aria-label=\"panel-tabs-salesordershipment\" style=\"--tabs-justify: left;\">",
+              "explanation": "Fix any of the following:\n  Element has children which are not allowed: [role=separator], button[tabindex]"
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "div.m_6d731127 > div.m_1b7284a3 > div#mantine-n8ifh6hsp > div.m_576c9d4",
+              "snippet": "<div class=\"m_576c9d4 m_89d33d6d mantine-Tabs-list\" data-variant=\"default\" data-orientation=\"vertical\" data-placement=\"left\" role=\"tablist\" aria-orientation=\"vertical\" aria-label=\"panel-tabs-salesordershipment\" style=\"--tabs-justify: left;\">",
+              "explanation": "Fix any of the following:\n  Element has children which are not allowed: [role=separator], button[tabindex]"
+            }
+          ],
+          "lighthouseDescription": "Some ARIA parent roles must contain specific child roles to perform their intended accessibility functions. [Learn more about roles and required children elements](https://dequeuniversity.com/rules/axe/4.11/aria-required-children)."
+        },
+        {
+          "id": "button-name",
+          "screen": "completion",
+          "description": "Buttons must have discernible text",
+          "impact": "critical",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                ".m_8d3f4000.mantine-ActionIcon-root[data-size=\"lg\"]"
+              ],
+              "html": "<button class=\"mantine-focus-auto m...\" data-variant=\"transparent\" data-size=\"lg\" type=\"button\" style=\"--ai-size: var(--ai-...\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "target": [
+                "td:nth-child(3) > .m_8d3f4000.mantine-ActionIcon-root[data-variant=\"transparent\"]"
+              ],
+              "html": "<button class=\"mantine-focus-auto m...\" data-variant=\"transparent\" data-size=\"sm\" type=\"button\" style=\"--ai-size: var(--ai-...\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "target": [
+                ".m_220c80f2"
+              ],
+              "html": "<button class=\"mantine-focus-auto mantine-active m_220c80f2 m_919a4d88 mantine-Notification-closeButton m_86a44da5 mantine-CloseButton-root m_87cf2631 mantine-UnstyledButton-root\" data-variant=\"subtle\" type=\"button\" color=\"gray\" style=\"--cb-icon-size: calc(1rem * var(--mantine-scale));\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "div#mantine-n8ifh6hsp > div.m_576c9d4 > div.m_4081bf90 > button.mantine-focus-auto",
+              "snippet": "<button class=\"mantine-focus-auto mantine-active m_8d3f4000 mantine-ActionIcon-root m_87c…\" data-variant=\"transparent\" data-size=\"lg\" type=\"button\" style=\"--ai-size: var(--ai-size-lg); --ai-bg: transparent; --ai-hover: transparen…;\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "selector": "tbody.m_b2404537 > tr.m_4e7aa4fd > td.m_4e7aa4ef > button.mantine-focus-auto",
+              "snippet": "<button class=\"mantine-focus-auto mantine-active m_8d3f4000 mantine-ActionIcon-root m_87c…\" data-variant=\"transparent\" data-size=\"sm\" type=\"button\" style=\"--ai-size: var(--ai-size-sm); --ai-bg: transparent; --ai-hover: transparen…;\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ],
+          "lighthouseDescription": "When a button doesn't have an accessible name, screen readers announce it as \"button\", making it unusable for users who rely on screen readers. [Learn how to make buttons more accessible](https://dequeuniversity.com/rules/axe/4.11/button-name)."
+        },
+        {
+          "id": "color-contrast",
+          "screen": "completion",
+          "description": "Elements must meet minimum color contrast ratio thresholds",
+          "impact": "serious",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "a[aria-label=\"breadcrumb-0-sales\"] > .m_4081bf90.mantine-Group-root > p[data-size=\"sm\"]"
+              ],
+              "html": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\" data-size=\"sm\" style=\"--text-fz: var(--mantine-font-size-sm); --text-lh: var(--mantine-line-height-sm);\">Sales</p>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #4c6ef5, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".m_f678d540.mantine-Breadcrumbs-breadcrumb[href=\"/web/sales/sales-order/3/\"] > .m_4081bf90.mantine-Group-root > p[data-size=\"sm\"]"
+              ],
+              "html": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\" data-size=\"sm\" style=\"--text-fz: var(--mantine-font-size-sm); --text-lh: var(--mantine-line-height-sm);\">SQE-29c8ecdca98cbefb888953ac</p>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #4c6ef5, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".m_347db0ec.mantine-Badge-root[data-variant=\"filled\"]:nth-child(1) > .m_5add502a.mantine-Badge-label"
+              ],
+              "html": "<span class=\"m_5add502a mantine-Badge-label\">Pending</span>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.32 (foreground color: #ffffff, background color: #868e96, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".m_347db0ec.mantine-Badge-root[data-variant=\"filled\"]:nth-child(2) > .m_5add502a.mantine-Badge-label"
+              ],
+              "html": "<span class=\"m_5add502a mantine-Badge-label\">Checked</span>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #ffffff, background color: #40c057, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[data-with-left-section=\"true\"] > .m_80f1301b.mantine-Button-inner > .m_811560b9.mantine-Button-label"
+              ],
+              "html": "<span class=\"m_811560b9 mantine-Button-label\">Send Shipment</span>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #ffffff, background color: #40c057, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".m_849cf0da.mantine-Anchor-root[href=\"/web/sales/sales-order/3/\"] > p"
+              ],
+              "html": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\">SQE-29c8ecdca98cbefb888953ac</p>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.1 (foreground color: #4c6ef5, background color: #f8f9fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "a[href=\"/web/company/3/\"] > p"
+              ],
+              "html": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\">SQE-29c8ecdca98cbefb888953ac</p>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #4c6ef5, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".m_1b7284a3.mantine-Paper-root[data-with-border=\"true\"]:nth-child(3) > .m_6d731127.mantine-Stack-root > table > tbody > tr > td:nth-child(2) > .m_4081bf90.mantine-Group-root > .m_4081bf90.mantine-Group-root > p[data-size=\"sm\"]"
+              ],
+              "html": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\" data-size=\"sm\" style=\"--text-fz: var(--mantine-font-size-sm); --text-lh: var(--mantine-line-height-sm); color: var(--mantine-color-red-text);\">Not specified</p>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.11 (foreground color: #fa5252, background color: #f8f9fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".m_3d733a3a"
+              ],
+              "html": "<div class=\"m_3d733a3a mantine-Notification-description\" data-with-title=\"true\">Successfully logged in</div>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.32 (foreground color: #868e96, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "div.m_8b3717df > a.mantine-focus-auto > div.m_4081bf90 > p.mantine-focus-auto",
+              "snippet": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\" data-size=\"sm\" style=\"--text-fz: var(--mantine-font-size-sm); --text-lh: var(--mantine-line-heig…;\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #4c6ef5, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "selector": "div.m_8b3717df > a.mantine-focus-auto > div.m_4081bf90 > p.mantine-focus-auto",
+              "snippet": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\" data-size=\"sm\" style=\"--text-fz: var(--mantine-font-size-sm); --text-lh: var(--mantine-line-heig…;\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #4c6ef5, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "selector": "div.m_4081bf90 > div.m_4081bf90 > div.m_347db0ec > span.m_5add502a",
+              "snippet": "<span class=\"m_5add502a mantine-Badge-label\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.32 (foreground color: #ffffff, background color: #868e96, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "selector": "div.m_4081bf90 > div.m_4081bf90 > div.m_347db0ec > span.m_5add502a",
+              "snippet": "<span class=\"m_5add502a mantine-Badge-label\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #ffffff, background color: #40c057, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "selector": "div.m_4081bf90 > button.mantine-focus-auto > span.m_80f1301b > span.m_811560b9",
+              "snippet": "<span class=\"m_811560b9 mantine-Button-label\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #ffffff, background color: #40c057, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "selector": "tr.m_4e7aa4fd > td.m_4e7aa4ef > a.mantine-focus-auto > p.mantine-focus-auto",
+              "snippet": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.1 (foreground color: #4c6ef5, background color: #f8f9fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "selector": "tr.m_4e7aa4fd > td.m_4e7aa4ef > a.mantine-focus-auto > p.mantine-focus-auto",
+              "snippet": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #4c6ef5, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "selector": "td.m_4e7aa4ef > div.m_4081bf90 > div.m_4081bf90 > p.mantine-focus-auto",
+              "snippet": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\" data-size=\"sm\" style=\"--text-fz: var(--mantine-font-size-sm); --text-lh: var(--mantine-line-heig…;\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.11 (foreground color: #fa5252, background color: #f8f9fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "lighthouseDescription": "Low-contrast text is difficult or impossible for many users to read. [Learn how to provide sufficient color contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast)."
+        },
+        {
+          "id": "image-alt",
+          "screen": "completion",
+          "description": "Images must have alternative text",
+          "impact": "critical",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                ".m_9e117634"
+              ],
+              "html": "<img class=\"m_9e117634 mantine-Image-root\" src=\"http://localhost:8000/static/img/blank_image.png\" style=\"--image-object-fit: contain; opacity: 1; transition: opacity 0.2s; max-width: calc(16rem * var(--mantine-scale)); max-height: calc(16rem * var(--mantine-scale));\">",
+              "explanation": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "div.m_96bdd299 > div.m_71ac47fc > div.m_6d731127 > img.m_9e117634",
+              "snippet": "<img class=\"m_9e117634 mantine-Image-root\" src=\"http://localhost:8000/static/img/blank_image.png\" style=\"--image-object-fit: contain; opacity: 1; transition: opacity 0.2s;\">",
+              "explanation": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ],
+          "lighthouseDescription": "Informative elements should aim for short, descriptive alternate text. Decorative elements can be ignored with an empty alt attribute. [Learn more about the `alt` attribute](https://dequeuniversity.com/rules/axe/4.11/image-alt)."
+        },
+        {
+          "id": "landmark-one-main",
+          "screen": "completion",
+          "description": "Document should have one main landmark",
+          "impact": "moderate",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"en\" data-mantine-color-scheme=\"light\">",
+              "explanation": "Fix all of the following:\n  Document does not have a main landmark"
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "html",
+              "snippet": "<html lang=\"en\" data-mantine-color-scheme=\"light\">",
+              "explanation": "Fix all of the following:\n  Document does not have a main landmark"
+            }
+          ],
+          "lighthouseDescription": "One main landmark helps screen reader users navigate a web page. [Learn more about landmarks](https://dequeuniversity.com/rules/axe/4.11/landmark-one-main)."
+        },
+        {
+          "id": "page-has-heading-one",
+          "screen": "completion",
+          "description": "Page should contain a level-one heading",
+          "impact": "moderate",
+          "tools": [
+            "axe"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"en\" data-mantine-color-scheme=\"light\">",
+              "explanation": "Fix all of the following:\n  Page must have a level-one heading"
+            }
+          ],
+          "lighthouseElements": []
+        },
+        {
+          "id": "region",
+          "screen": "completion",
+          "description": "All page content should be contained by landmarks",
+          "impact": "moderate",
+          "tools": [
+            "axe"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "#tip-ftu-nav3"
+              ],
+              "html": "<div class=\"main_tabs__1jb1pko8 m_89d60db1 mantine-Tabs-root\" data-variant=\"default\" data-orientation=\"horizontal\" id=\"tip-ftu-nav3\" style=\"--tabs-radius: var(--mantine-radius-default); --tabs-color: var(--mantine-color-indigo-filled);\">",
+              "explanation": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": [
+                "div[data-testid=\"breadcrumb-list\"]"
+              ],
+              "html": "<div class=\"m_1b7284a3 mantine-Paper-root\" data-testid=\"breadcrumb-list\" style=\"--paper-radius: var(--mantine-radius-xs); --paper-shadow: var(--mantine-shadow-xs); padding: calc(0.4375rem * var(--mantine-scale));\">",
+              "explanation": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": [
+                ".m_1b7284a3.mantine-Paper-root:nth-child(2) > .m_4081bf90.mantine-Group-root > .m_4081bf90.mantine-Group-root:nth-child(1)"
+              ],
+              "html": "<div class=\"m_4081bf90 mantine-Group-root\" style=\"--group-gap: var(--mantine-spacing-md); --group-align: flex-start; --group-justify: space-between; --group-wrap: nowrap; flex-grow: 1;\">",
+              "explanation": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": [
+                "div[aria-label=\"salesordershipment\"]"
+              ],
+              "html": "<div class=\"m_1b7284a3 mantine-Paper-root\" aria-label=\"salesordershipment\" style=\"--paper-radius: var(--mantine-radius-xs); --paper-shadow: var(--mantine-shadow-xs); padding: var(--mantine-spacing-sm);\">",
+              "explanation": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ],
+          "lighthouseElements": []
+        },
+        {
+          "id": "td-has-header",
+          "screen": "completion",
+          "description": "`<td>` elements in a large `<table>` do not have table headers.",
+          "impact": "review category and user impact",
+          "tools": [
+            "lighthouse"
+          ],
+          "axeElements": [],
+          "lighthouseElements": [
+            {
+              "selector": "div.m_2415a157 > div.m_1b7284a3 > div.m_6d731127 > table.m_b23fa0ef",
+              "snippet": "<table class=\"m_b23fa0ef mantine-Table-table\" style=\"--table-horizontal-spacing: var(--mantine-spacing-sm);\">",
+              "explanation": "Fix all of the following:\n  Some non-empty data cells do not have table headers"
+            }
+          ],
+          "lighthouseDescription": "Screen readers have features to make navigating tables easier. Ensuring that `<td>` elements in a large table (3 or more cells in width and height) have an associated table header may improve the experience for screen reader users. [Learn more about table headers](https://dequeuniversity.com/rules/axe/4.11/td-has-header)."
+        },
+        {
+          "id": "meta-description",
+          "screen": "completion",
+          "description": "Document does not have a meta description",
+          "impact": "review category and user impact",
+          "tools": [
+            "lighthouse"
+          ],
+          "axeElements": [],
+          "lighthouseElements": [],
+          "lighthouseDescription": "Meta descriptions may be included in search results to concisely summarize page content. [Learn more about the meta description](https://developer.chrome.com/docs/lighthouse/seo/meta-description/)."
+        },
+        {
+          "id": "robots-txt",
+          "screen": "completion",
+          "description": "robots.txt is not valid",
+          "impact": "review category and user impact",
+          "tools": [
+            "lighthouse"
+          ],
+          "axeElements": [],
+          "lighthouseElements": [
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ],
+          "lighthouseDescription": "If your robots.txt file is malformed, crawlers may not be able to understand how you want your website to be crawled or indexed. [Learn more about robots.txt](https://developer.chrome.com/docs/lighthouse/seo/invalid-robots-txt/)."
+        }
+      ],
+      "afterFindings": [
+        {
+          "id": "aria-required-children",
+          "screen": "completion",
+          "description": "Certain ARIA roles must contain particular children",
+          "impact": "critical",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "div[aria-orientation=\"vertical\"]"
+              ],
+              "html": "<div class=\"m_576c9d4 m_89d33d6d mantine-Tabs-list\" data-variant=\"default\" data-orientation=\"vertical\" data-placement=\"left\" role=\"tablist\" aria-orientation=\"vertical\" aria-label=\"panel-tabs-salesordershipment\" style=\"--tabs-justify: left;\">",
+              "explanation": "Fix any of the following:\n  Element has children which are not allowed: [role=separator], button[tabindex]"
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "div.m_6d731127 > div.m_1b7284a3 > div#mantine-a0vtjlql5 > div.m_576c9d4",
+              "snippet": "<div class=\"m_576c9d4 m_89d33d6d mantine-Tabs-list\" data-variant=\"default\" data-orientation=\"vertical\" data-placement=\"left\" role=\"tablist\" aria-orientation=\"vertical\" aria-label=\"panel-tabs-salesordershipment\" style=\"--tabs-justify: left;\">",
+              "explanation": "Fix any of the following:\n  Element has children which are not allowed: [role=separator], button[tabindex]"
+            }
+          ],
+          "lighthouseDescription": "Some ARIA parent roles must contain specific child roles to perform their intended accessibility functions. [Learn more about roles and required children elements](https://dequeuniversity.com/rules/axe/4.11/aria-required-children)."
+        },
+        {
+          "id": "button-name",
+          "screen": "completion",
+          "description": "Buttons must have discernible text",
+          "impact": "critical",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                ".m_8d3f4000.mantine-ActionIcon-root[data-size=\"lg\"]"
+              ],
+              "html": "<button class=\"mantine-focus-auto m...\" data-variant=\"transparent\" data-size=\"lg\" type=\"button\" style=\"--ai-size: var(--ai-...\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "target": [
+                "td:nth-child(3) > .m_8d3f4000.mantine-ActionIcon-root[data-variant=\"transparent\"]"
+              ],
+              "html": "<button class=\"mantine-focus-auto m...\" data-variant=\"transparent\" data-size=\"sm\" type=\"button\" style=\"--ai-size: var(--ai-...\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "target": [
+                ".m_220c80f2"
+              ],
+              "html": "<button class=\"mantine-focus-auto mantine-active m_220c80f2 m_919a4d88 mantine-Notification-closeButton m_86a44da5 mantine-CloseButton-root m_87cf2631 mantine-UnstyledButton-root\" data-variant=\"subtle\" type=\"button\" color=\"gray\" style=\"--cb-icon-size: calc(1rem * var(--mantine-scale));\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "div#mantine-a0vtjlql5 > div.m_576c9d4 > div.m_4081bf90 > button.mantine-focus-auto",
+              "snippet": "<button class=\"mantine-focus-auto mantine-active m_8d3f4000 mantine-ActionIcon-root m_87c…\" data-variant=\"transparent\" data-size=\"lg\" type=\"button\" style=\"--ai-size: var(--ai-size-lg); --ai-bg: transparent; --ai-hover: transparen…;\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "selector": "tbody.m_b2404537 > tr.m_4e7aa4fd > td.m_4e7aa4ef > button.mantine-focus-auto",
+              "snippet": "<button class=\"mantine-focus-auto mantine-active m_8d3f4000 mantine-ActionIcon-root m_87c…\" data-variant=\"transparent\" data-size=\"sm\" type=\"button\" style=\"--ai-size: var(--ai-size-sm); --ai-bg: transparent; --ai-hover: transparen…;\">",
+              "explanation": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ],
+          "lighthouseDescription": "When a button doesn't have an accessible name, screen readers announce it as \"button\", making it unusable for users who rely on screen readers. [Learn how to make buttons more accessible](https://dequeuniversity.com/rules/axe/4.11/button-name)."
+        },
+        {
+          "id": "color-contrast",
+          "screen": "completion",
+          "description": "Elements must meet minimum color contrast ratio thresholds",
+          "impact": "serious",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "a[aria-label=\"breadcrumb-0-sales\"] > .m_4081bf90.mantine-Group-root > p[data-size=\"sm\"]"
+              ],
+              "html": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\" data-size=\"sm\" style=\"--text-fz: var(--mantine-font-size-sm); --text-lh: var(--mantine-line-height-sm);\">Sales</p>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #4c6ef5, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".m_f678d540.mantine-Breadcrumbs-breadcrumb[href=\"/web/sales/sales-order/3/\"] > .m_4081bf90.mantine-Group-root > p[data-size=\"sm\"]"
+              ],
+              "html": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\" data-size=\"sm\" style=\"--text-fz: var(--mantine-font-size-sm); --text-lh: var(--mantine-line-height-sm);\">SQE-29c8ecdca98cbefb888953ac</p>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #4c6ef5, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".m_347db0ec.mantine-Badge-root[data-variant=\"filled\"]:nth-child(1) > .m_5add502a.mantine-Badge-label"
+              ],
+              "html": "<span class=\"m_5add502a mantine-Badge-label\">Pending</span>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.32 (foreground color: #ffffff, background color: #868e96, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".m_347db0ec.mantine-Badge-root[data-variant=\"filled\"]:nth-child(2) > .m_5add502a.mantine-Badge-label"
+              ],
+              "html": "<span class=\"m_5add502a mantine-Badge-label\">Checked</span>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #ffffff, background color: #40c057, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "button[data-with-left-section=\"true\"] > .m_80f1301b.mantine-Button-inner > .m_811560b9.mantine-Button-label"
+              ],
+              "html": "<span class=\"m_811560b9 mantine-Button-label\">Send Shipment</span>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #ffffff, background color: #40c057, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".m_849cf0da.mantine-Anchor-root[href=\"/web/sales/sales-order/3/\"] > p"
+              ],
+              "html": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\">SQE-29c8ecdca98cbefb888953ac</p>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.1 (foreground color: #4c6ef5, background color: #f8f9fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                "a[href=\"/web/company/3/\"] > p"
+              ],
+              "html": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\">SQE-29c8ecdca98cbefb888953ac</p>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #4c6ef5, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".m_1b7284a3.mantine-Paper-root[data-with-border=\"true\"]:nth-child(3) > .m_6d731127.mantine-Stack-root > table > tbody > tr > td:nth-child(2) > .m_4081bf90.mantine-Group-root > .m_4081bf90.mantine-Group-root > p[data-size=\"sm\"]"
+              ],
+              "html": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\" data-size=\"sm\" style=\"--text-fz: var(--mantine-font-size-sm); --text-lh: var(--mantine-line-height-sm); color: var(--mantine-color-red-text);\">Not specified</p>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.11 (foreground color: #fa5252, background color: #f8f9fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "target": [
+                ".m_3d733a3a"
+              ],
+              "html": "<div class=\"m_3d733a3a mantine-Notification-description\" data-with-title=\"true\">Successfully logged in</div>",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.32 (foreground color: #868e96, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "div.m_8b3717df > a.mantine-focus-auto > div.m_4081bf90 > p.mantine-focus-auto",
+              "snippet": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\" data-size=\"sm\" style=\"--text-fz: var(--mantine-font-size-sm); --text-lh: var(--mantine-line-heig…;\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #4c6ef5, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "selector": "div.m_8b3717df > a.mantine-focus-auto > div.m_4081bf90 > p.mantine-focus-auto",
+              "snippet": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\" data-size=\"sm\" style=\"--text-fz: var(--mantine-font-size-sm); --text-lh: var(--mantine-line-heig…;\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #4c6ef5, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "selector": "div.m_4081bf90 > div.m_4081bf90 > div.m_347db0ec > span.m_5add502a",
+              "snippet": "<span class=\"m_5add502a mantine-Badge-label\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.32 (foreground color: #ffffff, background color: #868e96, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "selector": "div.m_4081bf90 > div.m_4081bf90 > div.m_347db0ec > span.m_5add502a",
+              "snippet": "<span class=\"m_5add502a mantine-Badge-label\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #ffffff, background color: #40c057, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "selector": "div.m_4081bf90 > button.mantine-focus-auto > span.m_80f1301b > span.m_811560b9",
+              "snippet": "<span class=\"m_811560b9 mantine-Button-label\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #ffffff, background color: #40c057, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "selector": "tr.m_4e7aa4fd > td.m_4e7aa4ef > a.mantine-focus-auto > p.mantine-focus-auto",
+              "snippet": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.1 (foreground color: #4c6ef5, background color: #f8f9fa, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "selector": "tr.m_4e7aa4fd > td.m_4e7aa4ef > a.mantine-focus-auto > p.mantine-focus-auto",
+              "snippet": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.32 (foreground color: #4c6ef5, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "selector": "td.m_4e7aa4ef > div.m_4081bf90 > div.m_4081bf90 > p.mantine-focus-auto",
+              "snippet": "<p class=\"mantine-focus-auto m_b6d8b162 mantine-Text-root\" data-size=\"sm\" style=\"--text-fz: var(--mantine-font-size-sm); --text-lh: var(--mantine-line-heig…;\">",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.11 (foreground color: #fa5252, background color: #f8f9fa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "lighthouseDescription": "Low-contrast text is difficult or impossible for many users to read. [Learn how to provide sufficient color contrast](https://dequeuniversity.com/rules/axe/4.11/color-contrast)."
+        },
+        {
+          "id": "landmark-one-main",
+          "screen": "completion",
+          "description": "Document should have one main landmark",
+          "impact": "moderate",
+          "tools": [
+            "axe",
+            "lighthouse"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"en\" data-mantine-color-scheme=\"light\">",
+              "explanation": "Fix all of the following:\n  Document does not have a main landmark"
+            }
+          ],
+          "lighthouseElements": [
+            {
+              "selector": "html",
+              "snippet": "<html lang=\"en\" data-mantine-color-scheme=\"light\">",
+              "explanation": "Fix all of the following:\n  Document does not have a main landmark"
+            }
+          ],
+          "lighthouseDescription": "One main landmark helps screen reader users navigate a web page. [Learn more about landmarks](https://dequeuniversity.com/rules/axe/4.11/landmark-one-main)."
+        },
+        {
+          "id": "page-has-heading-one",
+          "screen": "completion",
+          "description": "Page should contain a level-one heading",
+          "impact": "moderate",
+          "tools": [
+            "axe"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "html"
+              ],
+              "html": "<html lang=\"en\" data-mantine-color-scheme=\"light\">",
+              "explanation": "Fix all of the following:\n  Page must have a level-one heading"
+            }
+          ],
+          "lighthouseElements": []
+        },
+        {
+          "id": "region",
+          "screen": "completion",
+          "description": "All page content should be contained by landmarks",
+          "impact": "moderate",
+          "tools": [
+            "axe"
+          ],
+          "axeElements": [
+            {
+              "target": [
+                "#tip-ftu-nav3"
+              ],
+              "html": "<div class=\"main_tabs__1jb1pko8 m_89d60db1 mantine-Tabs-root\" data-variant=\"default\" data-orientation=\"horizontal\" id=\"tip-ftu-nav3\" style=\"--tabs-radius: var(--mantine-radius-default); --tabs-color: var(--mantine-color-indigo-filled);\">",
+              "explanation": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": [
+                "div[data-testid=\"breadcrumb-list\"]"
+              ],
+              "html": "<div class=\"m_1b7284a3 mantine-Paper-root\" data-testid=\"breadcrumb-list\" style=\"--paper-radius: var(--mantine-radius-xs); --paper-shadow: var(--mantine-shadow-xs); padding: calc(0.4375rem * var(--mantine-scale));\">",
+              "explanation": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": [
+                ".m_1b7284a3.mantine-Paper-root:nth-child(2) > .m_4081bf90.mantine-Group-root > .m_4081bf90.mantine-Group-root:nth-child(1)"
+              ],
+              "html": "<div class=\"m_4081bf90 mantine-Group-root\" style=\"--group-gap: var(--mantine-spacing-md); --group-align: flex-start; --group-justify: space-between; --group-wrap: nowrap; flex-grow: 1;\">",
+              "explanation": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": [
+                "div[aria-label=\"salesordershipment\"]"
+              ],
+              "html": "<div class=\"m_1b7284a3 mantine-Paper-root\" aria-label=\"salesordershipment\" style=\"--paper-radius: var(--mantine-radius-xs); --paper-shadow: var(--mantine-shadow-xs); padding: var(--mantine-spacing-sm);\">",
+              "explanation": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ],
+          "lighthouseElements": []
+        },
+        {
+          "id": "td-has-header",
+          "screen": "completion",
+          "description": "`<td>` elements in a large `<table>` do not have table headers.",
+          "impact": "review category and user impact",
+          "tools": [
+            "lighthouse"
+          ],
+          "axeElements": [],
+          "lighthouseElements": [
+            {
+              "selector": "div.m_2415a157 > div.m_1b7284a3 > div.m_6d731127 > table.m_b23fa0ef",
+              "snippet": "<table class=\"m_b23fa0ef mantine-Table-table\" style=\"--table-horizontal-spacing: var(--mantine-spacing-sm);\">",
+              "explanation": "Fix all of the following:\n  Some non-empty data cells do not have table headers"
+            }
+          ],
+          "lighthouseDescription": "Screen readers have features to make navigating tables easier. Ensuring that `<td>` elements in a large table (3 or more cells in width and height) have an associated table header may improve the experience for screen reader users. [Learn more about table headers](https://dequeuniversity.com/rules/axe/4.11/td-has-header)."
+        },
+        {
+          "id": "meta-description",
+          "screen": "completion",
+          "description": "Document does not have a meta description",
+          "impact": "review category and user impact",
+          "tools": [
+            "lighthouse"
+          ],
+          "axeElements": [],
+          "lighthouseElements": [],
+          "lighthouseDescription": "Meta descriptions may be included in search results to concisely summarize page content. [Learn more about the meta description](https://developer.chrome.com/docs/lighthouse/seo/meta-description/)."
+        },
+        {
+          "id": "robots-txt",
+          "screen": "completion",
+          "description": "robots.txt is not valid",
+          "impact": "review category and user impact",
+          "tools": [
+            "lighthouse"
+          ],
+          "axeElements": [],
+          "lighthouseElements": [
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ],
+          "lighthouseDescription": "If your robots.txt file is malformed, crawlers may not be able to understand how you want your website to be crawled or indexed. [Learn more about robots.txt](https://developer.chrome.com/docs/lighthouse/seo/invalid-robots-txt/)."
+        }
+      ],
+      "counts": {
+        "before": 10,
+        "after": 9,
+        "overlapBefore": 5,
+        "overlapAfter": 4
+      },
+      "resolved": [
+        "image-alt"
+      ],
+      "new": [],
+      "scores": {
+        "accessibility": {
+          "before": 0.78,
+          "after": 0.84
+        },
+        "best-practices": {
+          "before": 1,
+          "after": 1
+        },
+        "seo": {
+          "before": 0.75,
+          "after": 0.83
+        }
+      }
+    }
+  }
+}

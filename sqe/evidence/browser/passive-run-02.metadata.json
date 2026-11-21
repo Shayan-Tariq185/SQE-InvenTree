@@ -1,0 +1,13 @@
+{
+  "command": "node",
+  "args": [
+    "scripts/run-browser.mjs",
+    "passive-02",
+    "--zap"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-21T10:30:06.227Z",
+  "finished": "2026-11-21T10:57:29.853Z",
+  "exitCode": 1,
+  "signal": null
+}

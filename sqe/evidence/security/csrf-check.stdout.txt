@@ -1,0 +1,110 @@
+{
+  "captured": "2026-11-21T10:46:17.100Z",
+  "control": "Session-authenticated unsafe requests require CSRF",
+  "scenario": {
+    "customer": 31,
+    "initial_stock": 10,
+    "line": 31,
+    "location": 31,
+    "name": "SQE-6ced89303ee2a80ce87beb71",
+    "order": 31,
+    "part": 31,
+    "required": 4,
+    "shipment": 31,
+    "stock": 35
+  },
+  "role": "operator",
+  "checks": [
+    {
+      "name": "missing-header",
+      "status": 403,
+      "body": {
+        "detail": "CSRF Failed: CSRF token missing."
+      }
+    },
+    {
+      "name": "invalid-header",
+      "status": 403,
+      "body": {
+        "detail": "CSRF Failed: CSRF token from the 'X-Csrftoken' HTTP header incorrect."
+      }
+    }
+  ],
+  "before": {
+    "allocations": [],
+    "lines": [
+      {
+        "pk": 31,
+        "quantity": "4.00000",
+        "shipped": "0.00000"
+      }
+    ],
+    "orders": [
+      {
+        "pk": 31,
+        "reference": "SQE-6ced89303ee2a80ce87beb71",
+        "status": 10
+      }
+    ],
+    "shipments": [
+      {
+        "checked_by_id": 2,
+        "invoice_number": "",
+        "pk": 31,
+        "shipment_date": null,
+        "tracking_number": ""
+      }
+    ],
+    "stock": [
+      {
+        "customer_id": null,
+        "location_id": 31,
+        "parent_id": null,
+        "pk": 35,
+        "quantity": "10.00000",
+        "sales_order_id": null
+      }
+    ]
+  },
+  "after": {
+    "allocations": [],
+    "lines": [
+      {
+        "pk": 31,
+        "quantity": "4.00000",
+        "shipped": "0.00000"
+      }
+    ],
+    "orders": [
+      {
+        "pk": 31,
+        "reference": "SQE-6ced89303ee2a80ce87beb71",
+        "status": 10
+      }
+    ],
+    "shipments": [
+      {
+        "checked_by_id": 2,
+        "invoice_number": "",
+        "pk": 31,
+        "shipment_date": null,
+        "tracking_number": ""
+      }
+    ],
+    "stock": [
+      {
+        "customer_id": null,
+        "location_id": 31,
+        "parent_id": null,
+        "pk": 35,
+        "quantity": "10.00000",
+        "sales_order_id": null
+      }
+    ]
+  },
+  "unchanged": true,
+  "cleanup": {
+    "name": "SQE-6ced89303ee2a80ce87beb71",
+    "remaining": 0
+  }
+}

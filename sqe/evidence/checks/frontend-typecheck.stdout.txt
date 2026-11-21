@@ -1,0 +1,4 @@
+../src/frontend/src/components/details/DetailsImage.tsx(437,11): error TS2322: Type '{ src: string; alt: string | undefined; thumbnail: string | undefined; mah: string; }' is not assignable to type 'IntrinsicAttributes & Readonly<ApiImageProps>'.
+  Property 'alt' does not exist on type 'IntrinsicAttributes & Readonly<ApiImageProps>'.
+../src/frontend/src/components/details/DetailsImage.tsx(460,15): error TS2322: Type '{ src: string; alt: string | undefined; thumbnail: string | undefined; mah: number; maw: number; onClick: (event: any) => void; }' is not assignable to type 'IntrinsicAttributes & Readonly<ApiImageProps>'.
+  Property 'alt' does not exist on type 'IntrinsicAttributes & Readonly<ApiImageProps>'.

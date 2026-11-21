@@ -1,0 +1,108 @@
+[
+  {
+    "tag": "INPUT",
+    "aria": "related-field-stock_item",
+    "text": "",
+    "role": "combobox",
+    "type": "text"
+  },
+  {
+    "tag": "INPUT",
+    "aria": "number-field-quantity",
+    "text": "",
+    "role": null,
+    "type": "text"
+  },
+  {
+    "tag": "BUTTON",
+    "aria": "action-button-remove-this-row",
+    "text": "",
+    "role": null,
+    "type": "button"
+  },
+  {
+    "tag": "INPUT",
+    "aria": "related-field-shipment",
+    "text": "",
+    "role": "combobox",
+    "type": "text"
+  },
+  {
+    "tag": "INPUT",
+    "aria": null,
+    "text": "",
+    "role": "switch",
+    "type": "checkbox"
+  },
+  {
+    "tag": "BUTTON",
+    "aria": null,
+    "text": "Cancel",
+    "role": null,
+    "type": "button"
+  },
+  {
+    "tag": "BUTTON",
+    "aria": null,
+    "text": "Submit",
+    "role": null,
+    "type": "button"
+  },
+  {
+    "tag": "BUTTON",
+    "aria": null,
+    "text": "",
+    "role": null,
+    "type": "button"
+  },
+  {
+    "tag": "INPUT",
+    "aria": "tree-field-source_location",
+    "text": "",
+    "role": null,
+    "type": null
+  },
+  {
+    "tag": "INPUT",
+    "aria": "related-field-stock_item",
+    "text": "",
+    "role": "combobox",
+    "type": "text"
+  },
+  {
+    "tag": "INPUT",
+    "aria": "number-field-quantity",
+    "text": "",
+    "role": null,
+    "type": "text"
+  },
+  {
+    "tag": "BUTTON",
+    "aria": "action-button-remove-this-row",
+    "text": "",
+    "role": null,
+    "type": "button"
+  },
+  {
+    "tag": "INPUT",
+    "aria": "related-field-shipment",
+    "text": "",
+    "role": "combobox",
+    "type": "text"
+  },
+  {
+    "tag": "INPUT",
+    "aria": null,
+    "text": "",
+    "role": "switch",
+    "type": "checkbox"
+  },
+  {
+    "tag": "BUTTON",
+    "aria": null,
+    "text": "Cancel",
+    "role": null,
+    "type": "button"
+  }
+]
+Cleanup: { name: 'SQE-8cb121bca0bb50f5ab97b4bc', remaining: 0 }

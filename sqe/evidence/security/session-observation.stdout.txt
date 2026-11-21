@@ -1,0 +1,40 @@
+{
+  "captured": "2026-11-21T09:56:04.636Z",
+  "baseURL": "http://localhost:5173",
+  "apiURL": "http://localhost:8000",
+  "role": "operator",
+  "username": "sqe_operator",
+  "is_staff": false,
+  "is_superuser": false,
+  "observedLogin": [
+    {
+      "url": "http://localhost:8000/api/auth/v1/auth/login",
+      "status": 200,
+      "setCookie": [
+        "csrftoken=[REDACTED COOKIE VALUE]; expires=Sat, 20 Nov 2027 09:56:02 GMT; Max-Age=31449600; Path=/",
+        "sessionid=[REDACTED COOKIE VALUE]; expires=Sat, 05 Dec 2026 09:56:02 GMT; HttpOnly; Max-Age=1209600; Path=/"
+      ]
+    }
+  ],
+  "cookies": [
+    {
+      "name": "csrftoken",
+      "domain": "localhost",
+      "path": "/",
+      "expires": 1826704562.423867,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sessionid",
+      "domain": "localhost",
+      "path": "/",
+      "expires": 1796464562.424026,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "note": "Cookie values are intentionally omitted. Raw scans and requests use synthetic local accounts."
+}

@@ -1,0 +1,22 @@
+{
+  "command": "docker",
+  "args": [
+    "compose",
+    "-f",
+    "compose.yml",
+    "exec",
+    "-T",
+    "server",
+    "python",
+    "-m",
+    "pip",
+    "list",
+    "--format",
+    "json"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-21T09:54:26.387Z",
+  "finished": "2026-11-21T09:54:27.860Z",
+  "exitCode": 0,
+  "signal": null
+}

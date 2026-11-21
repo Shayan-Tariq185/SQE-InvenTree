@@ -1,0 +1,115 @@
+{
+  "captured": "2026-11-21T12:15:51.513Z",
+  "checks": [
+    {
+      "name": "All thirteen latest selected cases pass, with ten specified workflow flows",
+      "passed": true
+    },
+    {
+      "name": "Every selected actor is non-staff and all owned test records were cleaned",
+      "passed": true
+    },
+    {
+      "name": "The correction run is separately recorded as six passed and exit zero",
+      "passed": true
+    },
+    {
+      "name": "Current tests, fixtures and three production source files match the correction-run hashes",
+      "passed": true
+    },
+    {
+      "name": "No new accessibility rule groups on either screen",
+      "passed": true
+    },
+    {
+      "name": "Both tools detect the baseline image issue and neither retains it after improvement",
+      "passed": true
+    },
+    {
+      "name": "Passive queue zero, safe mode, no active scan/spider, both workflow POSTs observed",
+      "passed": true
+    },
+    {
+      "name": "Missing/invalid CSRF denied, state unchanged, scenario cleaned",
+      "passed": true
+    },
+    {
+      "name": "All 177 audited backend entries match the running packages",
+      "passed": true
+    },
+    {
+      "name": "frontend-typecheck-v2 execution exited zero",
+      "passed": true
+    },
+    {
+      "name": "frontend-biome-final execution exited zero",
+      "passed": true
+    },
+    {
+      "name": "team-script-syntax execution exited zero",
+      "passed": true
+    },
+    {
+      "name": "team-python-syntax execution exited zero",
+      "passed": true
+    },
+    {
+      "name": "Only three intended demonstration orders/parts remain",
+      "passed": true
+    },
+    {
+      "name": "Local service responds HTTP 200: http://localhost:5173/web/login",
+      "passed": true
+    },
+    {
+      "name": "Local service responds HTTP 200: http://localhost:8000/api/",
+      "passed": true
+    }
+  ],
+  "sourceChecks": [
+    {
+      "file": "shared/api.mjs",
+      "matches": true
+    },
+    {
+      "file": "shared/environment.mjs",
+      "matches": true
+    },
+    {
+      "file": "shared/fixtures.ts",
+      "matches": true
+    },
+    {
+      "file": "shared/session-login.mjs",
+      "matches": true
+    },
+    {
+      "file": "shared/workflows.ts",
+      "matches": true
+    },
+    {
+      "file": "tests/member3/access.spec.ts",
+      "matches": true
+    },
+    {
+      "file": "tests/member3/allocation.spec.ts",
+      "matches": true
+    },
+    {
+      "file": "tests/member3/completion.spec.ts",
+      "matches": true
+    },
+    {
+      "file": "../src/frontend/src/components/images/ApiImage.tsx",
+      "matches": true
+    },
+    {
+      "file": "../src/frontend/src/components/details/DetailsImage.tsx",
+      "matches": true
+    },
+    {
+      "file": "../src/frontend/src/pages/sales/SalesOrderShipmentDetailsPanel.tsx",
+      "matches": true
+    }
+  ]
+}

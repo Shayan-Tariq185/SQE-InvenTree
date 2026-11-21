@@ -1,0 +1,11 @@
+{
+  "command": "node",
+  "args": [
+    "scripts/check-handoff.mjs"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-21T12:15:51.445Z",
+  "finished": "2026-11-21T12:15:51.650Z",
+  "exitCode": 0,
+  "signal": null
+}

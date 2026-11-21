@@ -1,0 +1,19 @@
+{
+  "command": "docker",
+  "args": [
+    "compose",
+    "-f",
+    "compose.yml",
+    "exec",
+    "-T",
+    "server",
+    "python",
+    "-c",
+    "import mariadb,json; print(json.dumps(dict(python_connector=mariadb.__version__,native_client=mariadb.mariadbapi_version)))"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-21T10:02:19.402Z",
+  "finished": "2026-11-21T10:02:19.695Z",
+  "exitCode": 0,
+  "signal": null
+}

@@ -10,6 +10,7 @@ import { generateUrl } from '../../functions/urls';
 import { useLocalState } from '../../states/LocalState';
 
 interface ApiImageProps extends ImageProps {
+  alt?: string;
   onClick?: (event: any) => void;
   thumbnail?: string;
 }

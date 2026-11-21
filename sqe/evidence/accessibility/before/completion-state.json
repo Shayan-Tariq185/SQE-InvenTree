@@ -1,0 +1,44 @@
+{
+  "allocations": [
+    {
+      "item_id": 4,
+      "line_id": 3,
+      "pk": 2,
+      "quantity": "4.00000",
+      "shipment_id": 3
+    }
+  ],
+  "lines": [
+    {
+      "pk": 3,
+      "quantity": "4.00000",
+      "shipped": "0.00000"
+    }
+  ],
+  "orders": [
+    {
+      "pk": 3,
+      "reference": "SQE-29c8ecdca98cbefb888953ac",
+      "status": 10
+    }
+  ],
+  "shipments": [
+    {
+      "checked_by_id": 2,
+      "invoice_number": "",
+      "pk": 3,
+      "shipment_date": null,
+      "tracking_number": ""
+    }
+  ],
+  "stock": [
+    {
+      "customer_id": null,
+      "location_id": 3,
+      "parent_id": null,
+      "pk": 4,
+      "quantity": "10.00000",
+      "sales_order_id": null
+    }
+  ]
+}
