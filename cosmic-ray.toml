@@ -1,0 +1,19 @@
+[cosmic-ray]
+module-path = "src/backend/InvenTree/order/models.py"
+timeout = 60.0
+excluded-modules = []
+test-command = "bash tools/mutation/run_tests.sh"
+
+[cosmic-ray.distributor]
+name = "local"
+
+# Custom operators are listed after standard ones
+[cosmic-ray.operators]
+enabled = [
+    "cosmic_ray.operators.arithmetic_operator_replacement",
+    "cosmic_ray.operators.boolean_replacement",
+    "cosmic_ray.operators.comparison_operator_replacement",
+    "cosmic_ray.operators.augmented_assignment_operator_replacement",
+    "cosmic_ray.operators.break_continue_replacement",
+    "cosmic_ray.operators.number_replacer",
+]
