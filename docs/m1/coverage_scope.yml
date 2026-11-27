@@ -1,0 +1,26 @@
+# Coverage scope for M1 unit tests
+# Used by tools/func_coverage.py and by CI quality gate.
+#
+# VERIFY: Confirm that each function name exists in the pinned commit by running:
+#   grep -n "def clean\|def complete_shipment\|def complete_allocation\|def is_complete\|def unallocated_quantity" \
+#        src/backend/InvenTree/order/models.py src/backend/InvenTree/stock/models.py
+
+targets:
+  - file: order/models.py
+    functions:
+      - SalesOrderAllocation.clean
+      - SalesOrderAllocation.complete_allocation
+      - SalesOrderShipment.complete_shipment
+      - SalesOrderShipment.is_complete
+
+  - file: stock/models.py
+    functions:
+      - StockItem.unallocated_quantity
+      - StockItem.allocation_count
+
+# Lines/branches that are intentionally not covered, with written justification.
+# Format: "file:line_number": "reason"
+# Example:
+#   "order/models.py:412": "Defensive check; unreachable via public API because
+#                           the serializer always ensures qty > 0 before calling clean()."
+justified_uncovered: {}
