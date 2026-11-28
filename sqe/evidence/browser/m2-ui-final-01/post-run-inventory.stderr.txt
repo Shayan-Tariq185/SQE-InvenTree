@@ -1,0 +1,6 @@
+INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/home/inventree/data'.
+2026-11-28 00:21:55,318 WARNING INVE-W10 - Config for 'INVENTREE_SECRET_KEY_FILE' not in recommended directory '/home/inventree/data'.
+2026-11-28 00:21:55,418 WARNING INVE-W10 - Config for 'INVENTREE_PLUGIN_FILE' not in recommended directory '/home/inventree/data'.
+2026-11-28 00:21:55,597 WARNING INVE-W10 - Config for 'INVENTREE_OIDC_PRIVATE_KEY_FILE' not in recommended directory '/home/inventree/data'.
+[2m2026-11-28T06:21:57.872645Z[0m [[33m[1mwarning  [0m] [1misGeneratingSchema called outside of expected contexts - this may be a sign of a problem with the ready() function[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-28T06:21:57.873176Z[0m [[33m[1mwarning  [0m] [1msys.argv: ['sqe/scripts/inventory-scenarios.py'][0m [[0m[1m[34minventree[0m][0m

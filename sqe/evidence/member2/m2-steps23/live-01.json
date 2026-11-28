@@ -1,0 +1,6059 @@
+{
+  "collected": 91,
+  "counts": {
+    "pass": 0,
+    "fail": 0,
+    "error": 84,
+    "skip": 7
+  },
+  "tests": [
+    {
+      "test": "test_A-body-absent",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-0be65e9336564eb9bedfcc87"
+        },
+        {
+          "fixture": {
+            "customer": 7,
+            "initial_stock": 10,
+            "line": 7,
+            "location": 7,
+            "name": "SQE-0be65e9336564eb9bedfcc87",
+            "order": 7,
+            "part": 7,
+            "required": 4,
+            "shipment": 7,
+            "stock": 8
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 7,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 7,
+                "reference": "SQE-0be65e9336564eb9bedfcc87",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 7,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 7,
+                "parent_id": null,
+                "pk": 8,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-0be65e9336564eb9bedfcc87",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-body-empty-object",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-84fab0cfa6a2483e9b13bf9d"
+        },
+        {
+          "fixture": {
+            "customer": 8,
+            "initial_stock": 10,
+            "line": 8,
+            "location": 8,
+            "name": "SQE-84fab0cfa6a2483e9b13bf9d",
+            "order": 8,
+            "part": 8,
+            "required": 4,
+            "shipment": 8,
+            "stock": 9
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 8,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 8,
+                "reference": "SQE-84fab0cfa6a2483e9b13bf9d",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 8,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 8,
+                "parent_id": null,
+                "pk": 9,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-84fab0cfa6a2483e9b13bf9d",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-id-existing",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-eaedf0ec65dc4ac6b497d96b"
+        },
+        {
+          "fixture": {
+            "customer": 9,
+            "initial_stock": 10,
+            "line": 9,
+            "location": 9,
+            "name": "SQE-eaedf0ec65dc4ac6b497d96b",
+            "order": 9,
+            "part": 9,
+            "required": 4,
+            "shipment": 9,
+            "stock": 10
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 9,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 9,
+                "reference": "SQE-eaedf0ec65dc4ac6b497d96b",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 9,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 9,
+                "parent_id": null,
+                "pk": 10,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-eaedf0ec65dc4ac6b497d96b",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-id-unknown",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-f46f31ec6a524d86a31eac2c"
+        },
+        {
+          "fixture": {
+            "customer": 10,
+            "initial_stock": 10,
+            "line": 10,
+            "location": 10,
+            "name": "SQE-f46f31ec6a524d86a31eac2c",
+            "order": 10,
+            "part": 10,
+            "required": 4,
+            "shipment": 10,
+            "stock": 11
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 10,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 10,
+                "reference": "SQE-f46f31ec6a524d86a31eac2c",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 10,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 10,
+                "parent_id": null,
+                "pk": 11,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-f46f31ec6a524d86a31eac2c",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-id-wrong-type",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-1343cb2bdb964c018412a74e"
+        },
+        {
+          "fixture": {
+            "customer": 11,
+            "initial_stock": 10,
+            "line": 11,
+            "location": 11,
+            "name": "SQE-1343cb2bdb964c018412a74e",
+            "order": 11,
+            "part": 11,
+            "required": 4,
+            "shipment": 11,
+            "stock": 12
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 11,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 11,
+                "reference": "SQE-1343cb2bdb964c018412a74e",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 11,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 11,
+                "parent_id": null,
+                "pk": 12,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-1343cb2bdb964c018412a74e",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items-minItems-+0",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-1e3bd09e3122499bbc7c8bc0"
+        },
+        {
+          "fixture": {
+            "customer": 12,
+            "initial_stock": 10,
+            "line": 12,
+            "location": 12,
+            "name": "SQE-1e3bd09e3122499bbc7c8bc0",
+            "order": 12,
+            "part": 12,
+            "required": 4,
+            "shipment": 12,
+            "stock": 13
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 12,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 12,
+                "reference": "SQE-1e3bd09e3122499bbc7c8bc0",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 12,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 12,
+                "parent_id": null,
+                "pk": 13,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-1e3bd09e3122499bbc7c8bc0",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items-minItems-+1",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-1d0cc6faeed14671969825ce"
+        },
+        {
+          "fixture": {
+            "customer": 13,
+            "initial_stock": 10,
+            "line": 13,
+            "location": 13,
+            "name": "SQE-1d0cc6faeed14671969825ce",
+            "order": 13,
+            "part": 13,
+            "required": 4,
+            "shipment": 13,
+            "stock": 14
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 13,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 13,
+                "reference": "SQE-1d0cc6faeed14671969825ce",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 13,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 13,
+                "parent_id": null,
+                "pk": 14,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-1d0cc6faeed14671969825ce",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items-minItems--1",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-b1c2a1d89b324f62864164df"
+        },
+        {
+          "fixture": {
+            "customer": 14,
+            "initial_stock": 10,
+            "line": 14,
+            "location": 14,
+            "name": "SQE-b1c2a1d89b324f62864164df",
+            "order": 14,
+            "part": 14,
+            "required": 4,
+            "shipment": 14,
+            "stock": 15
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 14,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 14,
+                "reference": "SQE-b1c2a1d89b324f62864164df",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 14,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 14,
+                "parent_id": null,
+                "pk": 15,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-b1c2a1d89b324f62864164df",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items-null",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-7d1f962c610945cf84e5187b"
+        },
+        {
+          "fixture": {
+            "customer": 15,
+            "initial_stock": 10,
+            "line": 15,
+            "location": 15,
+            "name": "SQE-7d1f962c610945cf84e5187b",
+            "order": 15,
+            "part": 15,
+            "required": 4,
+            "shipment": 15,
+            "stock": 16
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 15,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 15,
+                "reference": "SQE-7d1f962c610945cf84e5187b",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 15,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 15,
+                "parent_id": null,
+                "pk": 16,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-7d1f962c610945cf84e5187b",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items-omitted",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-fb7ebcc636c5479fac8313a5"
+        },
+        {
+          "fixture": {
+            "customer": 16,
+            "initial_stock": 10,
+            "line": 16,
+            "location": 16,
+            "name": "SQE-fb7ebcc636c5479fac8313a5",
+            "order": 16,
+            "part": 16,
+            "required": 4,
+            "shipment": 16,
+            "stock": 17
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 16,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 16,
+                "reference": "SQE-fb7ebcc636c5479fac8313a5",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 16,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 16,
+                "parent_id": null,
+                "pk": 17,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-fb7ebcc636c5479fac8313a5",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items-wrong-type",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-9645e3fc4972459788b0c9c9"
+        },
+        {
+          "fixture": {
+            "customer": 17,
+            "initial_stock": 10,
+            "line": 17,
+            "location": 17,
+            "name": "SQE-9645e3fc4972459788b0c9c9",
+            "order": 17,
+            "part": 17,
+            "required": 4,
+            "shipment": 17,
+            "stock": 18
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 17,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 17,
+                "reference": "SQE-9645e3fc4972459788b0c9c9",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 17,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 17,
+                "parent_id": null,
+                "pk": 18,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-9645e3fc4972459788b0c9c9",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0-wrong-type",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-cfccf78f881249b6bc4b3b2c"
+        },
+        {
+          "fixture": {
+            "customer": 18,
+            "initial_stock": 10,
+            "line": 18,
+            "location": 18,
+            "name": "SQE-cfccf78f881249b6bc4b3b2c",
+            "order": 18,
+            "part": 18,
+            "required": 4,
+            "shipment": 18,
+            "stock": 19
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 18,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 18,
+                "reference": "SQE-cfccf78f881249b6bc4b3b2c",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 18,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 18,
+                "parent_id": null,
+                "pk": 19,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-cfccf78f881249b6bc4b3b2c",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.line_item-null",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-e1bb34d33cdd48f4a346cf3e"
+        },
+        {
+          "fixture": {
+            "customer": 19,
+            "initial_stock": 10,
+            "line": 19,
+            "location": 19,
+            "name": "SQE-e1bb34d33cdd48f4a346cf3e",
+            "order": 19,
+            "part": 19,
+            "required": 4,
+            "shipment": 19,
+            "stock": 20
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 19,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 19,
+                "reference": "SQE-e1bb34d33cdd48f4a346cf3e",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 19,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 19,
+                "parent_id": null,
+                "pk": 20,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-e1bb34d33cdd48f4a346cf3e",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.line_item-omitted",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-7c25f23a7bde4ceaaad5c244"
+        },
+        {
+          "fixture": {
+            "customer": 20,
+            "initial_stock": 10,
+            "line": 20,
+            "location": 20,
+            "name": "SQE-7c25f23a7bde4ceaaad5c244",
+            "order": 20,
+            "part": 20,
+            "required": 4,
+            "shipment": 20,
+            "stock": 21
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 20,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 20,
+                "reference": "SQE-7c25f23a7bde4ceaaad5c244",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 20,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 20,
+                "parent_id": null,
+                "pk": 21,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-7c25f23a7bde4ceaaad5c244",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.line_item-unknown",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-40a9a3499c0d421f8a547fa1"
+        },
+        {
+          "fixture": {
+            "customer": 21,
+            "initial_stock": 10,
+            "line": 21,
+            "location": 21,
+            "name": "SQE-40a9a3499c0d421f8a547fa1",
+            "order": 21,
+            "part": 21,
+            "required": 4,
+            "shipment": 21,
+            "stock": 22
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 21,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 21,
+                "reference": "SQE-40a9a3499c0d421f8a547fa1",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 21,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 21,
+                "parent_id": null,
+                "pk": 22,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-40a9a3499c0d421f8a547fa1",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.line_item-valid",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-c349698a7f1a40fe8f499a2d"
+        },
+        {
+          "fixture": {
+            "customer": 22,
+            "initial_stock": 10,
+            "line": 22,
+            "location": 22,
+            "name": "SQE-c349698a7f1a40fe8f499a2d",
+            "order": 22,
+            "part": 22,
+            "required": 4,
+            "shipment": 22,
+            "stock": 23
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 22,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 22,
+                "reference": "SQE-c349698a7f1a40fe8f499a2d",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 22,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 22,
+                "parent_id": null,
+                "pk": 23,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-c349698a7f1a40fe8f499a2d",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.line_item-wrong-type",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-91c7bd024fdc4921bc9629ab"
+        },
+        {
+          "fixture": {
+            "customer": 23,
+            "initial_stock": 10,
+            "line": 23,
+            "location": 23,
+            "name": "SQE-91c7bd024fdc4921bc9629ab",
+            "order": 23,
+            "part": 23,
+            "required": 4,
+            "shipment": 23,
+            "stock": 24
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 23,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 23,
+                "reference": "SQE-91c7bd024fdc4921bc9629ab",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 23,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 23,
+                "parent_id": null,
+                "pk": 24,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-91c7bd024fdc4921bc9629ab",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.quantity-available-above",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-d023bb5a82cf496a8ae9a640"
+        },
+        {
+          "fixture": {
+            "customer": 24,
+            "initial_stock": 10,
+            "line": 24,
+            "location": 24,
+            "name": "SQE-d023bb5a82cf496a8ae9a640",
+            "order": 24,
+            "part": 24,
+            "required": 4,
+            "shipment": 24,
+            "stock": 25
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 24,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 24,
+                "reference": "SQE-d023bb5a82cf496a8ae9a640",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 24,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 24,
+                "parent_id": null,
+                "pk": 25,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-d023bb5a82cf496a8ae9a640",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.quantity-available-at",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-9ae2c0a9e563462b80b01d8d"
+        },
+        {
+          "fixture": {
+            "customer": 25,
+            "initial_stock": 10,
+            "line": 25,
+            "location": 25,
+            "name": "SQE-9ae2c0a9e563462b80b01d8d",
+            "order": 25,
+            "part": 25,
+            "required": 4,
+            "shipment": 25,
+            "stock": 26
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 25,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 25,
+                "reference": "SQE-9ae2c0a9e563462b80b01d8d",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 25,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 25,
+                "parent_id": null,
+                "pk": 26,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-9ae2c0a9e563462b80b01d8d",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.quantity-available-below",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-a3afe069f9dc470c999f6679"
+        },
+        {
+          "fixture": {
+            "customer": 26,
+            "initial_stock": 10,
+            "line": 26,
+            "location": 26,
+            "name": "SQE-a3afe069f9dc470c999f6679",
+            "order": 26,
+            "part": 26,
+            "required": 4,
+            "shipment": 26,
+            "stock": 27
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 26,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 26,
+                "reference": "SQE-a3afe069f9dc470c999f6679",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 26,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 26,
+                "parent_id": null,
+                "pk": 27,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-a3afe069f9dc470c999f6679",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.quantity-fraction-+0",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-3036da87afad4398a2d7ec81"
+        },
+        {
+          "fixture": {
+            "customer": 27,
+            "initial_stock": 10,
+            "line": 27,
+            "location": 27,
+            "name": "SQE-3036da87afad4398a2d7ec81",
+            "order": 27,
+            "part": 27,
+            "required": 4,
+            "shipment": 27,
+            "stock": 28
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 27,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 27,
+                "reference": "SQE-3036da87afad4398a2d7ec81",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 27,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 27,
+                "parent_id": null,
+                "pk": 28,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-3036da87afad4398a2d7ec81",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.quantity-fraction-+1",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-36a5c0afe8934463977e23bb"
+        },
+        {
+          "fixture": {
+            "customer": 28,
+            "initial_stock": 10,
+            "line": 28,
+            "location": 28,
+            "name": "SQE-36a5c0afe8934463977e23bb",
+            "order": 28,
+            "part": 28,
+            "required": 4,
+            "shipment": 28,
+            "stock": 29
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 28,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 28,
+                "reference": "SQE-36a5c0afe8934463977e23bb",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 28,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 28,
+                "parent_id": null,
+                "pk": 29,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-36a5c0afe8934463977e23bb",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.quantity-fraction--1",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-b6ff212bdeda4c9eaccf27d0"
+        },
+        {
+          "fixture": {
+            "customer": 29,
+            "initial_stock": 10,
+            "line": 29,
+            "location": 29,
+            "name": "SQE-b6ff212bdeda4c9eaccf27d0",
+            "order": 29,
+            "part": 29,
+            "required": 4,
+            "shipment": 29,
+            "stock": 30
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 29,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 29,
+                "reference": "SQE-b6ff212bdeda4c9eaccf27d0",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 29,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 29,
+                "parent_id": null,
+                "pk": 30,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-b6ff212bdeda4c9eaccf27d0",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.quantity-integer-digits-+0",
+      "outcome": "skip",
+      "reason": "pattern integer digits <= 10; fixture stock cannot isolate this limit",
+      "events": []
+    },
+    {
+      "test": "test_A-items.0.quantity-integer-digits-+1",
+      "outcome": "skip",
+      "reason": "pattern integer digits <= 10; fixture stock cannot isolate this limit",
+      "events": []
+    },
+    {
+      "test": "test_A-items.0.quantity-integer-digits--1",
+      "outcome": "skip",
+      "reason": "pattern integer digits <= 10; fixture stock cannot isolate this limit",
+      "events": []
+    },
+    {
+      "test": "test_A-items.0.quantity-json-number",
+      "outcome": "skip",
+      "reason": "DRF coercion accepts this; canonical contract is string",
+      "events": []
+    },
+    {
+      "test": "test_A-items.0.quantity-malformed",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-4c56f20c49624e9db9e4a8dd"
+        },
+        {
+          "fixture": {
+            "customer": 30,
+            "initial_stock": 10,
+            "line": 30,
+            "location": 30,
+            "name": "SQE-4c56f20c49624e9db9e4a8dd",
+            "order": 30,
+            "part": 30,
+            "required": 4,
+            "shipment": 30,
+            "stock": 31
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 30,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 30,
+                "reference": "SQE-4c56f20c49624e9db9e4a8dd",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 30,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 30,
+                "parent_id": null,
+                "pk": 31,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-4c56f20c49624e9db9e4a8dd",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.quantity-negative",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-e1ac444c535741ba8b18a9c4"
+        },
+        {
+          "fixture": {
+            "customer": 31,
+            "initial_stock": 10,
+            "line": 31,
+            "location": 31,
+            "name": "SQE-e1ac444c535741ba8b18a9c4",
+            "order": 31,
+            "part": 31,
+            "required": 4,
+            "shipment": 31,
+            "stock": 32
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 31,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 31,
+                "reference": "SQE-e1ac444c535741ba8b18a9c4",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 31,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 31,
+                "parent_id": null,
+                "pk": 32,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-e1ac444c535741ba8b18a9c4",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.quantity-null",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-496bae6e18214a1c893d57d2"
+        },
+        {
+          "fixture": {
+            "customer": 32,
+            "initial_stock": 10,
+            "line": 32,
+            "location": 32,
+            "name": "SQE-496bae6e18214a1c893d57d2",
+            "order": 32,
+            "part": 32,
+            "required": 4,
+            "shipment": 32,
+            "stock": 33
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 32,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 32,
+                "reference": "SQE-496bae6e18214a1c893d57d2",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 32,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 32,
+                "parent_id": null,
+                "pk": 33,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-496bae6e18214a1c893d57d2",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.quantity-omitted",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-ea7543a88f9848de88de1aaf"
+        },
+        {
+          "fixture": {
+            "customer": 33,
+            "initial_stock": 10,
+            "line": 33,
+            "location": 33,
+            "name": "SQE-ea7543a88f9848de88de1aaf",
+            "order": 33,
+            "part": 33,
+            "required": 4,
+            "shipment": 33,
+            "stock": 34
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 33,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 33,
+                "reference": "SQE-ea7543a88f9848de88de1aaf",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 33,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 33,
+                "parent_id": null,
+                "pk": 34,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-ea7543a88f9848de88de1aaf",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.quantity-positive-above",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-08da20777dd74b79a627753e"
+        },
+        {
+          "fixture": {
+            "customer": 34,
+            "initial_stock": 10,
+            "line": 34,
+            "location": 34,
+            "name": "SQE-08da20777dd74b79a627753e",
+            "order": 34,
+            "part": 34,
+            "required": 4,
+            "shipment": 34,
+            "stock": 35
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 34,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 34,
+                "reference": "SQE-08da20777dd74b79a627753e",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 34,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 34,
+                "parent_id": null,
+                "pk": 35,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-08da20777dd74b79a627753e",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.quantity-positive-at",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-1e1f6c50ff2a4b15995433eb"
+        },
+        {
+          "fixture": {
+            "customer": 35,
+            "initial_stock": 10,
+            "line": 35,
+            "location": 35,
+            "name": "SQE-1e1f6c50ff2a4b15995433eb",
+            "order": 35,
+            "part": 35,
+            "required": 4,
+            "shipment": 35,
+            "stock": 36
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 35,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 35,
+                "reference": "SQE-1e1f6c50ff2a4b15995433eb",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 35,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 35,
+                "parent_id": null,
+                "pk": 36,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-1e1f6c50ff2a4b15995433eb",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.quantity-positive-below",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-00be0fb1f6ce40e3bbc52f22"
+        },
+        {
+          "fixture": {
+            "customer": 36,
+            "initial_stock": 10,
+            "line": 36,
+            "location": 36,
+            "name": "SQE-00be0fb1f6ce40e3bbc52f22",
+            "order": 36,
+            "part": 36,
+            "required": 4,
+            "shipment": 36,
+            "stock": 37
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 36,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 36,
+                "reference": "SQE-00be0fb1f6ce40e3bbc52f22",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 36,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 36,
+                "parent_id": null,
+                "pk": 37,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-00be0fb1f6ce40e3bbc52f22",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.quantity-wrong-type",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-985d73df1a33405682c71384"
+        },
+        {
+          "fixture": {
+            "customer": 37,
+            "initial_stock": 10,
+            "line": 37,
+            "location": 37,
+            "name": "SQE-985d73df1a33405682c71384",
+            "order": 37,
+            "part": 37,
+            "required": 4,
+            "shipment": 37,
+            "stock": 38
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 37,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 37,
+                "reference": "SQE-985d73df1a33405682c71384",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 37,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 37,
+                "parent_id": null,
+                "pk": 38,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-985d73df1a33405682c71384",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.stock_item-null",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-21dcb934ebe64f399efefc41"
+        },
+        {
+          "fixture": {
+            "customer": 38,
+            "initial_stock": 10,
+            "line": 38,
+            "location": 38,
+            "name": "SQE-21dcb934ebe64f399efefc41",
+            "order": 38,
+            "part": 38,
+            "required": 4,
+            "shipment": 38,
+            "stock": 39
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 38,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 38,
+                "reference": "SQE-21dcb934ebe64f399efefc41",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 38,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 38,
+                "parent_id": null,
+                "pk": 39,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-21dcb934ebe64f399efefc41",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.stock_item-omitted",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-9411fc9851b045e08c24ebb1"
+        },
+        {
+          "fixture": {
+            "customer": 39,
+            "initial_stock": 10,
+            "line": 39,
+            "location": 39,
+            "name": "SQE-9411fc9851b045e08c24ebb1",
+            "order": 39,
+            "part": 39,
+            "required": 4,
+            "shipment": 39,
+            "stock": 40
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 39,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 39,
+                "reference": "SQE-9411fc9851b045e08c24ebb1",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 39,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 39,
+                "parent_id": null,
+                "pk": 40,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-9411fc9851b045e08c24ebb1",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.stock_item-unknown",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-f0198955ac5f4ac7b493c6b4"
+        },
+        {
+          "fixture": {
+            "customer": 40,
+            "initial_stock": 10,
+            "line": 40,
+            "location": 40,
+            "name": "SQE-f0198955ac5f4ac7b493c6b4",
+            "order": 40,
+            "part": 40,
+            "required": 4,
+            "shipment": 40,
+            "stock": 41
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 40,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 40,
+                "reference": "SQE-f0198955ac5f4ac7b493c6b4",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 40,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 40,
+                "parent_id": null,
+                "pk": 41,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-f0198955ac5f4ac7b493c6b4",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.stock_item-valid",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-b96b2bdbf2a4499ba358afa8"
+        },
+        {
+          "fixture": {
+            "customer": 41,
+            "initial_stock": 10,
+            "line": 41,
+            "location": 41,
+            "name": "SQE-b96b2bdbf2a4499ba358afa8",
+            "order": 41,
+            "part": 41,
+            "required": 4,
+            "shipment": 41,
+            "stock": 42
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 41,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 41,
+                "reference": "SQE-b96b2bdbf2a4499ba358afa8",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 41,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 41,
+                "parent_id": null,
+                "pk": 42,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-b96b2bdbf2a4499ba358afa8",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-items.0.stock_item-wrong-type",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-2245c5a4d4554d04a5f770e0"
+        },
+        {
+          "fixture": {
+            "customer": 42,
+            "initial_stock": 10,
+            "line": 42,
+            "location": 42,
+            "name": "SQE-2245c5a4d4554d04a5f770e0",
+            "order": 42,
+            "part": 42,
+            "required": 4,
+            "shipment": 42,
+            "stock": 43
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 42,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 42,
+                "reference": "SQE-2245c5a4d4554d04a5f770e0",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 42,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 42,
+                "parent_id": null,
+                "pk": 43,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-2245c5a4d4554d04a5f770e0",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-shipment-null",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-48658bf421e34b25b7678a17"
+        },
+        {
+          "fixture": {
+            "customer": 43,
+            "initial_stock": 10,
+            "line": 43,
+            "location": 43,
+            "name": "SQE-48658bf421e34b25b7678a17",
+            "order": 43,
+            "part": 43,
+            "required": 4,
+            "shipment": 43,
+            "stock": 44
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 43,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 43,
+                "reference": "SQE-48658bf421e34b25b7678a17",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 43,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 43,
+                "parent_id": null,
+                "pk": 44,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-48658bf421e34b25b7678a17",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-shipment-omitted",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-82eb36d0379d40168d615c66"
+        },
+        {
+          "fixture": {
+            "customer": 44,
+            "initial_stock": 10,
+            "line": 44,
+            "location": 44,
+            "name": "SQE-82eb36d0379d40168d615c66",
+            "order": 44,
+            "part": 44,
+            "required": 4,
+            "shipment": 44,
+            "stock": 45
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 44,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 44,
+                "reference": "SQE-82eb36d0379d40168d615c66",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 44,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 44,
+                "parent_id": null,
+                "pk": 45,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-82eb36d0379d40168d615c66",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-shipment-unknown",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-92e2eedd06044f9cb28e8e5a"
+        },
+        {
+          "fixture": {
+            "customer": 45,
+            "initial_stock": 10,
+            "line": 45,
+            "location": 45,
+            "name": "SQE-92e2eedd06044f9cb28e8e5a",
+            "order": 45,
+            "part": 45,
+            "required": 4,
+            "shipment": 45,
+            "stock": 46
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 45,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 45,
+                "reference": "SQE-92e2eedd06044f9cb28e8e5a",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 45,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 45,
+                "parent_id": null,
+                "pk": 46,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-92e2eedd06044f9cb28e8e5a",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-shipment-valid",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-7412c58070fb4286a4025df7"
+        },
+        {
+          "fixture": {
+            "customer": 46,
+            "initial_stock": 10,
+            "line": 46,
+            "location": 46,
+            "name": "SQE-7412c58070fb4286a4025df7",
+            "order": 46,
+            "part": 46,
+            "required": 4,
+            "shipment": 46,
+            "stock": 47
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 46,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 46,
+                "reference": "SQE-7412c58070fb4286a4025df7",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 46,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 46,
+                "parent_id": null,
+                "pk": 47,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-7412c58070fb4286a4025df7",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_A-shipment-wrong-type",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-76495a8de48b4a80b3c2a222"
+        },
+        {
+          "fixture": {
+            "customer": 47,
+            "initial_stock": 10,
+            "line": 47,
+            "location": 47,
+            "name": "SQE-76495a8de48b4a80b3c2a222",
+            "order": 47,
+            "part": 47,
+            "required": 4,
+            "shipment": 47,
+            "stock": 48
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 47,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 47,
+                "reference": "SQE-76495a8de48b4a80b3c2a222",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 47,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 47,
+                "parent_id": null,
+                "pk": 48,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-76495a8de48b4a80b3c2a222",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_B01_allocate_ship_repeat",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-240a6a148e124cc7a7cdad05"
+        },
+        {
+          "fixture": {
+            "customer": 48,
+            "initial_stock": 10,
+            "line": 48,
+            "location": 48,
+            "name": "SQE-240a6a148e124cc7a7cdad05",
+            "order": 48,
+            "part": 48,
+            "required": 4,
+            "shipment": 48,
+            "stock": 49
+          }
+        },
+        {
+          "case": "rejection-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 48,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 48,
+                "reference": "SQE-240a6a148e124cc7a7cdad05",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 48,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 48,
+                "parent_id": null,
+                "pk": 49,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-240a6a148e124cc7a7cdad05",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_B02_wrong_shipment_order",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-4a1b89e7eb694f6e93bbe80b"
+        },
+        {
+          "fixture": {
+            "customer": 49,
+            "initial_stock": 10,
+            "line": 49,
+            "location": 49,
+            "name": "SQE-4a1b89e7eb694f6e93bbe80b",
+            "order": 49,
+            "part": 49,
+            "required": 4,
+            "shipment": 49,
+            "stock": 50
+          }
+        },
+        {
+          "seed_started": "SQE-b4e85ccd3c224c219741b76c"
+        },
+        {
+          "fixture": {
+            "customer": 50,
+            "initial_stock": 10,
+            "line": 50,
+            "location": 50,
+            "name": "SQE-b4e85ccd3c224c219741b76c",
+            "order": 50,
+            "part": 50,
+            "required": 4,
+            "shipment": 50,
+            "stock": 51
+          }
+        },
+        {
+          "case": "other-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 50,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 50,
+                "reference": "SQE-b4e85ccd3c224c219741b76c",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 50,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 50,
+                "parent_id": null,
+                "pk": 51,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-b4e85ccd3c224c219741b76c",
+            "remaining": 0
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-4a1b89e7eb694f6e93bbe80b",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_B03_empty_and_unchecked",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-3621d225b653423fa31e3f69"
+        },
+        {
+          "fixture": {
+            "customer": 51,
+            "initial_stock": 10,
+            "line": 51,
+            "location": 51,
+            "name": "SQE-3621d225b653423fa31e3f69",
+            "order": 51,
+            "part": 51,
+            "required": 4,
+            "shipment": 51,
+            "stock": 52
+          }
+        },
+        {
+          "case": "rejection-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 51,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 51,
+                "reference": "SQE-3621d225b653423fa31e3f69",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": null,
+                "invoice_number": "",
+                "pk": 51,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 51,
+                "parent_id": null,
+                "pk": 52,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-3621d225b653423fa31e3f69",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_B04_reviewer",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-e98c798417de46d8bdb9a2b4"
+        },
+        {
+          "fixture": {
+            "customer": 52,
+            "initial_stock": 10,
+            "line": 52,
+            "location": 52,
+            "name": "SQE-e98c798417de46d8bdb9a2b4",
+            "order": 52,
+            "part": 52,
+            "required": 4,
+            "shipment": 52,
+            "stock": 53
+          }
+        },
+        {
+          "case": "reviewer-read",
+          "role": "reviewer",
+          "method": "GET",
+          "route": "/api/order/so/shipment/52/",
+          "request": null,
+          "status": 200,
+          "response": {
+            "pk": 52,
+            "order": 52,
+            "allocated_items": 0,
+            "shipment_date": null,
+            "shipment_address": null,
+            "contact": null,
+            "delivery_date": null,
+            "checked_by": 2,
+            "reference": "S1",
+            "tracking_number": "",
+            "invoice_number": "",
+            "barcode_hash": "",
+            "link": "",
+            "checked_by_detail": {
+              "pk": 2,
+              "username": "[redacted]",
+              "first_name": "",
+              "last_name": "",
+              "email": "[redacted]@example.invalid"
+            },
+            "contact_detail": null,
+            "order_detail": {
+              "pk": 52,
+              "created_by": null,
+              "creation_date": "2026-11-27",
+              "issue_date": null,
+              "start_date": null,
+              "target_date": null,
+              "description": "Synthetic SQE order",
+              "line_items": null,
+              "completed_lines": null,
+              "link": "",
+              "project_code": null,
+              "reference": "SQE-e98c798417de46d8bdb9a2b4",
+              "responsible": null,
+              "contact": null,
+              "address": null,
+              "status": 10,
+              "status_text": "Pending",
+              "status_custom_key": null,
+              "barcode_hash": "",
+              "overdue": null,
+              "address_detail": null,
+              "contact_detail": null,
+              "project_code_detail": null,
+              "project_code_label": null,
+              "responsible_detail": null,
+              "customer": 52,
+              "customer_reference": "",
+              "shipment_date": null,
+              "total_price": 0.0,
+              "order_currency": null,
+              "shipments_count": null,
+              "completed_shipments_count": null,
+              "allocated_lines": null,
+              "updated_at": "2026-11-27 14:19"
+            },
+            "shipment_address_detail": null
+          }
+        },
+        {
+          "case": "reviewer-read",
+          "role": "reviewer",
+          "method": "GET",
+          "route": "/api/order/so-allocation/?shipment=52",
+          "request": null,
+          "status": 200,
+          "response": []
+        },
+        {
+          "case": "reviewer-read",
+          "role": "reviewer",
+          "method": "GET",
+          "route": "/api/order/so-line/52/",
+          "request": null,
+          "status": 200,
+          "response": {
+            "pk": 52,
+            "line": "",
+            "link": "",
+            "notes": "",
+            "order": 52,
+            "project_code": null,
+            "quantity": 4.0,
+            "reference": "",
+            "target_date": null,
+            "project_code_label": null,
+            "project_code_detail": null,
+            "allocated": 0.0,
+            "discount": 0.0,
+            "overdue": false,
+            "part": 52,
+            "sale_price": null,
+            "sale_price_currency": "USD",
+            "shipped": 0.0,
+            "available_stock": 10.0,
+            "available_variant_stock": 0.0,
+            "building": 0.0,
+            "on_order": 0.0
+          }
+        },
+        {
+          "case": "reviewer-read",
+          "role": "reviewer",
+          "method": "GET",
+          "route": "/api/stock/?part=52",
+          "request": null,
+          "status": 200,
+          "response": [
+            {
+              "pk": 53,
+              "part": 52,
+              "quantity": 10.0,
+              "serial": null,
+              "batch": "",
+              "location": 52,
+              "belongs_to": null,
+              "build": null,
+              "consumed_by": null,
+              "customer": null,
+              "delete_on_deplete": true,
+              "expiry_date": null,
+              "in_stock": true,
+              "is_building": false,
+              "link": "",
+              "owner": null,
+              "packaging": null,
+              "parent": null,
+              "purchase_order": null,
+              "purchase_order_reference": null,
+              "sales_order": null,
+              "sales_order_reference": null,
+              "status": 10,
+              "status_text": "OK",
+              "status_custom_key": 10,
+              "supplier_part": null,
+              "SKU": null,
+              "MPN": null,
+              "barcode_hash": "",
+              "creation_date": "2026-11-27 14:19",
+              "stocktake_date": null,
+              "updated": "2026-11-27 14:19",
+              "purchase_price": null,
+              "purchase_price_currency": "USD",
+              "allocated": 0.0,
+              "expired": false,
+              "installed_items": 0,
+              "child_items": 0,
+              "stale": false,
+              "part_detail": {
+                "pk": 52,
+                "IPN": null,
+                "barcode_hash": "",
+                "category_default_location": null,
+                "default_location": null,
+                "default_expiry": 0,
+                "name": "SQE-e98c798417de46d8bdb9a2b4",
+                "revision": null,
+                "full_name": "SQE-e98c798417de46d8bdb9a2b4",
+                "description": "Synthetic SQE part",
+                "image": null,
+                "thumbnail": "/static/img/blank_image.thumbnail.png",
+                "active": true,
+                "locked": false,
+                "assembly": false,
+                "component": true,
+                "minimum_stock": "0.000000",
+                "is_template": false,
+                "purchaseable": true,
+                "salable": true,
+                "testable": false,
+                "trackable": false,
+                "virtual": false,
+                "consumable": false,
+                "units": ""
+              }
+            }
+          ]
+        },
+        {
+          "case": "rejection-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 52,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 52,
+                "reference": "SQE-e98c798417de46d8bdb9a2b4",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 52,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 52,
+                "parent_id": null,
+                "pk": 53,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-e98c798417de46d8bdb9a2b4",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_B05_repeat_allocation",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-af9a4850043c42e2ad20beb2"
+        },
+        {
+          "fixture": {
+            "customer": 53,
+            "initial_stock": 10,
+            "line": 53,
+            "location": 53,
+            "name": "SQE-af9a4850043c42e2ad20beb2",
+            "order": 53,
+            "part": 53,
+            "required": 4,
+            "shipment": 53,
+            "stock": 54
+          }
+        },
+        {
+          "case": "first-reservation-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 53,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 53,
+                "reference": "SQE-af9a4850043c42e2ad20beb2",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 53,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 53,
+                "parent_id": null,
+                "pk": 54,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-af9a4850043c42e2ad20beb2",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-body-absent",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-b7be4d98163248bca15328a7"
+        },
+        {
+          "fixture": {
+            "customer": 54,
+            "initial_stock": 10,
+            "line": 54,
+            "location": 54,
+            "name": "SQE-b7be4d98163248bca15328a7",
+            "order": 54,
+            "part": 54,
+            "required": 4,
+            "shipment": 54,
+            "stock": 55
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 54,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 54,
+                "reference": "SQE-b7be4d98163248bca15328a7",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 54,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 54,
+                "parent_id": null,
+                "pk": 55,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-b7be4d98163248bca15328a7",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-body-empty-object",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-930b14405ede4536906a8235"
+        },
+        {
+          "fixture": {
+            "customer": 55,
+            "initial_stock": 10,
+            "line": 55,
+            "location": 55,
+            "name": "SQE-930b14405ede4536906a8235",
+            "order": 55,
+            "part": 55,
+            "required": 4,
+            "shipment": 55,
+            "stock": 56
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 55,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 55,
+                "reference": "SQE-930b14405ede4536906a8235",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 55,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 55,
+                "parent_id": null,
+                "pk": 56,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-930b14405ede4536906a8235",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-delivery_date-bad-date",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-1c4d338d03a048b8b2ec8d87"
+        },
+        {
+          "fixture": {
+            "customer": 56,
+            "initial_stock": 10,
+            "line": 56,
+            "location": 56,
+            "name": "SQE-1c4d338d03a048b8b2ec8d87",
+            "order": 56,
+            "part": 56,
+            "required": 4,
+            "shipment": 56,
+            "stock": 57
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 56,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 56,
+                "reference": "SQE-1c4d338d03a048b8b2ec8d87",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 56,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 56,
+                "parent_id": null,
+                "pk": 57,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-1c4d338d03a048b8b2ec8d87",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-delivery_date-null",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-a4b264b955ee4b9c8fcc4f3b"
+        },
+        {
+          "fixture": {
+            "customer": 57,
+            "initial_stock": 10,
+            "line": 57,
+            "location": 57,
+            "name": "SQE-a4b264b955ee4b9c8fcc4f3b",
+            "order": 57,
+            "part": 57,
+            "required": 4,
+            "shipment": 57,
+            "stock": 58
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 57,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 57,
+                "reference": "SQE-a4b264b955ee4b9c8fcc4f3b",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 57,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 57,
+                "parent_id": null,
+                "pk": 58,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-a4b264b955ee4b9c8fcc4f3b",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-delivery_date-omitted",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-4aa6a085b6684a3482210521"
+        },
+        {
+          "fixture": {
+            "customer": 58,
+            "initial_stock": 10,
+            "line": 58,
+            "location": 58,
+            "name": "SQE-4aa6a085b6684a3482210521",
+            "order": 58,
+            "part": 58,
+            "required": 4,
+            "shipment": 58,
+            "stock": 59
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 58,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 58,
+                "reference": "SQE-4aa6a085b6684a3482210521",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 58,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 58,
+                "parent_id": null,
+                "pk": 59,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-4aa6a085b6684a3482210521",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-delivery_date-valid",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-b3256d9d0aa349679c10b2ef"
+        },
+        {
+          "fixture": {
+            "customer": 59,
+            "initial_stock": 10,
+            "line": 59,
+            "location": 59,
+            "name": "SQE-b3256d9d0aa349679c10b2ef",
+            "order": 59,
+            "part": 59,
+            "required": 4,
+            "shipment": 59,
+            "stock": 60
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 59,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 59,
+                "reference": "SQE-b3256d9d0aa349679c10b2ef",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 59,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 59,
+                "parent_id": null,
+                "pk": 60,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-b3256d9d0aa349679c10b2ef",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-delivery_date-wrong-type",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-1db6b7ece0cb4f7681632649"
+        },
+        {
+          "fixture": {
+            "customer": 60,
+            "initial_stock": 10,
+            "line": 60,
+            "location": 60,
+            "name": "SQE-1db6b7ece0cb4f7681632649",
+            "order": 60,
+            "part": 60,
+            "required": 4,
+            "shipment": 60,
+            "stock": 61
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 60,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 60,
+                "reference": "SQE-1db6b7ece0cb4f7681632649",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 60,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 60,
+                "parent_id": null,
+                "pk": 61,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-1db6b7ece0cb4f7681632649",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-id-existing",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-c34734fdc9a547838caee260"
+        },
+        {
+          "fixture": {
+            "customer": 61,
+            "initial_stock": 10,
+            "line": 61,
+            "location": 61,
+            "name": "SQE-c34734fdc9a547838caee260",
+            "order": 61,
+            "part": 61,
+            "required": 4,
+            "shipment": 61,
+            "stock": 62
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 61,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 61,
+                "reference": "SQE-c34734fdc9a547838caee260",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 61,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 61,
+                "parent_id": null,
+                "pk": 62,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-c34734fdc9a547838caee260",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-id-unknown",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-06e54f2c2bd648619d134a62"
+        },
+        {
+          "fixture": {
+            "customer": 62,
+            "initial_stock": 10,
+            "line": 62,
+            "location": 62,
+            "name": "SQE-06e54f2c2bd648619d134a62",
+            "order": 62,
+            "part": 62,
+            "required": 4,
+            "shipment": 62,
+            "stock": 63
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 62,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 62,
+                "reference": "SQE-06e54f2c2bd648619d134a62",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 62,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 62,
+                "parent_id": null,
+                "pk": 63,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-06e54f2c2bd648619d134a62",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-id-wrong-type",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-aa0f799685b0493783c24f80"
+        },
+        {
+          "fixture": {
+            "customer": 63,
+            "initial_stock": 10,
+            "line": 63,
+            "location": 63,
+            "name": "SQE-aa0f799685b0493783c24f80",
+            "order": 63,
+            "part": 63,
+            "required": 4,
+            "shipment": 63,
+            "stock": 64
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 63,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 63,
+                "reference": "SQE-aa0f799685b0493783c24f80",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 63,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 63,
+                "parent_id": null,
+                "pk": 64,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-aa0f799685b0493783c24f80",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-invoice_number-maxLength-+0",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-9c75f5981e694a2ebd5b4a5d"
+        },
+        {
+          "fixture": {
+            "customer": 64,
+            "initial_stock": 10,
+            "line": 64,
+            "location": 64,
+            "name": "SQE-9c75f5981e694a2ebd5b4a5d",
+            "order": 64,
+            "part": 64,
+            "required": 4,
+            "shipment": 64,
+            "stock": 65
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 64,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 64,
+                "reference": "SQE-9c75f5981e694a2ebd5b4a5d",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 64,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 64,
+                "parent_id": null,
+                "pk": 65,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-9c75f5981e694a2ebd5b4a5d",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-invoice_number-maxLength-+1",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-e099061b784b49ee8eab61c1"
+        },
+        {
+          "fixture": {
+            "customer": 65,
+            "initial_stock": 10,
+            "line": 65,
+            "location": 65,
+            "name": "SQE-e099061b784b49ee8eab61c1",
+            "order": 65,
+            "part": 65,
+            "required": 4,
+            "shipment": 65,
+            "stock": 66
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 65,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 65,
+                "reference": "SQE-e099061b784b49ee8eab61c1",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 65,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 65,
+                "parent_id": null,
+                "pk": 66,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-e099061b784b49ee8eab61c1",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-invoice_number-maxLength--1",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-db3d280513ce47ddaa1bf227"
+        },
+        {
+          "fixture": {
+            "customer": 66,
+            "initial_stock": 10,
+            "line": 66,
+            "location": 66,
+            "name": "SQE-db3d280513ce47ddaa1bf227",
+            "order": 66,
+            "part": 66,
+            "required": 4,
+            "shipment": 66,
+            "stock": 67
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 66,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 66,
+                "reference": "SQE-db3d280513ce47ddaa1bf227",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 66,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 66,
+                "parent_id": null,
+                "pk": 67,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-db3d280513ce47ddaa1bf227",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-invoice_number-null",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-18f5ecd78e6141e5b30155d3"
+        },
+        {
+          "fixture": {
+            "customer": 67,
+            "initial_stock": 10,
+            "line": 67,
+            "location": 67,
+            "name": "SQE-18f5ecd78e6141e5b30155d3",
+            "order": 67,
+            "part": 67,
+            "required": 4,
+            "shipment": 67,
+            "stock": 68
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 67,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 67,
+                "reference": "SQE-18f5ecd78e6141e5b30155d3",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 67,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 67,
+                "parent_id": null,
+                "pk": 68,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-18f5ecd78e6141e5b30155d3",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-invoice_number-omitted",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-0fa44d20eeed4b7190f18009"
+        },
+        {
+          "fixture": {
+            "customer": 68,
+            "initial_stock": 10,
+            "line": 68,
+            "location": 68,
+            "name": "SQE-0fa44d20eeed4b7190f18009",
+            "order": 68,
+            "part": 68,
+            "required": 4,
+            "shipment": 68,
+            "stock": 69
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 68,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 68,
+                "reference": "SQE-0fa44d20eeed4b7190f18009",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 68,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 68,
+                "parent_id": null,
+                "pk": 69,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-0fa44d20eeed4b7190f18009",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-invoice_number-valid",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-0811f572a0244b07be35a1a8"
+        },
+        {
+          "fixture": {
+            "customer": 69,
+            "initial_stock": 10,
+            "line": 69,
+            "location": 69,
+            "name": "SQE-0811f572a0244b07be35a1a8",
+            "order": 69,
+            "part": 69,
+            "required": 4,
+            "shipment": 69,
+            "stock": 70
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 69,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 69,
+                "reference": "SQE-0811f572a0244b07be35a1a8",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 69,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 69,
+                "parent_id": null,
+                "pk": 70,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-0811f572a0244b07be35a1a8",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-invoice_number-wrong-type",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-d7778d738d744697acdea0a7"
+        },
+        {
+          "fixture": {
+            "customer": 70,
+            "initial_stock": 10,
+            "line": 70,
+            "location": 70,
+            "name": "SQE-d7778d738d744697acdea0a7",
+            "order": 70,
+            "part": 70,
+            "required": 4,
+            "shipment": 70,
+            "stock": 71
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 70,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 70,
+                "reference": "SQE-d7778d738d744697acdea0a7",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 70,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 70,
+                "parent_id": null,
+                "pk": 71,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-d7778d738d744697acdea0a7",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-link-bad-uri",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-580588f5922d45d08ca8d101"
+        },
+        {
+          "fixture": {
+            "customer": 71,
+            "initial_stock": 10,
+            "line": 71,
+            "location": 71,
+            "name": "SQE-580588f5922d45d08ca8d101",
+            "order": 71,
+            "part": 71,
+            "required": 4,
+            "shipment": 71,
+            "stock": 72
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 71,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 71,
+                "reference": "SQE-580588f5922d45d08ca8d101",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 71,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 71,
+                "parent_id": null,
+                "pk": 72,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-580588f5922d45d08ca8d101",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-link-blank-maxLength-+0",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-aa5f667d41d34a729f7ca19a"
+        },
+        {
+          "fixture": {
+            "customer": 72,
+            "initial_stock": 10,
+            "line": 72,
+            "location": 72,
+            "name": "SQE-aa5f667d41d34a729f7ca19a",
+            "order": 72,
+            "part": 72,
+            "required": 4,
+            "shipment": 72,
+            "stock": 73
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 72,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 72,
+                "reference": "SQE-aa5f667d41d34a729f7ca19a",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 72,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 72,
+                "parent_id": null,
+                "pk": 73,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-aa5f667d41d34a729f7ca19a",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-link-null",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-d76c4e97791c4cf48c0e1c20"
+        },
+        {
+          "fixture": {
+            "customer": 73,
+            "initial_stock": 10,
+            "line": 73,
+            "location": 73,
+            "name": "SQE-d76c4e97791c4cf48c0e1c20",
+            "order": 73,
+            "part": 73,
+            "required": 4,
+            "shipment": 73,
+            "stock": 74
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 73,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 73,
+                "reference": "SQE-d76c4e97791c4cf48c0e1c20",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 73,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 73,
+                "parent_id": null,
+                "pk": 74,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-d76c4e97791c4cf48c0e1c20",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-link-omitted",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-db607709a689467ca0f7cb99"
+        },
+        {
+          "fixture": {
+            "customer": 74,
+            "initial_stock": 10,
+            "line": 74,
+            "location": 74,
+            "name": "SQE-db607709a689467ca0f7cb99",
+            "order": 74,
+            "part": 74,
+            "required": 4,
+            "shipment": 74,
+            "stock": 75
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 74,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 74,
+                "reference": "SQE-db607709a689467ca0f7cb99",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 74,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 74,
+                "parent_id": null,
+                "pk": 75,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-db607709a689467ca0f7cb99",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-link-uri-maxLength-+0",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-9e8bdd75da224d25ae324659"
+        },
+        {
+          "fixture": {
+            "customer": 75,
+            "initial_stock": 10,
+            "line": 75,
+            "location": 75,
+            "name": "SQE-9e8bdd75da224d25ae324659",
+            "order": 75,
+            "part": 75,
+            "required": 4,
+            "shipment": 75,
+            "stock": 76
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 75,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 75,
+                "reference": "SQE-9e8bdd75da224d25ae324659",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 75,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 75,
+                "parent_id": null,
+                "pk": 76,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-9e8bdd75da224d25ae324659",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-link-uri-maxLength-+1",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-3040e2c5ea9940998acaeeca"
+        },
+        {
+          "fixture": {
+            "customer": 76,
+            "initial_stock": 10,
+            "line": 76,
+            "location": 76,
+            "name": "SQE-3040e2c5ea9940998acaeeca",
+            "order": 76,
+            "part": 76,
+            "required": 4,
+            "shipment": 76,
+            "stock": 77
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 76,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 76,
+                "reference": "SQE-3040e2c5ea9940998acaeeca",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 76,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 76,
+                "parent_id": null,
+                "pk": 77,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-3040e2c5ea9940998acaeeca",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-link-uri-maxLength--1",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-6dbc2ec4e75240049026ca31"
+        },
+        {
+          "fixture": {
+            "customer": 77,
+            "initial_stock": 10,
+            "line": 77,
+            "location": 77,
+            "name": "SQE-6dbc2ec4e75240049026ca31",
+            "order": 77,
+            "part": 77,
+            "required": 4,
+            "shipment": 77,
+            "stock": 78
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 77,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 77,
+                "reference": "SQE-6dbc2ec4e75240049026ca31",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 77,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 77,
+                "parent_id": null,
+                "pk": 78,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-6dbc2ec4e75240049026ca31",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-link-uri-minLength-+0",
+      "outcome": "skip",
+      "reason": "URI syntax dominates short lengths; blank branch accepts zero",
+      "events": []
+    },
+    {
+      "test": "test_S-link-uri-minLength-+1",
+      "outcome": "skip",
+      "reason": "URI syntax dominates short lengths; blank branch accepts zero",
+      "events": []
+    },
+    {
+      "test": "test_S-link-uri-minLength--1",
+      "outcome": "skip",
+      "reason": "URI syntax dominates short lengths; blank branch accepts zero",
+      "events": []
+    },
+    {
+      "test": "test_S-link-valid",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-5cb43ae357a04d2aae966e25"
+        },
+        {
+          "fixture": {
+            "customer": 78,
+            "initial_stock": 10,
+            "line": 78,
+            "location": 78,
+            "name": "SQE-5cb43ae357a04d2aae966e25",
+            "order": 78,
+            "part": 78,
+            "required": 4,
+            "shipment": 78,
+            "stock": 79
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 78,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 78,
+                "reference": "SQE-5cb43ae357a04d2aae966e25",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 78,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 78,
+                "parent_id": null,
+                "pk": 79,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-5cb43ae357a04d2aae966e25",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-link-wrong-type",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-98bae41ca858451ab26d719b"
+        },
+        {
+          "fixture": {
+            "customer": 79,
+            "initial_stock": 10,
+            "line": 79,
+            "location": 79,
+            "name": "SQE-98bae41ca858451ab26d719b",
+            "order": 79,
+            "part": 79,
+            "required": 4,
+            "shipment": 79,
+            "stock": 80
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 79,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 79,
+                "reference": "SQE-98bae41ca858451ab26d719b",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 79,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 79,
+                "parent_id": null,
+                "pk": 80,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-98bae41ca858451ab26d719b",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-shipment_date-bad-date",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-da460311ca4145b885c4285f"
+        },
+        {
+          "fixture": {
+            "customer": 80,
+            "initial_stock": 10,
+            "line": 80,
+            "location": 80,
+            "name": "SQE-da460311ca4145b885c4285f",
+            "order": 80,
+            "part": 80,
+            "required": 4,
+            "shipment": 80,
+            "stock": 81
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 80,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 80,
+                "reference": "SQE-da460311ca4145b885c4285f",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 80,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 80,
+                "parent_id": null,
+                "pk": 81,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-da460311ca4145b885c4285f",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-shipment_date-null",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-0c71c50e0b144285a3d2792c"
+        },
+        {
+          "fixture": {
+            "customer": 81,
+            "initial_stock": 10,
+            "line": 81,
+            "location": 81,
+            "name": "SQE-0c71c50e0b144285a3d2792c",
+            "order": 81,
+            "part": 81,
+            "required": 4,
+            "shipment": 81,
+            "stock": 82
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 81,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 81,
+                "reference": "SQE-0c71c50e0b144285a3d2792c",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 81,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 81,
+                "parent_id": null,
+                "pk": 82,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-0c71c50e0b144285a3d2792c",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-shipment_date-omitted",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-dc8022b579344fa585602d64"
+        },
+        {
+          "fixture": {
+            "customer": 82,
+            "initial_stock": 10,
+            "line": 82,
+            "location": 82,
+            "name": "SQE-dc8022b579344fa585602d64",
+            "order": 82,
+            "part": 82,
+            "required": 4,
+            "shipment": 82,
+            "stock": 83
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 82,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 82,
+                "reference": "SQE-dc8022b579344fa585602d64",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 82,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 82,
+                "parent_id": null,
+                "pk": 83,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-dc8022b579344fa585602d64",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-shipment_date-valid",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-d5e13d7c4103452a8a61216d"
+        },
+        {
+          "fixture": {
+            "customer": 83,
+            "initial_stock": 10,
+            "line": 83,
+            "location": 83,
+            "name": "SQE-d5e13d7c4103452a8a61216d",
+            "order": 83,
+            "part": 83,
+            "required": 4,
+            "shipment": 83,
+            "stock": 84
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 83,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 83,
+                "reference": "SQE-d5e13d7c4103452a8a61216d",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 83,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 83,
+                "parent_id": null,
+                "pk": 84,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-d5e13d7c4103452a8a61216d",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-shipment_date-wrong-type",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-1f32ed26ed4546d1989997f4"
+        },
+        {
+          "fixture": {
+            "customer": 84,
+            "initial_stock": 10,
+            "line": 84,
+            "location": 84,
+            "name": "SQE-1f32ed26ed4546d1989997f4",
+            "order": 84,
+            "part": 84,
+            "required": 4,
+            "shipment": 84,
+            "stock": 85
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 84,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 84,
+                "reference": "SQE-1f32ed26ed4546d1989997f4",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 84,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 84,
+                "parent_id": null,
+                "pk": 85,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-1f32ed26ed4546d1989997f4",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-tracking_number-maxLength-+0",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-ad44ef30469b46349ad11de4"
+        },
+        {
+          "fixture": {
+            "customer": 85,
+            "initial_stock": 10,
+            "line": 85,
+            "location": 85,
+            "name": "SQE-ad44ef30469b46349ad11de4",
+            "order": 85,
+            "part": 85,
+            "required": 4,
+            "shipment": 85,
+            "stock": 86
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 85,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 85,
+                "reference": "SQE-ad44ef30469b46349ad11de4",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 85,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 85,
+                "parent_id": null,
+                "pk": 86,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-ad44ef30469b46349ad11de4",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-tracking_number-maxLength-+1",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-0239b4094e80475f91851e69"
+        },
+        {
+          "fixture": {
+            "customer": 86,
+            "initial_stock": 10,
+            "line": 86,
+            "location": 86,
+            "name": "SQE-0239b4094e80475f91851e69",
+            "order": 86,
+            "part": 86,
+            "required": 4,
+            "shipment": 86,
+            "stock": 87
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 86,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 86,
+                "reference": "SQE-0239b4094e80475f91851e69",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 86,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 86,
+                "parent_id": null,
+                "pk": 87,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-0239b4094e80475f91851e69",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-tracking_number-maxLength--1",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-9ce2bc5e5cb449ad8eb10878"
+        },
+        {
+          "fixture": {
+            "customer": 87,
+            "initial_stock": 10,
+            "line": 87,
+            "location": 87,
+            "name": "SQE-9ce2bc5e5cb449ad8eb10878",
+            "order": 87,
+            "part": 87,
+            "required": 4,
+            "shipment": 87,
+            "stock": 88
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 87,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 87,
+                "reference": "SQE-9ce2bc5e5cb449ad8eb10878",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 87,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 87,
+                "parent_id": null,
+                "pk": 88,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-9ce2bc5e5cb449ad8eb10878",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-tracking_number-null",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-ee87804c4dcf463caae8b172"
+        },
+        {
+          "fixture": {
+            "customer": 88,
+            "initial_stock": 10,
+            "line": 88,
+            "location": 88,
+            "name": "SQE-ee87804c4dcf463caae8b172",
+            "order": 88,
+            "part": 88,
+            "required": 4,
+            "shipment": 88,
+            "stock": 89
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 88,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 88,
+                "reference": "SQE-ee87804c4dcf463caae8b172",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 88,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 88,
+                "parent_id": null,
+                "pk": 89,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-ee87804c4dcf463caae8b172",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-tracking_number-omitted",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-05aea4b7a5e94faba2f7cbef"
+        },
+        {
+          "fixture": {
+            "customer": 89,
+            "initial_stock": 10,
+            "line": 89,
+            "location": 89,
+            "name": "SQE-05aea4b7a5e94faba2f7cbef",
+            "order": 89,
+            "part": 89,
+            "required": 4,
+            "shipment": 89,
+            "stock": 90
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 89,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 89,
+                "reference": "SQE-05aea4b7a5e94faba2f7cbef",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 89,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 89,
+                "parent_id": null,
+                "pk": 90,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-05aea4b7a5e94faba2f7cbef",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-tracking_number-valid",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-5c33e77c61334431bef0a22e"
+        },
+        {
+          "fixture": {
+            "customer": 90,
+            "initial_stock": 10,
+            "line": 90,
+            "location": 90,
+            "name": "SQE-5c33e77c61334431bef0a22e",
+            "order": 90,
+            "part": 90,
+            "required": 4,
+            "shipment": 90,
+            "stock": 91
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 90,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 90,
+                "reference": "SQE-5c33e77c61334431bef0a22e",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 90,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 90,
+                "parent_id": null,
+                "pk": 91,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-5c33e77c61334431bef0a22e",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-tracking_number-wrong-type",
+      "outcome": "error",
+      "reason": "Cannot resolve keyword 'shipped_by_id' into field. Choices are: allocations, barcode_data, barcode_hash, checked_by, checked_by_id, contact, contact_id, delivery_date, id, invoice_number, link, metadata, notes_list, order, order_id, parameters_list, reference, shipment_address, shipment_address_id, shipment_date, tagged_items, tags, tracking_number",
+      "events": [
+        {
+          "seed_started": "SQE-17ecb7a87bfa480fa137613f"
+        },
+        {
+          "fixture": {
+            "customer": 91,
+            "initial_stock": 10,
+            "line": 91,
+            "location": 91,
+            "name": "SQE-17ecb7a87bfa480fa137613f",
+            "order": 91,
+            "part": 91,
+            "required": 4,
+            "shipment": 91,
+            "stock": 92
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 91,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 91,
+                "reference": "SQE-17ecb7a87bfa480fa137613f",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 91,
+                "shipment_date": null,
+                "tracking_number": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 91,
+                "parent_id": null,
+                "pk": 92,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-17ecb7a87bfa480fa137613f",
+            "remaining": 0
+          }
+        }
+      ]
+    }
+  ]
+}

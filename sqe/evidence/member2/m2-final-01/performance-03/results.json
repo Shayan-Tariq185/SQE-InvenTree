@@ -1,0 +1,133 @@
+[
+  {
+    "vus": 1,
+    "warmup": false,
+    "target_seconds": 75,
+    "minimum_measured_seconds": 60,
+    "fixtures": 40,
+    "outcome": "fail",
+    "started_utc": "2026-11-27T15:00:38.798827+00:00",
+    "k6_exit": 99,
+    "ended_utc": "2026-11-27T15:01:52.870955+00:00",
+    "attempts": 22,
+    "persistence_violations": [],
+    "p95_ms": 2152.74573025,
+    "requests_per_second": 0.29856643406617506,
+    "unexpected_failure_percent": 0,
+    "thresholds": {
+      "http_req_duration": {
+        "p(95)<500": {
+          "ok": false
+        }
+      },
+      "unexpected_failures": {
+        "rate<0.01": {
+          "ok": true
+        }
+      }
+    },
+    "measured_seconds": 73.685443137,
+    "cleanup_remaining": 0,
+    "cleanup_count": 40
+  },
+  {
+    "vus": 5,
+    "warmup": false,
+    "target_seconds": 75,
+    "minimum_measured_seconds": 60,
+    "fixtures": 200,
+    "outcome": "fail",
+    "started_utc": "2026-11-27T15:07:08.748494+00:00",
+    "k6_exit": 99,
+    "ended_utc": "2026-11-27T15:08:33.301349+00:00",
+    "transport_settle_seconds": 35,
+    "attempts": 20,
+    "persistence_violations": [
+      "SQE-a23230434e9a4194ba81e763",
+      "SQE-3009348aee8642d9a68577f2",
+      "SQE-7c185f61fff14fc189423ce8",
+      "SQE-de85b79d37644418997186fc",
+      "SQE-4e9831d23e764fe1809cbd6d"
+    ],
+    "p95_ms": 28516.0776886,
+    "requests_per_second": 0.2655718800073607,
+    "unexpected_failure_percent": 25.0,
+    "thresholds": {
+      "http_req_duration": {
+        "p(95)<500": {
+          "ok": false
+        }
+      },
+      "unexpected_failures": {
+        "rate<0.01": {
+          "ok": false
+        }
+      }
+    },
+    "measured_seconds": 75.309178063,
+    "cleanup_remaining": 0,
+    "cleanup_count": 200
+  },
+  {
+    "vus": 1,
+    "warmup": false,
+    "target_seconds": 75,
+    "minimum_measured_seconds": 60,
+    "fixtures": 40,
+    "outcome": "fail",
+    "started_utc": "2026-11-27T15:13:09.863510+00:00",
+    "k6_exit": 99,
+    "ended_utc": "2026-11-27T15:14:25.577776+00:00",
+    "attempts": 17,
+    "persistence_violations": [],
+    "p95_ms": 4572.366584999995,
+    "requests_per_second": 0.22865859283349335,
+    "unexpected_failure_percent": 0,
+    "thresholds": {
+      "http_req_duration": {
+        "p(95)<500": {
+          "ok": false
+        }
+      },
+      "unexpected_failures": {
+        "rate<0.01": {
+          "ok": true
+        }
+      }
+    },
+    "measured_seconds": 74.346648378,
+    "cleanup_remaining": 0,
+    "cleanup_count": 40
+  },
+  {
+    "vus": 5,
+    "warmup": false,
+    "target_seconds": 75,
+    "minimum_measured_seconds": 60,
+    "fixtures": 200,
+    "outcome": "fail",
+    "started_utc": "2026-11-27T15:19:12.215561+00:00",
+    "k6_exit": 99,
+    "ended_utc": "2026-11-27T15:20:29.760560+00:00",
+    "attempts": 27,
+    "persistence_violations": [],
+    "p95_ms": 18440.2846848,
+    "requests_per_second": 0.352945420364755,
+    "unexpected_failure_percent": 0,
+    "thresholds": {
+      "http_req_duration": {
+        "p(95)<500": {
+          "ok": false
+        }
+      },
+      "unexpected_failures": {
+        "rate<0.01": {
+          "ok": true
+        }
+      }
+    },
+    "measured_seconds": 76.499080147,
+    "cleanup_remaining": 0,
+    "cleanup_count": 200
+  }
+]

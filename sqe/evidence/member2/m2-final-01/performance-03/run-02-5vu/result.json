@@ -1,0 +1,38 @@
+{
+  "vus": 5,
+  "warmup": false,
+  "target_seconds": 75,
+  "minimum_measured_seconds": 60,
+  "fixtures": 200,
+  "outcome": "fail",
+  "started_utc": "2026-11-27T15:07:08.748494+00:00",
+  "k6_exit": 99,
+  "ended_utc": "2026-11-27T15:08:33.301349+00:00",
+  "transport_settle_seconds": 35,
+  "attempts": 20,
+  "persistence_violations": [
+    "SQE-a23230434e9a4194ba81e763",
+    "SQE-3009348aee8642d9a68577f2",
+    "SQE-7c185f61fff14fc189423ce8",
+    "SQE-de85b79d37644418997186fc",
+    "SQE-4e9831d23e764fe1809cbd6d"
+  ],
+  "p95_ms": 28516.0776886,
+  "requests_per_second": 0.2655718800073607,
+  "unexpected_failure_percent": 25.0,
+  "thresholds": {
+    "http_req_duration": {
+      "p(95)<500": {
+        "ok": false
+      }
+    },
+    "unexpected_failures": {
+      "rate<0.01": {
+        "ok": false
+      }
+    }
+  },
+  "measured_seconds": 75.309178063,
+  "cleanup_remaining": 0,
+  "cleanup_count": 200
+}

@@ -1,0 +1,77 @@
+SQE browser evidence: /home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-03
+
+Running 10 tests using 1 worker
+
+SQE browser evidence: /home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-03
+  ✘   1 [chromium] › tests/member2/reservation-edit.spec.ts:25:3 › UC-M2-01-M: reduce an existing reservation to release stock (2.7m)
+SQE browser evidence: /home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-03
+  ✘   2 [chromium] › tests/member2/reservation-edit.spec.ts:25:3 › UC-M2-01-A1: increase the existing reservation within physical stock (2.3m)
+
+
+  1) [chromium] › tests/member2/reservation-edit.spec.ts:25:3 › UC-M2-01-M: reduce an existing reservation to release stock 
+
+    Error: expect(locator).toHaveValue(expected) failed
+
+    Locator: getByRole('dialog').getByLabel('number-field-quantity', { exact: true })
+    Expected: "4"
+    Timeout: 15000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveValue" with timeout 15000ms
+      - waiting for getByRole('dialog').getByLabel('number-field-quantity', { exact: true })
+
+
+      12 |   const dialog = page.getByRole('dialog');
+      13 |   await expect(dialog.getByRole('heading', { name: 'Edit Allocation' })).toBeVisible();
+    > 14 |   await expect(dialog.getByLabel('number-field-quantity', { exact: true })).toHaveValue('4');
+         |                                                                             ^
+      15 |   return dialog;
+      16 | }
+      17 |
+        at openEdit (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/tests/member2/reservation-edit.spec.ts:14:77)
+        at /home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/tests/member2/reservation-edit.spec.ts:33:20
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/browser/m2-ui-03/artifacts/member2-reservation-edit-U-9b9ba-eservation-to-release-stock-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/browser/m2-ui-03/artifacts/member2-reservation-edit-U-9b9ba-eservation-to-release-stock-chromium/error-context.md
+
+  2) [chromium] › tests/member2/reservation-edit.spec.ts:25:3 › UC-M2-01-A1: increase the existing reservation within physical stock 
+
+    Test was interrupted.
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('row').filter({ hasText: 'SQE-9b5eb84b5c1a2ac7483c1033' })
+    Expected: visible
+    Timeout: 15000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 15000ms
+      - waiting for getByRole('row').filter({ hasText: 'SQE-9b5eb84b5c1a2ac7483c1033' })
+
+
+       7 | async function openEdit(page: Page, data: Scenario) {
+       8 |   await page.goto(`/web/sales/sales-order/${data.order}/allocations`);
+    >  9 |   const row = page.getByRole('row').filter({ hasText: data.name });
+         |                     ^
+      10 |   await expect(row).toBeVisible();
+      11 |   await row.getByRole('button', { name: /^row-action-menu-/ }).click();
+      12 |   await page.getByRole('menuitem', { name: 'Edit', exact: true }).click();
+        at openEdit (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/tests/member2/reservation-edit.spec.ts:9:21)
+        at /home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/tests/member2/reservation-edit.spec.ts:33:20
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/browser/m2-ui-03/artifacts/member2-reservation-edit-U-993ee-ation-within-physical-stock-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/browser/m2-ui-03/artifacts/member2-reservation-edit-U-993ee-ation-within-physical-stock-chromium/error-context.md
+
+  1 failed
+    [chromium] › tests/member2/reservation-edit.spec.ts:25:3 › UC-M2-01-M: reduce an existing reservation to release stock 
+  1 interrupted
+    [chromium] › tests/member2/reservation-edit.spec.ts:25:3 › UC-M2-01-A1: increase the existing reservation within physical stock 
+  8 did not run

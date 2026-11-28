@@ -1,0 +1,5 @@
+time="2026-11-27T19:46:12+05:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8000/api/order/so/283/allocate/\": request timeout"
+time="2026-11-27T19:46:12+05:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8000/api/order/so/280/allocate/\": request timeout"
+time="2026-11-27T19:46:12+05:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8000/api/order/so/281/allocate/\": request timeout"
+time="2026-11-27T19:46:12+05:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8000/api/order/so/282/allocate/\": request timeout"
+time="2026-11-27T19:46:12+05:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8000/api/order/so/284/allocate/\": request timeout"

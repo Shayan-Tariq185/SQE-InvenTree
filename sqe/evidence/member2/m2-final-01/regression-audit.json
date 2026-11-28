@@ -1,0 +1,21 @@
+{
+  "ordered_case_ids_match": true,
+  "collected": 97,
+  "counts": {
+    "pass": 90,
+    "fail": 0,
+    "error": 0,
+    "skip": 7
+  },
+  "fixture_cleanups": 92,
+  "remaining": 0,
+  "skips": {
+    "test_A-items.0.quantity-integer-digits--1": "pattern integer digits <= 10; fixture stock cannot isolate this limit",
+    "test_A-items.0.quantity-integer-digits-+0": "pattern integer digits <= 10; fixture stock cannot isolate this limit",
+    "test_A-items.0.quantity-integer-digits-+1": "pattern integer digits <= 10; fixture stock cannot isolate this limit",
+    "test_A-items.0.quantity-json-number": "DRF coercion accepts this; canonical contract is string",
+    "test_S-link-uri-minLength--1": "URI syntax dominates short lengths; blank branch accepts zero",
+    "test_S-link-uri-minLength-+0": "URI syntax dominates short lengths; blank branch accepts zero",
+    "test_S-link-uri-minLength-+1": "URI syntax dominates short lengths; blank branch accepts zero"
+  }
+}

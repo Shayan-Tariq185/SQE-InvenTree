@@ -1,0 +1,266 @@
+SQE browser evidence: /home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-05
+
+Running 10 tests using 1 worker
+
+SQE browser evidence: /home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-05
+  ✘   1 [chromium] › tests/member2/reservation-edit.spec.ts:26:3 › UC-M2-01-M: reduce an existing reservation to release stock (2.0m)
+SQE browser evidence: /home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-05
+  ✘   2 [chromium] › tests/member2/reservation-edit.spec.ts:26:3 › UC-M2-01-A1: increase the existing reservation within physical stock (2.0m)
+SQE browser evidence: /home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-05
+  ✘   3 [chromium] › tests/member2/reservation-edit.spec.ts:26:3 › UC-M2-01-A2: save a fractional revision (2.0m)
+SQE browser evidence: /home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-05
+  ✘   4 [chromium] › tests/member2/reservation-edit.spec.ts:26:3 › UC-M2-01-E1: reject a zero revision (1.8m)
+SQE browser evidence: /home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-05
+  ✘   5 [chromium] › tests/member2/reservation-edit.spec.ts:26:3 › UC-M2-01-E2: reject a revision exceeding physical stock (5.6m)
+SQE browser evidence: /home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-05
+  ✘   6 [chromium] › tests/member2/shipment-details.spec.ts:25:3 › UC-M2-02-E2: reject a malformed shipment link (0ms)
+SQE browser evidence: /home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-05
+  ✘   7 [chromium] › tests/member2/shipment-details.spec.ts:25:3 › UC-M2-02-M: rename a pending shipment before dispatch (1.4m)
+SQE browser evidence: /home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-05
+  ✘   8 [chromium] › tests/member2/shipment-details.spec.ts:25:3 › UC-M2-02-A1: save a carrier tracking number before dispatch (1.4m)
+SQE browser evidence: /home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-05
+  ✘   9 [chromium] › tests/member2/shipment-details.spec.ts:25:3 › UC-M2-02-A2: save a logistics link before dispatch (1.0m)
+SQE browser evidence: /home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-05
+  ✘  10 [chromium] › tests/member2/shipment-details.spec.ts:25:3 › UC-M2-02-E1: reject clearing the required shipment reference (1.8m)
+
+
+  1) [chromium] › tests/member2/reservation-edit.spec.ts:26:3 › UC-M2-01-M: reduce an existing reservation to release stock 
+
+    Error: spawnSync docker ETIMEDOUT
+
+       at ../shared/environment.mjs:17
+
+      15 |
+      16 | export function scenario(action, name, options = []) {
+    > 17 |   const stdout = execFileSync('docker', [
+         |                  ^
+      18 |     'compose', '-f', 'compose.yml', 'exec', '-T', 'server',
+      19 |     'python', 'sqe/scripts/scenario.py', action, name, ...options
+      20 |   ], { cwd: sqeDir, encoding: 'utf8', timeout: 60000, stdio: ['ignore', 'pipe', 'pipe'] });
+        at scenario (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/environment.mjs:17:18)
+        at seed (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/environment.mjs:28:10)
+        at Object.caseData (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/fixtures.ts:31:18)
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/browser/m2-ui-05/artifacts/member2-reservation-edit-U-9b9ba-eservation-to-release-stock-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/browser/m2-ui-05/artifacts/member2-reservation-edit-U-9b9ba-eservation-to-release-stock-chromium/error-context.md
+
+  2) [chromium] › tests/member2/reservation-edit.spec.ts:26:3 › UC-M2-01-A1: increase the existing reservation within physical stock 
+
+    Error: spawnSync docker ETIMEDOUT
+
+       at ../shared/environment.mjs:17
+
+      15 |
+      16 | export function scenario(action, name, options = []) {
+    > 17 |   const stdout = execFileSync('docker', [
+         |                  ^
+      18 |     'compose', '-f', 'compose.yml', 'exec', '-T', 'server',
+      19 |     'python', 'sqe/scripts/scenario.py', action, name, ...options
+      20 |   ], { cwd: sqeDir, encoding: 'utf8', timeout: 60000, stdio: ['ignore', 'pipe', 'pipe'] });
+        at scenario (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/environment.mjs:17:18)
+        at seed (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/environment.mjs:28:10)
+        at Object.caseData (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/fixtures.ts:31:18)
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/browser/m2-ui-05/artifacts/member2-reservation-edit-U-993ee-ation-within-physical-stock-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/browser/m2-ui-05/artifacts/member2-reservation-edit-U-993ee-ation-within-physical-stock-chromium/error-context.md
+
+  3) [chromium] › tests/member2/reservation-edit.spec.ts:26:3 › UC-M2-01-A2: save a fractional revision 
+
+    Error: spawnSync docker ETIMEDOUT
+
+       at ../shared/environment.mjs:17
+
+      15 |
+      16 | export function scenario(action, name, options = []) {
+    > 17 |   const stdout = execFileSync('docker', [
+         |                  ^
+      18 |     'compose', '-f', 'compose.yml', 'exec', '-T', 'server',
+      19 |     'python', 'sqe/scripts/scenario.py', action, name, ...options
+      20 |   ], { cwd: sqeDir, encoding: 'utf8', timeout: 60000, stdio: ['ignore', 'pipe', 'pipe'] });
+        at scenario (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/environment.mjs:17:18)
+        at seed (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/environment.mjs:28:10)
+        at Object.caseData (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/fixtures.ts:31:18)
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/browser/m2-ui-05/artifacts/member2-reservation-edit-U-cfac2--save-a-fractional-revision-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/browser/m2-ui-05/artifacts/member2-reservation-edit-U-cfac2--save-a-fractional-revision-chromium/error-context.md
+
+  4) [chromium] › tests/member2/reservation-edit.spec.ts:26:3 › UC-M2-01-E1: reject a zero revision 
+
+    Error: spawnSync docker ETIMEDOUT
+
+       at ../shared/environment.mjs:15
+
+      13 |   }
+      14 | }
+    > 15 |
+         | ^
+      16 | export function scenario(action, name, options = []) {
+      17 |   const stdout = execFileSync('docker', [
+      18 |     'compose', '-f', 'compose.yml', 'exec', '-T', 'server',
+        at scenario (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/environment.mjs:15:18)
+        at seed (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/environment.mjs:27:10)
+        at Object.caseData (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/fixtures.ts:31:18)
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/browser/m2-ui-05/artifacts/member2-reservation-edit-UC-M2-01-E1-reject-a-zero-revision-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/browser/m2-ui-05/artifacts/member2-reservation-edit-UC-M2-01-E1-reject-a-zero-revision-chromium/error-context.md
+
+  5) [chromium] › tests/member2/reservation-edit.spec.ts:26:3 › UC-M2-01-E2: reject a revision exceeding physical stock 
+
+    Error: spawnSync docker ETIMEDOUT
+
+       at ../shared/environment.mjs:17
+
+      15 |
+      16 | export function scenario(action, name, options = []) {
+    > 17 |   const stdout = execFileSync('docker', [
+         |                  ^
+      18 |     'compose', '-f', 'compose.yml', 'exec', '-T', 'server',
+      19 |     'python', 'sqe/scripts/scenario.py', action, name, ...options
+      20 |   ], {
+        at scenario (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/environment.mjs:17:18)
+        at snapshot (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/workflows.ts:5:51)
+        at /home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/tests/member2/reservation-edit.spec.ts:29:20
+
+    Error: spawnSync docker ETIMEDOUT
+
+       at ../shared/environment.mjs:17
+
+      15 |
+      16 | export function scenario(action, name, options = []) {
+    > 17 |   const stdout = execFileSync('docker', [
+         |                  ^
+      18 |     'compose', '-f', 'compose.yml', 'exec', '-T', 'server',
+      19 |     'python', 'sqe/scripts/scenario.py', action, name, ...options
+      20 |   ], {
+        at scenario (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/environment.mjs:17:18)
+        at Object.caseData (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/fixtures.ts:41:25)
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/browser/m2-ui-05/artifacts/member2-reservation-edit-U-243d3-on-exceeding-physical-stock-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/browser/m2-ui-05/artifacts/member2-reservation-edit-U-243d3-on-exceeding-physical-stock-chromium/error-context.md
+
+  6) [chromium] › tests/member2/shipment-details.spec.ts:25:3 › UC-M2-02-M: rename a pending shipment before dispatch 
+
+    TimeoutError: locator.waitFor: Timeout 30000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'navigation-menu' }) to be visible
+        - locator resolved to hidden <button type="button" id="tip-ftu-nav2" aria-label="navigation-menu" class="mantine-focus-auto m_87cf2631 mantine-UnstyledButton-root">…</button>
+
+
+       at ../shared/session-login.mjs:16
+
+      14 |   if (response.status() !== 200) throw new Error(`Local session login returned HTTP ${response.status()}`);
+      15 |   await page.goto(`${baseURL}/web/home`);
+    > 16 |   await page.getByRole('button', { name: 'navigation-menu' }).waitFor({ timeout: 30000 });
+         |                                                               ^
+      17 | }
+      18 |
+        at loginWithSession (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/session-login.mjs:16:63)
+        at Object.page (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/fixtures.ts:18:5)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/browser/m2-ui-05/artifacts/member2-shipment-details-U-cf3d7-ng-shipment-before-dispatch-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/browser/m2-ui-05/artifacts/member2-shipment-details-U-cf3d7-ng-shipment-before-dispatch-chromium/error-context.md
+
+  7) [chromium] › tests/member2/shipment-details.spec.ts:25:3 › UC-M2-02-A1: save a carrier tracking number before dispatch 
+
+    TimeoutError: locator.waitFor: Timeout 30000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'navigation-menu' }) to be visible
+
+
+       at ../shared/session-login.mjs:16
+
+      14 |   if (response.status() !== 200) throw new Error(`Local session login returned HTTP ${response.status()}`);
+      15 |   await page.goto(`${baseURL}/web/home`);
+    > 16 |   await page.getByRole('button', { name: 'navigation-menu' }).waitFor({ timeout: 30000 });
+         |                                                               ^
+      17 | }
+      18 |
+        at loginWithSession (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/session-login.mjs:16:63)
+        at Object.page (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/fixtures.ts:18:5)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/browser/m2-ui-05/artifacts/member2-shipment-details-U-6607b-king-number-before-dispatch-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/browser/m2-ui-05/artifacts/member2-shipment-details-U-6607b-king-number-before-dispatch-chromium/error-context.md
+
+  8) [chromium] › tests/member2/shipment-details.spec.ts:25:3 › UC-M2-02-A2: save a logistics link before dispatch 
+
+    TimeoutError: locator.waitFor: Timeout 30000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'navigation-menu' }) to be visible
+
+
+       at ../shared/session-login.mjs:16
+
+      14 |   if (response.status() !== 200) throw new Error(`Local session login returned HTTP ${response.status()}`);
+      15 |   await page.goto(`${baseURL}/web/home`);
+    > 16 |   await page.getByRole('button', { name: 'navigation-menu' }).waitFor({ timeout: 30000 });
+         |                                                               ^
+      17 | }
+      18 |
+        at loginWithSession (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/session-login.mjs:16:63)
+        at Object.page (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/fixtures.ts:18:5)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/browser/m2-ui-05/artifacts/member2-shipment-details-U-5ed0f-istics-link-before-dispatch-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/browser/m2-ui-05/artifacts/member2-shipment-details-U-5ed0f-istics-link-before-dispatch-chromium/error-context.md
+
+  9) [chromium] › tests/member2/shipment-details.spec.ts:25:3 › UC-M2-02-E1: reject clearing the required shipment reference 
+
+    Error: spawnSync docker ETIMEDOUT
+
+       at ../shared/environment.mjs:17
+
+      15 |
+      16 | export function scenario(action, name, options = []) {
+    > 17 |   const stdout = execFileSync('docker', [
+         |                  ^
+      18 |     'compose', '-f', 'compose.yml', 'exec', '-T', 'server',
+      19 |     'python', 'sqe/scripts/scenario.py', action, name, ...options
+      20 |   ], {
+        at scenario (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/environment.mjs:17:18)
+        at seed (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/environment.mjs:33:10)
+        at Object.caseData (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/fixtures.ts:31:18)
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    evidence/browser/m2-ui-05/artifacts/member2-shipment-details-U-5e7d5-required-shipment-reference-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: evidence/browser/m2-ui-05/artifacts/member2-shipment-details-U-5e7d5-required-shipment-reference-chromium/error-context.md
+
+  10) [chromium] › tests/member2/shipment-details.spec.ts:25:3 › UC-M2-02-E2: reject a malformed shipment link 
+
+    Test not found in the worker process. Make sure test title does not change.
+
+  10 failed
+    [chromium] › tests/member2/reservation-edit.spec.ts:26:3 › UC-M2-01-M: reduce an existing reservation to release stock 
+    [chromium] › tests/member2/reservation-edit.spec.ts:26:3 › UC-M2-01-A1: increase the existing reservation within physical stock 
+    [chromium] › tests/member2/reservation-edit.spec.ts:26:3 › UC-M2-01-A2: save a fractional revision 
+    [chromium] › tests/member2/reservation-edit.spec.ts:26:3 › UC-M2-01-E1: reject a zero revision ─
+    [chromium] › tests/member2/reservation-edit.spec.ts:26:3 › UC-M2-01-E2: reject a revision exceeding physical stock 
+    [chromium] › tests/member2/shipment-details.spec.ts:25:3 › UC-M2-02-M: rename a pending shipment before dispatch 
+    [chromium] › tests/member2/shipment-details.spec.ts:25:3 › UC-M2-02-A1: save a carrier tracking number before dispatch 
+    [chromium] › tests/member2/shipment-details.spec.ts:25:3 › UC-M2-02-A2: save a logistics link before dispatch 
+    [chromium] › tests/member2/shipment-details.spec.ts:25:3 › UC-M2-02-E1: reject clearing the required shipment reference 
+    [chromium] › tests/member2/shipment-details.spec.ts:25:3 › UC-M2-02-E2: reject a malformed shipment link 

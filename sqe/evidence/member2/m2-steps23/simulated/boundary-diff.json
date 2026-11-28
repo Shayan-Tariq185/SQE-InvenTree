@@ -1,0 +1,145 @@
+{
+  "simulated": true,
+  "changes": [
+    {
+      "before": {
+        "id": "A-items.0.quantity-positive-at",
+        "quantity": "0.00001",
+        "valid": true,
+        "expected_status": 201
+      },
+      "after": {
+        "id": "A-items.0.quantity-positive-at",
+        "quantity": "0.0001",
+        "valid": true,
+        "expected_status": 201
+      }
+    },
+    {
+      "before": {
+        "id": "A-items.0.quantity-positive-above",
+        "quantity": "0.00002",
+        "valid": true,
+        "expected_status": 201
+      },
+      "after": {
+        "id": "A-items.0.quantity-positive-above",
+        "quantity": "0.0002",
+        "valid": true,
+        "expected_status": 201
+      }
+    },
+    {
+      "before": {
+        "id": "A-items.0.quantity-available-below",
+        "quantity": "9.99999",
+        "valid": true,
+        "expected_status": 201
+      },
+      "after": {
+        "id": "A-items.0.quantity-available-below",
+        "quantity": "9.9999",
+        "valid": true,
+        "expected_status": 201
+      }
+    },
+    {
+      "before": {
+        "id": "A-items.0.quantity-available-above",
+        "quantity": "10.00001",
+        "valid": false,
+        "expected_status": 400
+      },
+      "after": {
+        "id": "A-items.0.quantity-available-above",
+        "quantity": "10.0001",
+        "valid": false,
+        "expected_status": 400
+      }
+    },
+    {
+      "before": {
+        "id": "A-items.0.quantity-fraction--1",
+        "quantity": "0.0001",
+        "valid": true,
+        "expected_status": 201
+      },
+      "after": {
+        "id": "A-items.0.quantity-fraction--1",
+        "quantity": "0.001",
+        "valid": true,
+        "expected_status": 201
+      }
+    },
+    {
+      "before": {
+        "id": "A-items.0.quantity-fraction-+0",
+        "quantity": "0.00001",
+        "valid": true,
+        "expected_status": 201
+      },
+      "after": {
+        "id": "A-items.0.quantity-fraction-+0",
+        "quantity": "0.0001",
+        "valid": true,
+        "expected_status": 201
+      }
+    },
+    {
+      "before": {
+        "id": "A-items.0.quantity-fraction-+1",
+        "quantity": "0.000001",
+        "valid": false,
+        "expected_status": 400
+      },
+      "after": {
+        "id": "A-items.0.quantity-fraction-+1",
+        "quantity": "0.00001",
+        "valid": false,
+        "expected_status": 400
+      }
+    },
+    {
+      "before": {
+        "id": "S-tracking_number-maxLength--1",
+        "length": 99,
+        "valid": true,
+        "expected_status": 200
+      },
+      "after": {
+        "id": "S-tracking_number-maxLength--1",
+        "length": 11,
+        "valid": true,
+        "expected_status": 200
+      }
+    },
+    {
+      "before": {
+        "id": "S-tracking_number-maxLength-+0",
+        "length": 100,
+        "valid": true,
+        "expected_status": 200
+      },
+      "after": {
+        "id": "S-tracking_number-maxLength-+0",
+        "length": 12,
+        "valid": true,
+        "expected_status": 200
+      }
+    },
+    {
+      "before": {
+        "id": "S-tracking_number-maxLength-+1",
+        "length": 101,
+        "valid": false,
+        "expected_status": 400
+      },
+      "after": {
+        "id": "S-tracking_number-maxLength-+1",
+        "length": 13,
+        "valid": false,
+        "expected_status": 400
+      }
+    }
+  ]
+}

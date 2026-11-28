@@ -1,0 +1,5 @@
+SQE browser evidence: /home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-02
+
+Running 10 tests using 1 worker
+
+SQE browser evidence: /home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-02

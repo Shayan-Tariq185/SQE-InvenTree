@@ -1,0 +1,7 @@
+Server container and image match the recorded performance environment.
+SERVICE   STATUS
+db        Up 3 hours (healthy)
+server    Up 3 hours (healthy)
+worker    Up 3 hours
+sqe-member3_app-data
+sqe-member3_database

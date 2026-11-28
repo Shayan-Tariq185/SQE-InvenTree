@@ -1,0 +1,432 @@
+{
+  "collected": 2,
+  "counts": {
+    "pass": 2,
+    "fail": 0,
+    "error": 0,
+    "skip": 0
+  },
+  "tests": [
+    {
+      "test": "test_A-items.0.quantity-null",
+      "outcome": "pass",
+      "events": [
+        {
+          "seed_started": "SQE-dfbac45b9d1c4b8eadabff6e"
+        },
+        {
+          "fixture": {
+            "customer": 185,
+            "initial_stock": 10,
+            "line": 185,
+            "location": 185,
+            "name": "SQE-dfbac45b9d1c4b8eadabff6e",
+            "order": 185,
+            "part": 185,
+            "required": 4,
+            "shipment": 185,
+            "stock": 212
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 185,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 185,
+                "reference": "SQE-dfbac45b9d1c4b8eadabff6e",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 185,
+                "shipment_date": null,
+                "tracking_number": "",
+                "delivery_date": null,
+                "link": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 185,
+                "parent_id": null,
+                "pk": 212,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "case": "generated-write",
+          "method": "POST",
+          "route": "/api/order/so/185/allocate/",
+          "role": "operator",
+          "request": {
+            "items": [
+              {
+                "line_item": 185,
+                "stock_item": 212,
+                "quantity": null
+              }
+            ],
+            "shipment": 185
+          },
+          "status": 400,
+          "response": {
+            "items": {
+              "0": {
+                "quantity": [
+                  "This field may not be null."
+                ]
+              }
+            }
+          }
+        },
+        {
+          "case": "generated-after",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 185,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 185,
+                "reference": "SQE-dfbac45b9d1c4b8eadabff6e",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 185,
+                "shipment_date": null,
+                "tracking_number": "",
+                "delivery_date": null,
+                "link": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 185,
+                "parent_id": null,
+                "pk": 212,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-dfbac45b9d1c4b8eadabff6e",
+            "remaining": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "test_S-body-empty-object",
+      "outcome": "pass",
+      "events": [
+        {
+          "seed_started": "SQE-f06a6a04e35c427bad008155"
+        },
+        {
+          "fixture": {
+            "customer": 186,
+            "initial_stock": 10,
+            "line": 186,
+            "location": 186,
+            "name": "SQE-f06a6a04e35c427bad008155",
+            "order": 186,
+            "part": 186,
+            "required": 4,
+            "shipment": 186,
+            "stock": 213
+          }
+        },
+        {
+          "case": "reserve-before",
+          "persisted": {
+            "allocations": [],
+            "lines": [
+              {
+                "pk": 186,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 186,
+                "reference": "SQE-f06a6a04e35c427bad008155",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 186,
+                "shipment_date": null,
+                "tracking_number": "",
+                "delivery_date": null,
+                "link": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 186,
+                "parent_id": null,
+                "pk": 213,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "case": "reserve",
+          "method": "POST",
+          "route": "/api/order/so/186/allocate/",
+          "role": "operator",
+          "request": {
+            "shipment": 186,
+            "items": [
+              {
+                "line_item": 186,
+                "stock_item": 213,
+                "quantity": "4"
+              }
+            ]
+          },
+          "status": 201,
+          "response": {
+            "items": [
+              {
+                "line_item": 186,
+                "stock_item": 213,
+                "quantity": "4.00000"
+              }
+            ],
+            "shipment": 186
+          }
+        },
+        {
+          "case": "reserve-after",
+          "persisted": {
+            "allocations": [
+              {
+                "item_id": 213,
+                "line_id": 186,
+                "pk": 69,
+                "quantity": "4.00000",
+                "shipment_id": 186
+              }
+            ],
+            "lines": [
+              {
+                "pk": 186,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 186,
+                "reference": "SQE-f06a6a04e35c427bad008155",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 186,
+                "shipment_date": null,
+                "tracking_number": "",
+                "delivery_date": null,
+                "link": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 186,
+                "parent_id": null,
+                "pk": 213,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "case": "generated-before",
+          "persisted": {
+            "allocations": [
+              {
+                "item_id": 213,
+                "line_id": 186,
+                "pk": 69,
+                "quantity": "4.00000",
+                "shipment_id": 186
+              }
+            ],
+            "lines": [
+              {
+                "pk": 186,
+                "quantity": "4.00000",
+                "shipped": "0.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 186,
+                "reference": "SQE-f06a6a04e35c427bad008155",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 186,
+                "shipment_date": null,
+                "tracking_number": "",
+                "delivery_date": null,
+                "link": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 186,
+                "parent_id": null,
+                "pk": 213,
+                "quantity": "10.00000",
+                "sales_order_id": null
+              }
+            ]
+          }
+        },
+        {
+          "case": "ship",
+          "method": "POST",
+          "route": "/api/order/so/shipment/186/ship/",
+          "role": "operator",
+          "request": {},
+          "status": 200,
+          "response": {
+            "task_id": "74de555cf58447a994305d6585ac5597",
+            "exists": true,
+            "pending": true,
+            "complete": false,
+            "success": false,
+            "http_status": 200
+          }
+        },
+        {
+          "case": "task-poll",
+          "role": "operator",
+          "method": "GET",
+          "route": "/api/background-task/74de555cf58447a994305d6585ac5597/",
+          "request": null,
+          "status": 200,
+          "response": {
+            "task_id": "74de555cf58447a994305d6585ac5597",
+            "exists": true,
+            "pending": false,
+            "complete": true,
+            "success": true,
+            "http_status": 200
+          }
+        },
+        {
+          "case": "completed",
+          "persisted": {
+            "allocations": [
+              {
+                "item_id": 214,
+                "line_id": 186,
+                "pk": 69,
+                "quantity": "4.00000",
+                "shipment_id": 186
+              }
+            ],
+            "lines": [
+              {
+                "pk": 186,
+                "quantity": "4.00000",
+                "shipped": "4.00000"
+              }
+            ],
+            "orders": [
+              {
+                "pk": 186,
+                "reference": "SQE-f06a6a04e35c427bad008155",
+                "status": 10
+              }
+            ],
+            "shipments": [
+              {
+                "checked_by_id": 2,
+                "invoice_number": "",
+                "pk": 186,
+                "shipment_date": "2026-11-27",
+                "tracking_number": "",
+                "delivery_date": null,
+                "link": ""
+              }
+            ],
+            "stock": [
+              {
+                "customer_id": null,
+                "location_id": 186,
+                "parent_id": null,
+                "pk": 213,
+                "quantity": "6.00000",
+                "sales_order_id": null
+              },
+              {
+                "customer_id": 186,
+                "location_id": null,
+                "parent_id": 213,
+                "pk": 214,
+                "quantity": "4.00000",
+                "sales_order_id": 186
+              }
+            ]
+          }
+        },
+        {
+          "cleanup": {
+            "name": "SQE-f06a6a04e35c427bad008155",
+            "remaining": 0
+          }
+        }
+      ]
+    }
+  ]
+}

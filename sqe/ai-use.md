@@ -49,3 +49,61 @@ Playwright error-context snapshots. The assistant preserved unedited originals u
 `.runtime/evidence-originals`, produced explicitly marked public redactions and recorded
 before/after hashes in `evidence/checks/credential-redaction-01.json`. Test statuses, errors
 and measured outcomes were not changed. The repeated privacy/link preflight passed.
+
+## Member 2 session, 27 November 2026
+
+Codex traced the pinned backend and authored the M2 Step 1 endpoint inventory,
+OpenAPI audit, JSON companion contract and synthetic evidence runner. It compared
+the Git trees, captured the live schema, and executed the recorded HTTP and
+database checks using the team's existing fixture, Compose stack and local roles.
+See the [M2 audit](docs/member2/openapi-audit.md) and [retained prompt](docs/ai-prompts.md#member-2-m2-step-1).
+The exact conversation remains the authoritative tool and prompt history and should
+be retained privately. This was substantial AI assistance. Human review and an
+independent rerun have yet to be recorded. Changes were left local for review.
+
+## Member 2 Steps 2 and 3
+
+Codex audited the preserved Step 1 schema and HTTP transcripts, implemented the
+deterministic OpenAPI generator, created the simulated spec comparison, and
+authored and executed the parametrized API/integration suite. It diagnosed a
+test harness field error and preserved the unsuccessful run. This is substantial
+AI assistance. The complete conversation is the authoritative prompt and tool
+history. See the [retained prompt](docs/ai-prompts.md#member-2-m2-steps-2-and-3)
+and [verification and reproduction record](docs/member2/run-m2-steps23.md).
+Human review and an independent rerun have yet to be recorded.
+
+## Member 2 final regression and Steps 4 and 5
+
+Codex reused the contract-generated suite and team fixture utilities, traced
+the pinned allocation transaction, and authored the k6 runner and the isolated
+rollback and retry check. Codex ran the tests and checked the evidence, case IDs,
+persisted state and cleanup. See the [rerun instructions](docs/member2/run-m2-steps45.md)
+and [coverage matrix](docs/member2/m2-coverage.md#final-regression-performance-and-recovery).
+This is substantial AI assistance. Human review and an independent rerun have
+yet to be recorded. The complete conversation remains the authoritative prompt
+and tool history.
+
+## Member 2 browser cases and final evidence audit
+
+Codex compared the documented team browser goals, authored two M2 edit-path
+use cases and their Playwright tests using the shared fixtures, and reconstructed
+k6 timing, metrics and failure denominators from the raw points. The flow map,
+checklist and retained execution evidence identify the delivered work and limits.
+See the [M2 checklist](docs/member2/m2-checklist.md) and
+[use cases](docs/member2/browser-use-cases.md). This was substantial AI assistance.
+Human review and confirmation of overlap with undocumented M1 goals remain open.
+
+Resume audit on 28 November: Codex preserved the interrupted browser attempts,
+confirmed combined discovery (23 cases, including all ten M2 IDs), diagnosed
+session state and the filtered allocation-table request with sanitized browser
+evidence, and completed the fresh ten-flow M2 run. All ten passed with verified
+operator role, persisted postconditions and zero-remaining cleanup. Earlier M2
+failures and unresolved ownership of twelve other inventory records remain
+preserved. The shared scenario snapshot now returns shipment reference and link;
+one existing M3 allocation test passed against that shared utility. The rubric
+wording, k6 comparison and remaining owner/M1 questions are documented in the
+[final review packet](docs/member2/m2-final-review.md). Human review and an
+independent rerun remain open.
+
+The latest targeted setup diagnosis and final browser-run request is preserved
+in the [retained prompt](docs/ai-prompts.md#member-2-targeted-setup-diagnosis-and-final-browser-run).

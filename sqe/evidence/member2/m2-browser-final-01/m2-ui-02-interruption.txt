@@ -1,0 +1,1 @@
+The second runner also exited 143 before completing the first case. It produced neither results.json nor execution-status.json. Synthetic order 1115 was present in the read-only inventory as the detached third runner was started, before its browser could seed a fixture.

@@ -1,0 +1,401 @@
+{
+  "config": {
+    "argv": [
+      "/home/ahmad/.nvm/versions/node/v22.23.5/bin/node",
+      "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/node_modules/@playwright/test/cli.js",
+      "test",
+      "--config",
+      "playwright.config.ts",
+      "member2"
+    ],
+    "configFile": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/playwright.config.ts",
+    "rootDir": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-10/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-10/html"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-10/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.62.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "member2/reservation-edit.spec.ts",
+      "file": "member2/reservation-edit.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "UC-M2-01-M: reduce an existing reservation to release stock",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 146415,
+                  "error": {
+                    "message": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'navigation-menu' }) to be visible\u001b[22m\n",
+                    "stack": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'navigation-menu' }) to be visible\u001b[22m\n\n    at loginWithSession (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/session-login.mjs:16:63)\n    at Object.page (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/fixtures.ts:18:5)",
+                    "location": {
+                      "file": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/session-login.mjs",
+                      "column": 63,
+                      "line": 16
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39m../shared/session-login.mjs:16\n\n  14 |   if (response.status() !== 200) throw new Error(`Local session login returned HTTP ${response.status()}`);\n  15 |   await page.goto(`${baseURL}/web/home`);\n> 16 |   await page.getByRole('button', { name: 'navigation-menu' }).waitFor({ timeout: 30000 });\n     |                                                               ^\n  17 | }\n  18 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/session-login.mjs",
+                        "column": 63,
+                        "line": 16
+                      },
+                      "message": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'navigation-menu' }) to be visible\u001b[22m\n\n\n   at ../shared/session-login.mjs:16\n\n  14 |   if (response.status() !== 200) throw new Error(`Local session login returned HTTP ${response.status()}`);\n  15 |   await page.goto(`${baseURL}/web/home`);\n> 16 |   await page.getByRole('button', { name: 'navigation-menu' }).waitFor({ timeout: 30000 });\n     |                                                               ^\n  17 | }\n  18 |\n    at loginWithSession (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/session-login.mjs:16:63)\n    at Object.page (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/fixtures.ts:18:5)"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T05:18:17.121Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-10/artifacts/member2-reservation-edit-U-9b9ba-eservation-to-release-stock-chromium/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-10/artifacts/member2-reservation-edit-U-9b9ba-eservation-to-release-stock-chromium/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/session-login.mjs",
+                    "column": 63,
+                    "line": 16
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d6cf069e92165f021768-66d5c702d383d6a9b137",
+          "file": "member2/reservation-edit.spec.ts",
+          "line": 26,
+          "column": 3
+        },
+        {
+          "title": "UC-M2-01-A1: increase the existing reservation within physical stock",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "interrupted",
+                  "duration": 57088,
+                  "error": {
+                    "message": "Error: locator.waitFor: Test ended.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'navigation-menu' }) to be visible\u001b[22m\n",
+                    "stack": "Error: locator.waitFor: Test ended.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'navigation-menu' }) to be visible\u001b[22m\n\n    at loginWithSession (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/session-login.mjs:16:63)\n    at Object.page (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/fixtures.ts:18:5)",
+                    "location": {
+                      "file": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/session-login.mjs",
+                      "column": 63,
+                      "line": 16
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39m../shared/session-login.mjs:16\n\n  14 |   if (response.status() !== 200) throw new Error(`Local session login returned HTTP ${response.status()}`);\n  15 |   await page.goto(`${baseURL}/web/home`);\n> 16 |   await page.getByRole('button', { name: 'navigation-menu' }).waitFor({ timeout: 30000 });\n     |                                                               ^\n  17 | }\n  18 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/session-login.mjs",
+                        "column": 63,
+                        "line": 16
+                      },
+                      "message": "Error: locator.waitFor: Test ended.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'navigation-menu' }) to be visible\u001b[22m\n\n\n   at ../shared/session-login.mjs:16\n\n  14 |   if (response.status() !== 200) throw new Error(`Local session login returned HTTP ${response.status()}`);\n  15 |   await page.goto(`${baseURL}/web/home`);\n> 16 |   await page.getByRole('button', { name: 'navigation-menu' }).waitFor({ timeout: 30000 });\n     |                                                               ^\n  17 | }\n  18 |\n    at loginWithSession (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/session-login.mjs:16:63)\n    at Object.page (/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/fixtures.ts:18:5)"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T05:20:55.657Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-10/artifacts/member2-reservation-edit-U-993ee-ation-within-physical-stock-chromium/test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-ui-10/artifacts/member2-reservation-edit-U-993ee-ation-within-physical-stock-chromium/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/shared/session-login.mjs",
+                    "column": 63,
+                    "line": 16
+                  }
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6cf069e92165f021768-bf8c50230177366b02cd",
+          "file": "member2/reservation-edit.spec.ts",
+          "line": 26,
+          "column": 3
+        },
+        {
+          "title": "UC-M2-01-A2: save a fractional revision",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6cf069e92165f021768-1476cd8802dc53c0ad27",
+          "file": "member2/reservation-edit.spec.ts",
+          "line": 26,
+          "column": 3
+        },
+        {
+          "title": "UC-M2-01-E1: reject a zero revision",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6cf069e92165f021768-f942101e0df990ce524c",
+          "file": "member2/reservation-edit.spec.ts",
+          "line": 26,
+          "column": 3
+        },
+        {
+          "title": "UC-M2-01-E2: reject a revision exceeding physical stock",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6cf069e92165f021768-cfe2b3c4b6cdd1f4cbe9",
+          "file": "member2/reservation-edit.spec.ts",
+          "line": 26,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "member2/shipment-details.spec.ts",
+      "file": "member2/shipment-details.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "UC-M2-02-M: rename a pending shipment before dispatch",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "08b7c33d0895cf13c573-d2e5e02983a3cf3f9685",
+          "file": "member2/shipment-details.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "UC-M2-02-A1: save a carrier tracking number before dispatch",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "08b7c33d0895cf13c573-89fcf715f1ee2777d23f",
+          "file": "member2/shipment-details.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "UC-M2-02-A2: save a logistics link before dispatch",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "08b7c33d0895cf13c573-ea523d3995b216739319",
+          "file": "member2/shipment-details.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "UC-M2-02-E1: reject clearing the required shipment reference",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "08b7c33d0895cf13c573-c07b6be2af8361e337e3",
+          "file": "member2/shipment-details.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "UC-M2-02-E2: reject a disallowed shipment link scheme",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "08b7c33d0895cf13c573-1b068fc57b8c4455b3e4",
+          "file": "member2/shipment-details.spec.ts",
+          "line": 25,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-28T05:18:10.636Z",
+    "duration": 250311.816,
+    "expected": 0,
+    "skipped": 9,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

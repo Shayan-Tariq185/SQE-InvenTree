@@ -1,0 +1,2 @@
+server-1  | [27/Nov/2026 14:46:17] "POST /api/order/so/283/allocate/ HTTP/1.1" 201 82
+server-1  | [27/Nov/2026 14:46:19] "POST /api/order/so/280/allocate/ HTTP/1.1" 201 82

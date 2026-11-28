@@ -1,0 +1,110 @@
+{
+  "combined_discovery_count": 23,
+  "combined_discovery_m2": 10,
+  "combined_suite_executed": false,
+  "execution": {
+    "finished": "2026-11-28T05:47:25.702Z",
+    "exitCode": 1,
+    "signal": null
+  },
+  "stats": {
+    "startTime": "2026-11-28T05:16:41.387Z",
+    "duration": 1988418.851,
+    "expected": 6,
+    "skipped": 0,
+    "unexpected": 4,
+    "flaky": 0
+  },
+  "cases": [
+    {
+      "id": "UC-M2-01-M",
+      "title": "UC-M2-01-M: reduce an existing reservation to release stock",
+      "file": "member2/reservation-edit.spec.ts",
+      "status": "failed",
+      "scenario": null,
+      "operator_verified": true,
+      "cleanup_verified": false
+    },
+    {
+      "id": "UC-M2-01-A1",
+      "title": "UC-M2-01-A1: increase the existing reservation within physical stock",
+      "file": "member2/reservation-edit.spec.ts",
+      "status": "failed",
+      "scenario": null,
+      "operator_verified": false,
+      "cleanup_verified": false
+    },
+    {
+      "id": "UC-M2-01-A2",
+      "title": "UC-M2-01-A2: save a fractional revision",
+      "file": "member2/reservation-edit.spec.ts",
+      "status": "failed",
+      "scenario": "SQE-41518192a4310344cd196a42",
+      "operator_verified": true,
+      "cleanup_verified": true
+    },
+    {
+      "id": "UC-M2-01-E1",
+      "title": "UC-M2-01-E1: reject a zero revision",
+      "file": "member2/reservation-edit.spec.ts",
+      "status": "failed",
+      "scenario": "SQE-476466d192b824bd70d5f5c7",
+      "operator_verified": true,
+      "cleanup_verified": true
+    },
+    {
+      "id": "UC-M2-01-E2",
+      "title": "UC-M2-01-E2: reject a revision exceeding physical stock",
+      "file": "member2/reservation-edit.spec.ts",
+      "status": "passed",
+      "scenario": "SQE-ca450d973d44ad569d945bd2",
+      "operator_verified": true,
+      "cleanup_verified": true
+    },
+    {
+      "id": "UC-M2-02-M",
+      "title": "UC-M2-02-M: rename a pending shipment before dispatch",
+      "file": "member2/shipment-details.spec.ts",
+      "status": "passed",
+      "scenario": "SQE-1140296617aedba85656c5fa",
+      "operator_verified": true,
+      "cleanup_verified": true
+    },
+    {
+      "id": "UC-M2-02-A1",
+      "title": "UC-M2-02-A1: save a carrier tracking number before dispatch",
+      "file": "member2/shipment-details.spec.ts",
+      "status": "passed",
+      "scenario": "SQE-0aef5d77315c29b81fb956ca",
+      "operator_verified": true,
+      "cleanup_verified": true
+    },
+    {
+      "id": "UC-M2-02-A2",
+      "title": "UC-M2-02-A2: save a logistics link before dispatch",
+      "file": "member2/shipment-details.spec.ts",
+      "status": "passed",
+      "scenario": "SQE-1f72924d1a94619f0adfd382",
+      "operator_verified": true,
+      "cleanup_verified": true
+    },
+    {
+      "id": "UC-M2-02-E1",
+      "title": "UC-M2-02-E1: reject clearing the required shipment reference",
+      "file": "member2/shipment-details.spec.ts",
+      "status": "passed",
+      "scenario": "SQE-e54c85fd516f446462e34fb0",
+      "operator_verified": true,
+      "cleanup_verified": true
+    },
+    {
+      "id": "UC-M2-02-E2",
+      "title": "UC-M2-02-E2: reject a disallowed shipment link scheme",
+      "file": "member2/shipment-details.spec.ts",
+      "status": "passed",
+      "scenario": "SQE-6111a8d8a1e20ab267bad21e",
+      "operator_verified": true,
+      "cleanup_verified": true
+    }
+  ]
+}

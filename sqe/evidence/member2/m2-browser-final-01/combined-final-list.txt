@@ -1,0 +1,26 @@
+SQE browser evidence: /home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-combined-discovery-02
+Listing tests:
+  [chromium] › member2/reservation-edit.spec.ts:26:3 › UC-M2-01-M: reduce an existing reservation to release stock
+  [chromium] › member2/reservation-edit.spec.ts:26:3 › UC-M2-01-A1: increase the existing reservation within physical stock
+  [chromium] › member2/reservation-edit.spec.ts:26:3 › UC-M2-01-A2: save a fractional revision
+  [chromium] › member2/reservation-edit.spec.ts:26:3 › UC-M2-01-E1: reject a zero revision
+  [chromium] › member2/reservation-edit.spec.ts:26:3 › UC-M2-01-E2: reject a revision exceeding physical stock
+  [chromium] › member2/shipment-details.spec.ts:25:3 › UC-M2-02-M: rename a pending shipment before dispatch
+  [chromium] › member2/shipment-details.spec.ts:25:3 › UC-M2-02-A1: save a carrier tracking number before dispatch
+  [chromium] › member2/shipment-details.spec.ts:25:3 › UC-M2-02-A2: save a logistics link before dispatch
+  [chromium] › member2/shipment-details.spec.ts:25:3 › UC-M2-02-E1: reject clearing the required shipment reference
+  [chromium] › member2/shipment-details.spec.ts:25:3 › UC-M2-02-E2: reject a malformed shipment link
+  [chromium] › member3/access.spec.ts:8:3 › Read-only reviewer › AC03: reviewer allocation is denied by the server with no persisted change
+  [chromium] › member3/access.spec.ts:24:3 › Read-only reviewer › AC04: reviewer completion is denied even when all business preconditions hold
+  [chromium] › member3/access.spec.ts:39:3 › Read-only reviewer › AC05 and AC06: reviewer can read the order and shipment through the browser
+  [chromium] › member3/allocation.spec.ts:4:1 › UC-M3-01-M main: allocate four units to the pending shipment [AC01]
+  [chromium] › member3/allocation.spec.ts:10:1 › UC-M3-01-A1 alternative: reserve only two of the four required units
+  [chromium] › member3/allocation.spec.ts:17:3 › Available stock boundary › UC-M3-01-A2 alternative: allocate exactly all ten available units
+  [chromium] › member3/allocation.spec.ts:23:1 › UC-M3-01-E1 exception: zero quantity is explained and does not reserve stock
+  [chromium] › member3/allocation.spec.ts:37:1 › UC-M3-01-E2 exception and correction: eleven is rejected, four succeeds
+  [chromium] › member3/completion.spec.ts:5:1 › UC-M3-02-M main: complete the same browser allocation using the keyboard [AC02]
+  [chromium] › member3/completion.spec.ts:29:1 › UC-M3-02-A1 alternative: persist tracking and invoice metadata
+  [chromium] › member3/completion.spec.ts:44:3 › Full stock completion › UC-M3-02-A2 alternative: ship all ten units without creating a remainder
+  [chromium] › member3/completion.spec.ts:55:1 › UC-M3-02-E1 exception: an empty shipment cannot be completed
+  [chromium] › member3/completion.spec.ts:65:3 › Checking requirement › UC-M3-02-E2 exception and correction: check the shipment before sending
+Total: 23 tests in 5 files

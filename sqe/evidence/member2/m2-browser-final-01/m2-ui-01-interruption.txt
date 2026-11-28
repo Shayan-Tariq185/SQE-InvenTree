@@ -1,0 +1,1 @@
+Interrupted runner exited 143. The first two cases reported login-navigation timeouts. The third reached order 1114 before interruption. The original label contains test artifacts and no completed reporter output. The order request at 16:14:24 UTC predates the fresh runner start at 16:14:53 UTC.

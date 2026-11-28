@@ -1,0 +1,620 @@
+{
+  "config": {
+    "argv": [
+      "/home/ahmad/.nvm/versions/node/v22.23.5/bin/node",
+      "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/node_modules/@playwright/test/cli.js",
+      "test",
+      "--config",
+      "playwright.config.ts",
+      "--list"
+    ],
+    "configFile": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/playwright.config.ts",
+    "rootDir": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {},
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-combined-discovery-03/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-combined-discovery-03/html"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-combined-discovery-03/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.62.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "member2/reservation-edit.spec.ts",
+      "file": "member2/reservation-edit.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "UC-M2-01-M: reduce an existing reservation to release stock",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6cf069e92165f021768-66d5c702d383d6a9b137",
+          "file": "member2/reservation-edit.spec.ts",
+          "line": 26,
+          "column": 3
+        },
+        {
+          "title": "UC-M2-01-A1: increase the existing reservation within physical stock",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6cf069e92165f021768-bf8c50230177366b02cd",
+          "file": "member2/reservation-edit.spec.ts",
+          "line": 26,
+          "column": 3
+        },
+        {
+          "title": "UC-M2-01-A2: save a fractional revision",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6cf069e92165f021768-1476cd8802dc53c0ad27",
+          "file": "member2/reservation-edit.spec.ts",
+          "line": 26,
+          "column": 3
+        },
+        {
+          "title": "UC-M2-01-E1: reject a zero revision",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6cf069e92165f021768-f942101e0df990ce524c",
+          "file": "member2/reservation-edit.spec.ts",
+          "line": 26,
+          "column": 3
+        },
+        {
+          "title": "UC-M2-01-E2: reject a revision exceeding physical stock",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6cf069e92165f021768-cfe2b3c4b6cdd1f4cbe9",
+          "file": "member2/reservation-edit.spec.ts",
+          "line": 26,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "member2/shipment-details.spec.ts",
+      "file": "member2/shipment-details.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "UC-M2-02-M: rename a pending shipment before dispatch",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "08b7c33d0895cf13c573-d2e5e02983a3cf3f9685",
+          "file": "member2/shipment-details.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "UC-M2-02-A1: save a carrier tracking number before dispatch",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "08b7c33d0895cf13c573-89fcf715f1ee2777d23f",
+          "file": "member2/shipment-details.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "UC-M2-02-A2: save a logistics link before dispatch",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "08b7c33d0895cf13c573-ea523d3995b216739319",
+          "file": "member2/shipment-details.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "UC-M2-02-E1: reject clearing the required shipment reference",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "08b7c33d0895cf13c573-c07b6be2af8361e337e3",
+          "file": "member2/shipment-details.spec.ts",
+          "line": 25,
+          "column": 3
+        },
+        {
+          "title": "UC-M2-02-E2: reject a malformed shipment link",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "08b7c33d0895cf13c573-7541c21d97da6b3ee5fc",
+          "file": "member2/shipment-details.spec.ts",
+          "line": 25,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "member3/access.spec.ts",
+      "file": "member3/access.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Read-only reviewer",
+          "file": "member3/access.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "AC03: reviewer allocation is denied by the server with no persisted change",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "9264ad709c41a55ecf85-3ad0500df2db742d0ed2",
+              "file": "member3/access.spec.ts",
+              "line": 8,
+              "column": 3
+            },
+            {
+              "title": "AC04: reviewer completion is denied even when all business preconditions hold",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "9264ad709c41a55ecf85-0cb65364799d79541e76",
+              "file": "member3/access.spec.ts",
+              "line": 24,
+              "column": 3
+            },
+            {
+              "title": "AC05 and AC06: reviewer can read the order and shipment through the browser",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "9264ad709c41a55ecf85-62ba053220859f7cf9c7",
+              "file": "member3/access.spec.ts",
+              "line": 39,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "member3/allocation.spec.ts",
+      "file": "member3/allocation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "UC-M3-01-M main: allocate four units to the pending shipment [AC01]",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "e04db41f066031884ac5-0597aece5d3bc834acbc",
+          "file": "member3/allocation.spec.ts",
+          "line": 4,
+          "column": 1
+        },
+        {
+          "title": "UC-M3-01-A1 alternative: reserve only two of the four required units",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "e04db41f066031884ac5-1b6e3d8c32cfbb3829f3",
+          "file": "member3/allocation.spec.ts",
+          "line": 10,
+          "column": 1
+        },
+        {
+          "title": "UC-M3-01-E1 exception: zero quantity is explained and does not reserve stock",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "e04db41f066031884ac5-ae7c89ee6a20256e6401",
+          "file": "member3/allocation.spec.ts",
+          "line": 23,
+          "column": 1
+        },
+        {
+          "title": "UC-M3-01-E2 exception and correction: eleven is rejected, four succeeds",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "e04db41f066031884ac5-55cfcd7f7e294f267b4a",
+          "file": "member3/allocation.spec.ts",
+          "line": 37,
+          "column": 1
+        }
+      ],
+      "suites": [
+        {
+          "title": "Available stock boundary",
+          "file": "member3/allocation.spec.ts",
+          "line": 15,
+          "column": 6,
+          "specs": [
+            {
+              "title": "UC-M3-01-A2 alternative: allocate exactly all ten available units",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "e04db41f066031884ac5-d17e13e87f80801e6e7c",
+              "file": "member3/allocation.spec.ts",
+              "line": 17,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "member3/completion.spec.ts",
+      "file": "member3/completion.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "UC-M3-02-M main: complete the same browser allocation using the keyboard [AC02]",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "f71ce6db445e950cfea5-746c3f768e2a86285789",
+          "file": "member3/completion.spec.ts",
+          "line": 5,
+          "column": 1
+        },
+        {
+          "title": "UC-M3-02-A1 alternative: persist tracking and invoice metadata",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "f71ce6db445e950cfea5-47b8c0df3889f0e3f21f",
+          "file": "member3/completion.spec.ts",
+          "line": 29,
+          "column": 1
+        },
+        {
+          "title": "UC-M3-02-E1 exception: an empty shipment cannot be completed",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "f71ce6db445e950cfea5-b9d8f99ecfe7196b056e",
+          "file": "member3/completion.spec.ts",
+          "line": 55,
+          "column": 1
+        }
+      ],
+      "suites": [
+        {
+          "title": "Full stock completion",
+          "file": "member3/completion.spec.ts",
+          "line": 42,
+          "column": 6,
+          "specs": [
+            {
+              "title": "UC-M3-02-A2 alternative: ship all ten units without creating a remainder",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "f71ce6db445e950cfea5-0e2a387c994fe34d2387",
+              "file": "member3/completion.spec.ts",
+              "line": 44,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "Checking requirement",
+          "file": "member3/completion.spec.ts",
+          "line": 63,
+          "column": 6,
+          "specs": [
+            {
+              "title": "UC-M3-02-E2 exception and correction: check the shipment before sending",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "f71ce6db445e950cfea5-d970a8d893288a6fbb34",
+              "file": "member3/completion.spec.ts",
+              "line": 65,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-28T05:06:00.130Z",
+    "duration": 732.5430000000006,
+    "expected": 0,
+    "skipped": 23,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "vus": 1,
+  "warmup": false,
+  "target_seconds": 75,
+  "minimum_measured_seconds": 60,
+  "fixtures": 40,
+  "outcome": "fail",
+  "started_utc": "2026-11-27T15:13:09.863510+00:00",
+  "k6_exit": 99,
+  "ended_utc": "2026-11-27T15:14:25.577776+00:00",
+  "attempts": 17,
+  "persistence_violations": [],
+  "p95_ms": 4572.366584999995,
+  "requests_per_second": 0.22865859283349335,
+  "unexpected_failure_percent": 0,
+  "thresholds": {
+    "http_req_duration": {
+      "p(95)<500": {
+        "ok": false
+      }
+    },
+    "unexpected_failures": {
+      "rate<0.01": {
+        "ok": true
+      }
+    }
+  },
+  "measured_seconds": 74.346648378,
+  "cleanup_remaining": 0,
+  "cleanup_count": 40
+}

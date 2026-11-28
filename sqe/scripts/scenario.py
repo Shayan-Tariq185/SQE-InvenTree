@@ -59,7 +59,8 @@ with transaction.atomic():
             'orders': list(orders.values('pk', 'reference', 'status')),
             'lines': list(SalesOrderLineItem.objects.filter(order__in=orders).values('pk', 'quantity', 'shipped')),
             'shipments': list(SalesOrderShipment.objects.filter(order__in=orders).values(
-                'pk', 'shipment_date', 'checked_by_id', 'tracking_number', 'invoice_number')),
+                'pk', 'reference', 'tracking_number', 'invoice_number', 'link',
+                'shipment_date', 'checked_by_id')),
             'allocations': list(SalesOrderAllocation.objects.filter(line__order__in=orders).values(
                 'pk', 'line_id', 'item_id', 'shipment_id', 'quantity')),
             'stock': list(StockItem.objects.filter(part__name=name).values(

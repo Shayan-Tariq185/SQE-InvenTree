@@ -1,0 +1,1870 @@
+{
+  "spec_sha256": "a86c7fcd5bd203d237f718703359d9d42f0b5b9983c9c9b979a6b8aa32a4c8c5",
+  "fixture": {
+    "physical": "10",
+    "reserved": "0",
+    "serialized": false,
+    "order_quantity": "4"
+  },
+  "cases": [
+    {
+      "id": "A-id-existing",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "id",
+      "class": "existing",
+      "valid": true,
+      "source": "existing fixture PK; identifier has no ordered boundary",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "1"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 201,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-id-unknown",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "id",
+      "class": "unknown",
+      "valid": false,
+      "source": "absent PK verified in the isolated database",
+      "path_id": "$missing",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "1"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 404,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-id-wrong-type",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "id",
+      "class": "wrong-type",
+      "valid": false,
+      "source": "integer URL converter",
+      "path_id": "not-an-id",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "1"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 404,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-body-absent",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "body",
+      "class": "absent",
+      "valid": false,
+      "source": "requestBody.required",
+      "path_id": "$order",
+      "body": null,
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-body-empty-object",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "body",
+      "class": "empty-object",
+      "valid": false,
+      "source": "required body properties",
+      "path_id": "$order",
+      "body": {},
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-items-omitted",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items",
+      "class": "omitted",
+      "valid": false,
+      "source": "required membership",
+      "path_id": "$order",
+      "body": {
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-items-null",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items",
+      "class": "null",
+      "valid": false,
+      "source": "nullable",
+      "path_id": "$order",
+      "body": {
+        "items": null,
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-items-minItems--1",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items",
+      "class": "minItems--1",
+      "valid": false,
+      "source": "minItems=1",
+      "path_id": "$order",
+      "body": {
+        "items": [],
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-items-minItems-+0",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items",
+      "class": "minItems-+0",
+      "valid": true,
+      "source": "minItems=1",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "1"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 201,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-items-minItems-+1",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items",
+      "class": "minItems-+1",
+      "valid": true,
+      "source": "minItems=1",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "1"
+          },
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "1"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 201,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-items-wrong-type",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items",
+      "class": "wrong-type",
+      "valid": false,
+      "source": "array type",
+      "path_id": "$order",
+      "body": {
+        "items": {},
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-items.0-wrong-type",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0",
+      "class": "wrong-type",
+      "valid": false,
+      "source": "array element object type",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          []
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-items.0.line_item-omitted",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.line_item",
+      "class": "omitted",
+      "valid": false,
+      "source": "required membership",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "stock_item": "$stock",
+            "quantity": "1"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-items.0.line_item-null",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.line_item",
+      "class": "null",
+      "valid": false,
+      "source": "nullable",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": null,
+            "stock_item": "$stock",
+            "quantity": "1"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-items.0.line_item-valid",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.line_item",
+      "class": "valid",
+      "valid": true,
+      "source": "existing fixture PK; identifier has no ordered boundary",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "1"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 201,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-items.0.line_item-unknown",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.line_item",
+      "class": "unknown",
+      "valid": false,
+      "source": "absent PK verified in the isolated database",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$missing",
+            "stock_item": "$stock",
+            "quantity": "1"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-items.0.line_item-wrong-type",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.line_item",
+      "class": "wrong-type",
+      "valid": false,
+      "source": "integer PK",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": {},
+            "stock_item": "$stock",
+            "quantity": "1"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-items.0.stock_item-omitted",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.stock_item",
+      "class": "omitted",
+      "valid": false,
+      "source": "required membership",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "quantity": "1"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-items.0.stock_item-null",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.stock_item",
+      "class": "null",
+      "valid": false,
+      "source": "nullable",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": null,
+            "quantity": "1"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-items.0.stock_item-valid",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.stock_item",
+      "class": "valid",
+      "valid": true,
+      "source": "existing fixture PK; identifier has no ordered boundary",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "1"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 201,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-items.0.stock_item-unknown",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.stock_item",
+      "class": "unknown",
+      "valid": false,
+      "source": "absent PK verified in the isolated database",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$missing",
+            "quantity": "1"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-items.0.stock_item-wrong-type",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.stock_item",
+      "class": "wrong-type",
+      "valid": false,
+      "source": "integer PK",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": {},
+            "quantity": "1"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR05"
+      ]
+    },
+    {
+      "id": "A-items.0.quantity-omitted",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.quantity",
+      "class": "omitted",
+      "valid": false,
+      "source": "required membership",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR03",
+        "FR04",
+        "FR05",
+        "BR01"
+      ]
+    },
+    {
+      "id": "A-items.0.quantity-null",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.quantity",
+      "class": "null",
+      "valid": false,
+      "source": "nullable",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": null
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR03",
+        "FR04",
+        "FR05",
+        "BR01"
+      ]
+    },
+    {
+      "id": "A-items.0.quantity-positive-below",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.quantity",
+      "class": "positive-below",
+      "valid": false,
+      "source": "smallest positive decimal from pattern",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "0.000000"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR03",
+        "FR04",
+        "FR05",
+        "BR01"
+      ]
+    },
+    {
+      "id": "A-items.0.quantity-positive-at",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.quantity",
+      "class": "positive-at",
+      "valid": true,
+      "source": "smallest positive decimal from pattern",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "0.0001"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 201,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR03",
+        "FR04",
+        "FR05",
+        "BR01"
+      ]
+    },
+    {
+      "id": "A-items.0.quantity-positive-above",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.quantity",
+      "class": "positive-above",
+      "valid": true,
+      "source": "smallest positive decimal from pattern",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "0.0002"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 201,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR03",
+        "FR04",
+        "FR05",
+        "BR01"
+      ]
+    },
+    {
+      "id": "A-items.0.quantity-available-below",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.quantity",
+      "class": "available-below",
+      "valid": true,
+      "source": "physical 10 minus reserved 0",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "9.9999"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 201,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR03",
+        "FR04",
+        "FR05",
+        "BR01"
+      ]
+    },
+    {
+      "id": "A-items.0.quantity-available-at",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.quantity",
+      "class": "available-at",
+      "valid": true,
+      "source": "physical 10 minus reserved 0",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "10"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 201,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR03",
+        "FR04",
+        "FR05",
+        "BR01"
+      ]
+    },
+    {
+      "id": "A-items.0.quantity-available-above",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.quantity",
+      "class": "available-above",
+      "valid": false,
+      "source": "physical 10 minus reserved 0",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "10.0001"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR03",
+        "FR04",
+        "FR05",
+        "BR01"
+      ]
+    },
+    {
+      "id": "A-items.0.quantity-negative",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.quantity",
+      "class": "negative",
+      "valid": false,
+      "source": "positive-value class",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "-1"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR03",
+        "FR04",
+        "FR05",
+        "BR01"
+      ]
+    },
+    {
+      "id": "A-items.0.quantity-malformed",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.quantity",
+      "class": "malformed",
+      "valid": false,
+      "source": "decimal pattern",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "abc"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR03",
+        "FR04",
+        "FR05",
+        "BR01"
+      ]
+    },
+    {
+      "id": "A-items.0.quantity-wrong-type",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.quantity",
+      "class": "wrong-type",
+      "valid": false,
+      "source": "decimal string type",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": {}
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR03",
+        "FR04",
+        "FR05",
+        "BR01"
+      ]
+    },
+    {
+      "id": "A-items.0.quantity-fraction--1",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.quantity",
+      "class": "fraction--1",
+      "valid": true,
+      "source": "pattern fractional digits <= 4",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "0.001"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 201,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR03",
+        "FR04",
+        "FR05",
+        "BR01"
+      ]
+    },
+    {
+      "id": "A-items.0.quantity-fraction-+0",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.quantity",
+      "class": "fraction-+0",
+      "valid": true,
+      "source": "pattern fractional digits <= 4",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "0.0001"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 201,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR03",
+        "FR04",
+        "FR05",
+        "BR01"
+      ]
+    },
+    {
+      "id": "A-items.0.quantity-fraction-+1",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.quantity",
+      "class": "fraction-+1",
+      "valid": false,
+      "source": "pattern fractional digits <= 4",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "0.00001"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "FR03",
+        "FR04",
+        "FR05",
+        "BR01"
+      ]
+    },
+    {
+      "id": "A-items.0.quantity-integer-digits--1",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.quantity",
+      "class": "integer-digits--1",
+      "valid": true,
+      "source": "pattern integer digits <= 10; fixture stock cannot isolate this limit",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "999999999"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 201,
+      "live": false,
+      "requirements": [
+        "FR02",
+        "FR03",
+        "FR04",
+        "FR05",
+        "BR01"
+      ]
+    },
+    {
+      "id": "A-items.0.quantity-integer-digits-+0",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.quantity",
+      "class": "integer-digits-+0",
+      "valid": true,
+      "source": "pattern integer digits <= 10; fixture stock cannot isolate this limit",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "9999999999"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 201,
+      "live": false,
+      "requirements": [
+        "FR02",
+        "FR03",
+        "FR04",
+        "FR05",
+        "BR01"
+      ]
+    },
+    {
+      "id": "A-items.0.quantity-integer-digits-+1",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.quantity",
+      "class": "integer-digits-+1",
+      "valid": false,
+      "source": "pattern integer digits <= 10; fixture stock cannot isolate this limit",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "99999999999"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": false,
+      "requirements": [
+        "FR02",
+        "FR03",
+        "FR04",
+        "FR05",
+        "BR01"
+      ]
+    },
+    {
+      "id": "A-items.0.quantity-json-number",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "items.0.quantity",
+      "class": "json-number",
+      "valid": false,
+      "source": "DRF coercion accepts this; canonical contract is string",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": 1
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 400,
+      "live": false,
+      "requirements": [
+        "FR02",
+        "FR03",
+        "FR04",
+        "FR05",
+        "BR01"
+      ]
+    },
+    {
+      "id": "A-shipment-omitted",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "shipment",
+      "class": "omitted",
+      "valid": true,
+      "source": "required membership",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "1"
+          }
+        ]
+      },
+      "status": 201,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "BR02"
+      ]
+    },
+    {
+      "id": "A-shipment-null",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "shipment",
+      "class": "null",
+      "valid": true,
+      "source": "nullable",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "1"
+          }
+        ],
+        "shipment": null
+      },
+      "status": 201,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "BR02"
+      ]
+    },
+    {
+      "id": "A-shipment-valid",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "shipment",
+      "class": "valid",
+      "valid": true,
+      "source": "existing fixture PK; identifier has no ordered boundary",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "1"
+          }
+        ],
+        "shipment": "$shipment"
+      },
+      "status": 201,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "BR02"
+      ]
+    },
+    {
+      "id": "A-shipment-unknown",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "shipment",
+      "class": "unknown",
+      "valid": false,
+      "source": "absent PK verified in the isolated database",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "1"
+          }
+        ],
+        "shipment": "$missing"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "BR02"
+      ]
+    },
+    {
+      "id": "A-shipment-wrong-type",
+      "route": "/api/order/so/{id}/allocate/",
+      "field": "shipment",
+      "class": "wrong-type",
+      "valid": false,
+      "source": "integer PK",
+      "path_id": "$order",
+      "body": {
+        "items": [
+          {
+            "line_item": "$line",
+            "stock_item": "$stock",
+            "quantity": "1"
+          }
+        ],
+        "shipment": {}
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR02",
+        "BR02"
+      ]
+    },
+    {
+      "id": "S-id-existing",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "id",
+      "class": "existing",
+      "valid": true,
+      "source": "existing fixture PK; identifier has no ordered boundary",
+      "path_id": "$shipment",
+      "body": {},
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-id-unknown",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "id",
+      "class": "unknown",
+      "valid": false,
+      "source": "absent PK verified in the isolated database",
+      "path_id": "$missing",
+      "body": {},
+      "status": 404,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-id-wrong-type",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "id",
+      "class": "wrong-type",
+      "valid": false,
+      "source": "integer URL converter",
+      "path_id": "not-an-id",
+      "body": {},
+      "status": 404,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-body-absent",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "body",
+      "class": "absent",
+      "valid": true,
+      "source": "requestBody.required",
+      "path_id": "$shipment",
+      "body": null,
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-body-empty-object",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "body",
+      "class": "empty-object",
+      "valid": true,
+      "source": "required body properties",
+      "path_id": "$shipment",
+      "body": {},
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-body-wrong-type",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "body",
+      "class": "wrong-type",
+      "valid": false,
+      "source": "body object type",
+      "path_id": "$shipment",
+      "body": [],
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-shipment_date-omitted",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "shipment_date",
+      "class": "omitted",
+      "valid": true,
+      "source": "required membership",
+      "path_id": "$shipment",
+      "body": {},
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-shipment_date-null",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "shipment_date",
+      "class": "null",
+      "valid": true,
+      "source": "nullable",
+      "path_id": "$shipment",
+      "body": {
+        "shipment_date": null
+      },
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-shipment_date-valid",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "shipment_date",
+      "class": "valid",
+      "valid": true,
+      "source": "calendar date; no minimum or maximum date",
+      "path_id": "$shipment",
+      "body": {
+        "shipment_date": "2026-01-15"
+      },
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-shipment_date-bad-date",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "shipment_date",
+      "class": "bad-date",
+      "valid": false,
+      "source": "invalid calendar day",
+      "path_id": "$shipment",
+      "body": {
+        "shipment_date": "2026-02-30"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-shipment_date-wrong-type",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "shipment_date",
+      "class": "wrong-type",
+      "valid": false,
+      "source": "date string",
+      "path_id": "$shipment",
+      "body": {
+        "shipment_date": {}
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-delivery_date-omitted",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "delivery_date",
+      "class": "omitted",
+      "valid": true,
+      "source": "required membership",
+      "path_id": "$shipment",
+      "body": {},
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-delivery_date-null",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "delivery_date",
+      "class": "null",
+      "valid": true,
+      "source": "nullable",
+      "path_id": "$shipment",
+      "body": {
+        "delivery_date": null
+      },
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-delivery_date-valid",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "delivery_date",
+      "class": "valid",
+      "valid": true,
+      "source": "calendar date; no minimum or maximum date",
+      "path_id": "$shipment",
+      "body": {
+        "delivery_date": "2026-01-16"
+      },
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-delivery_date-bad-date",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "delivery_date",
+      "class": "bad-date",
+      "valid": false,
+      "source": "invalid calendar day",
+      "path_id": "$shipment",
+      "body": {
+        "delivery_date": "2026-02-30"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-delivery_date-wrong-type",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "delivery_date",
+      "class": "wrong-type",
+      "valid": false,
+      "source": "date string",
+      "path_id": "$shipment",
+      "body": {
+        "delivery_date": {}
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-tracking_number-omitted",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "tracking_number",
+      "class": "omitted",
+      "valid": true,
+      "source": "required membership",
+      "path_id": "$shipment",
+      "body": {},
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-tracking_number-null",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "tracking_number",
+      "class": "null",
+      "valid": false,
+      "source": "nullable",
+      "path_id": "$shipment",
+      "body": {
+        "tracking_number": null
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-tracking_number-wrong-type",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "tracking_number",
+      "class": "wrong-type",
+      "valid": false,
+      "source": "string type",
+      "path_id": "$shipment",
+      "body": {
+        "tracking_number": {}
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-tracking_number-valid",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "tracking_number",
+      "class": "valid",
+      "valid": true,
+      "source": "string/URI class",
+      "path_id": "$shipment",
+      "body": {
+        "tracking_number": "TRACK"
+      },
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-tracking_number-blank",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "tracking_number",
+      "class": "blank",
+      "valid": true,
+      "source": "empty string allowed",
+      "path_id": "$shipment",
+      "body": {
+        "tracking_number": ""
+      },
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-tracking_number-maxLength--1",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "tracking_number",
+      "class": "maxLength--1",
+      "valid": true,
+      "source": "maxLength=12",
+      "path_id": "$shipment",
+      "body": {
+        "tracking_number": "xxxxxxxxxxx"
+      },
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-tracking_number-maxLength-+0",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "tracking_number",
+      "class": "maxLength-+0",
+      "valid": true,
+      "source": "maxLength=12",
+      "path_id": "$shipment",
+      "body": {
+        "tracking_number": "xxxxxxxxxxxx"
+      },
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-tracking_number-maxLength-+1",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "tracking_number",
+      "class": "maxLength-+1",
+      "valid": false,
+      "source": "maxLength=12",
+      "path_id": "$shipment",
+      "body": {
+        "tracking_number": "xxxxxxxxxxxxx"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-invoice_number-omitted",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "invoice_number",
+      "class": "omitted",
+      "valid": true,
+      "source": "required membership",
+      "path_id": "$shipment",
+      "body": {},
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-invoice_number-null",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "invoice_number",
+      "class": "null",
+      "valid": false,
+      "source": "nullable",
+      "path_id": "$shipment",
+      "body": {
+        "invoice_number": null
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-invoice_number-wrong-type",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "invoice_number",
+      "class": "wrong-type",
+      "valid": false,
+      "source": "string type",
+      "path_id": "$shipment",
+      "body": {
+        "invoice_number": {}
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-invoice_number-valid",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "invoice_number",
+      "class": "valid",
+      "valid": true,
+      "source": "string/URI class",
+      "path_id": "$shipment",
+      "body": {
+        "invoice_number": "INV"
+      },
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-invoice_number-blank",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "invoice_number",
+      "class": "blank",
+      "valid": true,
+      "source": "empty string allowed",
+      "path_id": "$shipment",
+      "body": {
+        "invoice_number": ""
+      },
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-invoice_number-maxLength--1",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "invoice_number",
+      "class": "maxLength--1",
+      "valid": true,
+      "source": "maxLength=100",
+      "path_id": "$shipment",
+      "body": {
+        "invoice_number": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-invoice_number-maxLength-+0",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "invoice_number",
+      "class": "maxLength-+0",
+      "valid": true,
+      "source": "maxLength=100",
+      "path_id": "$shipment",
+      "body": {
+        "invoice_number": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-invoice_number-maxLength-+1",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "invoice_number",
+      "class": "maxLength-+1",
+      "valid": false,
+      "source": "maxLength=100",
+      "path_id": "$shipment",
+      "body": {
+        "invoice_number": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-link-omitted",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "link",
+      "class": "omitted",
+      "valid": true,
+      "source": "required membership",
+      "path_id": "$shipment",
+      "body": {},
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-link-null",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "link",
+      "class": "null",
+      "valid": false,
+      "source": "nullable",
+      "path_id": "$shipment",
+      "body": {
+        "link": null
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-link-wrong-type",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "link",
+      "class": "wrong-type",
+      "valid": false,
+      "source": "string type",
+      "path_id": "$shipment",
+      "body": {
+        "link": {}
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-link-valid",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "link",
+      "class": "valid",
+      "valid": true,
+      "source": "string/URI class",
+      "path_id": "$shipment",
+      "body": {
+        "link": "https://example.invalid/"
+      },
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-link-bad-uri",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "link",
+      "class": "bad-uri",
+      "valid": false,
+      "source": "URI format",
+      "path_id": "$shipment",
+      "body": {
+        "link": "invalid-url"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-link-uri-minLength--1",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "link",
+      "class": "uri-minLength--1",
+      "valid": true,
+      "source": "URI syntax dominates short lengths; blank branch accepts zero",
+      "path_id": "$shipment",
+      "body": {
+        "link": ""
+      },
+      "status": 200,
+      "live": false,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-link-uri-minLength-+0",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "link",
+      "class": "uri-minLength-+0",
+      "valid": false,
+      "source": "URI syntax dominates short lengths; blank branch accepts zero",
+      "path_id": "$shipment",
+      "body": {
+        "link": "x"
+      },
+      "status": 400,
+      "live": false,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-link-uri-minLength-+1",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "link",
+      "class": "uri-minLength-+1",
+      "valid": false,
+      "source": "URI syntax dominates short lengths; blank branch accepts zero",
+      "path_id": "$shipment",
+      "body": {
+        "link": "xx"
+      },
+      "status": 400,
+      "live": false,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-link-uri-maxLength--1",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "link",
+      "class": "uri-maxLength--1",
+      "valid": true,
+      "source": "maxLength=2000",
+      "path_id": "$shipment",
+      "body": {
+        "link": "https://example.invalid/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-link-uri-maxLength-+0",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "link",
+      "class": "uri-maxLength-+0",
+      "valid": true,
+      "source": "maxLength=2000",
+      "path_id": "$shipment",
+      "body": {
+        "link": "https://example.invalid/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-link-uri-maxLength-+1",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "link",
+      "class": "uri-maxLength-+1",
+      "valid": false,
+      "source": "maxLength=2000",
+      "path_id": "$shipment",
+      "body": {
+        "link": "https://example.invalid/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      "status": 400,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    },
+    {
+      "id": "S-link-blank-maxLength-+0",
+      "route": "/api/order/so/shipment/{id}/ship/",
+      "field": "link",
+      "class": "blank-maxLength-+0",
+      "valid": true,
+      "source": "maxLength=0",
+      "path_id": "$shipment",
+      "body": {
+        "link": ""
+      },
+      "status": 200,
+      "live": true,
+      "requirements": [
+        "FR06"
+      ]
+    }
+  ]
+}

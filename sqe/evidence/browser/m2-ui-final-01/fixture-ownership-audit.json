@@ -1,0 +1,142 @@
+{
+  "run_label": "m2-ui-final-01",
+  "run_counts": {
+    "startTime": "2026-11-28T05:59:05.117Z",
+    "duration": 1360794.3129999998,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "runner_exit": 0,
+  "case_cleanup": [
+    {
+      "id": "UC-M2-01-M",
+      "scenario": "SQE-f67ab88c2fc4ce65a3344508",
+      "operator_verified": true,
+      "cleanup_verified": true,
+      "remaining": 0
+    },
+    {
+      "id": "UC-M2-01-A1",
+      "scenario": "SQE-16db6dff55b35e34e371869c",
+      "operator_verified": true,
+      "cleanup_verified": true,
+      "remaining": 0
+    },
+    {
+      "id": "UC-M2-01-A2",
+      "scenario": "SQE-f8e47a9a156296feb22f7cd2",
+      "operator_verified": true,
+      "cleanup_verified": true,
+      "remaining": 0
+    },
+    {
+      "id": "UC-M2-01-E1",
+      "scenario": "SQE-8a8df077c267c4602093b75e",
+      "operator_verified": true,
+      "cleanup_verified": true,
+      "remaining": 0
+    },
+    {
+      "id": "UC-M2-01-E2",
+      "scenario": "SQE-353a0550052c36065d1b3a13",
+      "operator_verified": true,
+      "cleanup_verified": true,
+      "remaining": 0
+    },
+    {
+      "id": "UC-M2-02-M",
+      "scenario": "SQE-605dbeb2fcf45aa1e5b70f6e",
+      "operator_verified": true,
+      "cleanup_verified": true,
+      "remaining": 0
+    },
+    {
+      "id": "UC-M2-02-A1",
+      "scenario": "SQE-e6efa817648b22b8d32c3c70",
+      "operator_verified": true,
+      "cleanup_verified": true,
+      "remaining": 0
+    },
+    {
+      "id": "UC-M2-02-A2",
+      "scenario": "SQE-e307364b9990b5b9f29bac4d",
+      "operator_verified": true,
+      "cleanup_verified": true,
+      "remaining": 0
+    },
+    {
+      "id": "UC-M2-02-E1",
+      "scenario": "SQE-a2c2ab745c754259723988dd",
+      "operator_verified": true,
+      "cleanup_verified": true,
+      "remaining": 0
+    },
+    {
+      "id": "UC-M2-02-E2",
+      "scenario": "SQE-11cc2174f68175b19ad63dfc",
+      "operator_verified": true,
+      "cleanup_verified": true,
+      "remaining": 0
+    }
+  ],
+  "created_by_final_run_remaining_in_inventory": [],
+  "pre_existing_inventory_names": [
+    "SQE-170e85aba726746c8bd980a2",
+    "SQE-3d792848fbe71e6221a074b4",
+    "SQE-446067760e09f829368b8a65",
+    "SQE-4931313d2c333f1fba55bbd6",
+    "SQE-51ac1a1ba718381cb150debc",
+    "SQE-845885ab512db3201e767c4b",
+    "SQE-8d4443f6bfa58cf0a3eea036",
+    "SQE-cf892f83435d57bb93be00bd",
+    "SQE-f52496644d8f392e23bde71a"
+  ],
+  "inventory_after_run_orders": {
+    "SQE-cf892f83435d57bb93be00bd": 1124,
+    "SQE-170e85aba726746c8bd980a2": 1128,
+    "SQE-80680c02b6dec85ca1df35a7": 1132,
+    "SQE-845885ab512db3201e767c4b": 1122,
+    "SQE-3d792848fbe71e6221a074b4": 1125,
+    "SQE-65c7469fe9cd7bcac835a1e5": 1129,
+    "SQE-446067760e09f829368b8a65": 1119,
+    "SQE-4931313d2c333f1fba55bbd6": 1118,
+    "SQE-8d4443f6bfa58cf0a3eea036": 1123,
+    "SQE-f52496644d8f392e23bde71a": 1120,
+    "SQE-4e0b0032fa2f7e650bdb31ec": 1131,
+    "SQE-51ac1a1ba718381cb150debc": 1121
+  },
+  "orders_added_since_resume_inventory": [
+    {
+      "pk": 1131,
+      "reference": "SQE-4e0b0032fa2f7e650bdb31ec",
+      "ownership": "unresolved; no exact seed receipt or scenario-name match"
+    },
+    {
+      "pk": 1129,
+      "reference": "SQE-65c7469fe9cd7bcac835a1e5",
+      "ownership": "unresolved; no exact seed receipt or scenario-name match"
+    },
+    {
+      "pk": 1132,
+      "reference": "SQE-80680c02b6dec85ca1df35a7",
+      "ownership": "unresolved; no exact seed receipt or scenario-name match"
+    }
+  ],
+  "interrupted_m2_ui_09": {
+    "main_flow": "seed command timed out before scenario name receipt; possible partial/completed seed, cannot map to a persistent order id",
+    "alternative_1": "session login failed before caseData fixture seed",
+    "flows_with_cleanup_verified": [
+      "UC-M2-01-A2",
+      "UC-M2-01-E1",
+      "UC-M2-01-E2",
+      "UC-M2-02-M",
+      "UC-M2-02-A1",
+      "UC-M2-02-A2",
+      "UC-M2-02-E1",
+      "UC-M2-02-E2"
+    ]
+  },
+  "cleanup_decision": "No ambiguous records deleted. All ten scenarios from m2-ui-final-01 have explicit remaining=0 receipts and none appear in the post-run inventory."
+}

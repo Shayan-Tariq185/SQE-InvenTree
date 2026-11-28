@@ -1,0 +1,1335 @@
+{
+  "events": [
+    {
+      "started_utc": "2026-11-27T14:00:18.657871+00:00",
+      "base": "http://localhost:8000"
+    },
+    {
+      "case": "main",
+      "scenario_name": "SQE-83215bf1d046457398e011fb",
+      "phase": "seed-started"
+    },
+    {
+      "case": "main",
+      "fixture": {
+        "customer": 5,
+        "initial_stock": 10,
+        "line": 5,
+        "location": 5,
+        "name": "SQE-83215bf1d046457398e011fb",
+        "order": 5,
+        "part": 5,
+        "required": 4,
+        "shipment": 5,
+        "stock": 5
+      }
+    },
+    {
+      "case": "main-before",
+      "persisted": {
+        "allocations": [],
+        "lines": [
+          {
+            "pk": 5,
+            "quantity": "4.00000",
+            "shipped": "0.00000"
+          }
+        ],
+        "orders": [
+          {
+            "pk": 5,
+            "reference": "SQE-83215bf1d046457398e011fb",
+            "status": 10
+          }
+        ],
+        "shipments": [
+          {
+            "checked_by_id": 2,
+            "invoice_number": "",
+            "pk": 5,
+            "shipment_date": null,
+            "tracking_number": ""
+          }
+        ],
+        "stock": [
+          {
+            "customer_id": null,
+            "location_id": 5,
+            "parent_id": null,
+            "pk": 5,
+            "quantity": "10.00000",
+            "sales_order_id": null
+          }
+        ]
+      }
+    },
+    {
+      "case": "main-before",
+      "role": "operator",
+      "method": "GET",
+      "route": "/api/order/so/shipment/5/",
+      "request": null,
+      "status": 200,
+      "response": {
+        "pk": 5,
+        "order": 5,
+        "allocated_items": 0,
+        "shipment_date": null,
+        "shipment_address": null,
+        "contact": null,
+        "delivery_date": null,
+        "checked_by": 2,
+        "reference": "S1",
+        "tracking_number": "",
+        "invoice_number": "",
+        "barcode_hash": "",
+        "link": "",
+        "checked_by_detail": {
+          "pk": 2,
+          "username": "[redacted]",
+          "first_name": "",
+          "last_name": "",
+          "email": "[redacted]@example.invalid"
+        },
+        "contact_detail": null,
+        "order_detail": {
+          "pk": 5,
+          "created_by": null,
+          "creation_date": "2026-11-27",
+          "issue_date": null,
+          "start_date": null,
+          "target_date": null,
+          "description": "Synthetic SQE order",
+          "line_items": null,
+          "completed_lines": null,
+          "link": "",
+          "project_code": null,
+          "reference": "SQE-83215bf1d046457398e011fb",
+          "responsible": null,
+          "contact": null,
+          "address": null,
+          "status": 10,
+          "status_text": "Pending",
+          "status_custom_key": null,
+          "barcode_hash": "",
+          "overdue": null,
+          "address_detail": null,
+          "contact_detail": null,
+          "project_code_detail": null,
+          "project_code_label": null,
+          "responsible_detail": null,
+          "customer": 5,
+          "customer_reference": "",
+          "shipment_date": null,
+          "total_price": 0.0,
+          "order_currency": null,
+          "shipments_count": null,
+          "completed_shipments_count": null,
+          "allocated_lines": null,
+          "updated_at": "2026-11-27 14:00"
+        },
+        "shipment_address_detail": null
+      }
+    },
+    {
+      "case": "main-before",
+      "role": "operator",
+      "method": "GET",
+      "route": "/api/order/so-allocation/?shipment=5",
+      "request": null,
+      "status": 200,
+      "response": []
+    },
+    {
+      "case": "main-before",
+      "role": "operator",
+      "method": "GET",
+      "route": "/api/order/so-line/5/",
+      "request": null,
+      "status": 200,
+      "response": {
+        "pk": 5,
+        "line": "",
+        "link": "",
+        "notes": "",
+        "order": 5,
+        "project_code": null,
+        "quantity": 4.0,
+        "reference": "",
+        "target_date": null,
+        "project_code_label": null,
+        "project_code_detail": null,
+        "allocated": 0.0,
+        "discount": 0.0,
+        "overdue": false,
+        "part": 5,
+        "sale_price": null,
+        "sale_price_currency": "USD",
+        "shipped": 0.0,
+        "available_stock": 10.0,
+        "available_variant_stock": 0.0,
+        "building": 0.0,
+        "on_order": 0.0
+      }
+    },
+    {
+      "case": "main-before",
+      "role": "operator",
+      "method": "GET",
+      "route": "/api/stock/?part=5",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "pk": 5,
+          "part": 5,
+          "quantity": 10.0,
+          "serial": null,
+          "batch": "",
+          "location": 5,
+          "belongs_to": null,
+          "build": null,
+          "consumed_by": null,
+          "customer": null,
+          "delete_on_deplete": true,
+          "expiry_date": null,
+          "in_stock": true,
+          "is_building": false,
+          "link": "",
+          "owner": null,
+          "packaging": null,
+          "parent": null,
+          "purchase_order": null,
+          "purchase_order_reference": null,
+          "sales_order": null,
+          "sales_order_reference": null,
+          "status": 10,
+          "status_text": "OK",
+          "status_custom_key": 10,
+          "supplier_part": null,
+          "SKU": null,
+          "MPN": null,
+          "barcode_hash": "",
+          "creation_date": "2026-11-27 14:00",
+          "stocktake_date": null,
+          "updated": "2026-11-27 14:00",
+          "purchase_price": null,
+          "purchase_price_currency": "USD",
+          "allocated": 0.0,
+          "expired": false,
+          "installed_items": 0,
+          "child_items": 0,
+          "stale": false,
+          "part_detail": {
+            "pk": 5,
+            "IPN": null,
+            "barcode_hash": "",
+            "category_default_location": null,
+            "default_location": null,
+            "default_expiry": 0,
+            "name": "SQE-83215bf1d046457398e011fb",
+            "revision": null,
+            "full_name": "SQE-83215bf1d046457398e011fb",
+            "description": "Synthetic SQE part",
+            "image": null,
+            "thumbnail": "/static/img/blank_image.thumbnail.png",
+            "active": true,
+            "locked": false,
+            "assembly": false,
+            "component": true,
+            "minimum_stock": "0.000000",
+            "is_template": false,
+            "purchaseable": true,
+            "salable": true,
+            "testable": false,
+            "trackable": false,
+            "virtual": false,
+            "consumable": false,
+            "units": ""
+          }
+        }
+      ]
+    },
+    {
+      "case": "empty-items",
+      "role": "operator",
+      "method": "POST",
+      "route": "/api/order/so/5/allocate/",
+      "request": {
+        "shipment": 5,
+        "items": []
+      },
+      "status": 400,
+      "response": {
+        "non_field_errors": [
+          "Allocation items must be provided"
+        ]
+      }
+    },
+    {
+      "case": "empty-items",
+      "persisted": {
+        "allocations": [],
+        "lines": [
+          {
+            "pk": 5,
+            "quantity": "4.00000",
+            "shipped": "0.00000"
+          }
+        ],
+        "orders": [
+          {
+            "pk": 5,
+            "reference": "SQE-83215bf1d046457398e011fb",
+            "status": 10
+          }
+        ],
+        "shipments": [
+          {
+            "checked_by_id": 2,
+            "invoice_number": "",
+            "pk": 5,
+            "shipment_date": null,
+            "tracking_number": ""
+          }
+        ],
+        "stock": [
+          {
+            "customer_id": null,
+            "location_id": 5,
+            "parent_id": null,
+            "pk": 5,
+            "quantity": "10.00000",
+            "sales_order_id": null
+          }
+        ]
+      }
+    },
+    {
+      "case": "zero",
+      "role": "operator",
+      "method": "POST",
+      "route": "/api/order/so/5/allocate/",
+      "request": {
+        "shipment": 5,
+        "items": [
+          {
+            "line_item": 5,
+            "stock_item": 5,
+            "quantity": "0"
+          }
+        ]
+      },
+      "status": 400,
+      "response": {
+        "items": {
+          "0": {
+            "quantity": [
+              "Quantity must be positive"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "zero",
+      "persisted": {
+        "allocations": [],
+        "lines": [
+          {
+            "pk": 5,
+            "quantity": "4.00000",
+            "shipped": "0.00000"
+          }
+        ],
+        "orders": [
+          {
+            "pk": 5,
+            "reference": "SQE-83215bf1d046457398e011fb",
+            "status": 10
+          }
+        ],
+        "shipments": [
+          {
+            "checked_by_id": 2,
+            "invoice_number": "",
+            "pk": 5,
+            "shipment_date": null,
+            "tracking_number": ""
+          }
+        ],
+        "stock": [
+          {
+            "customer_id": null,
+            "location_id": 5,
+            "parent_id": null,
+            "pk": 5,
+            "quantity": "10.00000",
+            "sales_order_id": null
+          }
+        ]
+      }
+    },
+    {
+      "case": "over-available",
+      "role": "operator",
+      "method": "POST",
+      "route": "/api/order/so/5/allocate/",
+      "request": {
+        "shipment": 5,
+        "items": [
+          {
+            "line_item": 5,
+            "stock_item": 5,
+            "quantity": "11"
+          }
+        ]
+      },
+      "status": 400,
+      "response": {
+        "items": {
+          "0": {
+            "quantity": [
+              "Available quantity (10) exceeded"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "over-available",
+      "persisted": {
+        "allocations": [],
+        "lines": [
+          {
+            "pk": 5,
+            "quantity": "4.00000",
+            "shipped": "0.00000"
+          }
+        ],
+        "orders": [
+          {
+            "pk": 5,
+            "reference": "SQE-83215bf1d046457398e011fb",
+            "status": 10
+          }
+        ],
+        "shipments": [
+          {
+            "checked_by_id": 2,
+            "invoice_number": "",
+            "pk": 5,
+            "shipment_date": null,
+            "tracking_number": ""
+          }
+        ],
+        "stock": [
+          {
+            "customer_id": null,
+            "location_id": 5,
+            "parent_id": null,
+            "pk": 5,
+            "quantity": "10.00000",
+            "sales_order_id": null
+          }
+        ]
+      }
+    },
+    {
+      "case": "allocate-four",
+      "role": "operator",
+      "method": "POST",
+      "route": "/api/order/so/5/allocate/",
+      "request": {
+        "shipment": 5,
+        "items": [
+          {
+            "line_item": 5,
+            "stock_item": 5,
+            "quantity": "4"
+          }
+        ]
+      },
+      "status": 201,
+      "response": {
+        "items": [
+          {
+            "line_item": 5,
+            "stock_item": 5,
+            "quantity": "4.00000"
+          }
+        ],
+        "shipment": 5
+      }
+    },
+    {
+      "case": "allocate-four",
+      "persisted": {
+        "allocations": [
+          {
+            "item_id": 5,
+            "line_id": 5,
+            "pk": 4,
+            "quantity": "4.00000",
+            "shipment_id": 5
+          }
+        ],
+        "lines": [
+          {
+            "pk": 5,
+            "quantity": "4.00000",
+            "shipped": "0.00000"
+          }
+        ],
+        "orders": [
+          {
+            "pk": 5,
+            "reference": "SQE-83215bf1d046457398e011fb",
+            "status": 10
+          }
+        ],
+        "shipments": [
+          {
+            "checked_by_id": 2,
+            "invoice_number": "",
+            "pk": 5,
+            "shipment_date": null,
+            "tracking_number": ""
+          }
+        ],
+        "stock": [
+          {
+            "customer_id": null,
+            "location_id": 5,
+            "parent_id": null,
+            "pk": 5,
+            "quantity": "10.00000",
+            "sales_order_id": null
+          }
+        ]
+      }
+    },
+    {
+      "case": "allocate-four",
+      "role": "operator",
+      "method": "GET",
+      "route": "/api/order/so/shipment/5/",
+      "request": null,
+      "status": 200,
+      "response": {
+        "pk": 5,
+        "order": 5,
+        "allocated_items": 1,
+        "shipment_date": null,
+        "shipment_address": null,
+        "contact": null,
+        "delivery_date": null,
+        "checked_by": 2,
+        "reference": "S1",
+        "tracking_number": "",
+        "invoice_number": "",
+        "barcode_hash": "",
+        "link": "",
+        "checked_by_detail": {
+          "pk": 2,
+          "username": "[redacted]",
+          "first_name": "",
+          "last_name": "",
+          "email": "[redacted]@example.invalid"
+        },
+        "contact_detail": null,
+        "order_detail": {
+          "pk": 5,
+          "created_by": null,
+          "creation_date": "2026-11-27",
+          "issue_date": null,
+          "start_date": null,
+          "target_date": null,
+          "description": "Synthetic SQE order",
+          "line_items": null,
+          "completed_lines": null,
+          "link": "",
+          "project_code": null,
+          "reference": "SQE-83215bf1d046457398e011fb",
+          "responsible": null,
+          "contact": null,
+          "address": null,
+          "status": 10,
+          "status_text": "Pending",
+          "status_custom_key": null,
+          "barcode_hash": "",
+          "overdue": null,
+          "address_detail": null,
+          "contact_detail": null,
+          "project_code_detail": null,
+          "project_code_label": null,
+          "responsible_detail": null,
+          "customer": 5,
+          "customer_reference": "",
+          "shipment_date": null,
+          "total_price": 0.0,
+          "order_currency": null,
+          "shipments_count": null,
+          "completed_shipments_count": null,
+          "allocated_lines": null,
+          "updated_at": "2026-11-27 14:00"
+        },
+        "shipment_address_detail": null
+      }
+    },
+    {
+      "case": "allocate-four",
+      "role": "operator",
+      "method": "GET",
+      "route": "/api/order/so-allocation/?shipment=5",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "pk": 4,
+          "item": 5,
+          "quantity": 4.0,
+          "shipment": 5,
+          "line": 5,
+          "part": 5,
+          "order": 5,
+          "serial": null,
+          "location": 5,
+          "shipment_detail": {
+            "pk": 5,
+            "order": 5,
+            "allocated_items": null,
+            "shipment_date": null,
+            "shipment_address": null,
+            "contact": null,
+            "delivery_date": null,
+            "checked_by": 2,
+            "reference": "S1",
+            "tracking_number": "",
+            "invoice_number": "",
+            "barcode_hash": "",
+            "link": "",
+            "checked_by_detail": {
+              "pk": 2,
+              "username": "[redacted]",
+              "first_name": "",
+              "last_name": "",
+              "email": "[redacted]@example.invalid"
+            },
+            "contact_detail": null,
+            "shipment_address_detail": null
+          }
+        }
+      ]
+    },
+    {
+      "case": "allocate-four",
+      "role": "operator",
+      "method": "GET",
+      "route": "/api/order/so-line/5/",
+      "request": null,
+      "status": 200,
+      "response": {
+        "pk": 5,
+        "line": "",
+        "link": "",
+        "notes": "",
+        "order": 5,
+        "project_code": null,
+        "quantity": 4.0,
+        "reference": "",
+        "target_date": null,
+        "project_code_label": null,
+        "project_code_detail": null,
+        "allocated": 4.0,
+        "discount": 0.0,
+        "overdue": false,
+        "part": 5,
+        "sale_price": null,
+        "sale_price_currency": "USD",
+        "shipped": 0.0,
+        "available_stock": 6.0,
+        "available_variant_stock": 0.0,
+        "building": 0.0,
+        "on_order": 0.0
+      }
+    },
+    {
+      "case": "allocate-four",
+      "role": "operator",
+      "method": "GET",
+      "route": "/api/stock/?part=5",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "pk": 5,
+          "part": 5,
+          "quantity": 10.0,
+          "serial": null,
+          "batch": "",
+          "location": 5,
+          "belongs_to": null,
+          "build": null,
+          "consumed_by": null,
+          "customer": null,
+          "delete_on_deplete": true,
+          "expiry_date": null,
+          "in_stock": true,
+          "is_building": false,
+          "link": "",
+          "owner": null,
+          "packaging": null,
+          "parent": null,
+          "purchase_order": null,
+          "purchase_order_reference": null,
+          "sales_order": null,
+          "sales_order_reference": null,
+          "status": 10,
+          "status_text": "OK",
+          "status_custom_key": 10,
+          "supplier_part": null,
+          "SKU": null,
+          "MPN": null,
+          "barcode_hash": "",
+          "creation_date": "2026-11-27 14:00",
+          "stocktake_date": null,
+          "updated": "2026-11-27 14:00",
+          "purchase_price": null,
+          "purchase_price_currency": "USD",
+          "allocated": 4.0,
+          "expired": false,
+          "installed_items": 0,
+          "child_items": 0,
+          "stale": false,
+          "part_detail": {
+            "pk": 5,
+            "IPN": null,
+            "barcode_hash": "",
+            "category_default_location": null,
+            "default_location": null,
+            "default_expiry": 0,
+            "name": "SQE-83215bf1d046457398e011fb",
+            "revision": null,
+            "full_name": "SQE-83215bf1d046457398e011fb",
+            "description": "Synthetic SQE part",
+            "image": null,
+            "thumbnail": "/static/img/blank_image.thumbnail.png",
+            "active": true,
+            "locked": false,
+            "assembly": false,
+            "component": true,
+            "minimum_stock": "0.000000",
+            "is_template": false,
+            "purchaseable": true,
+            "salable": true,
+            "testable": false,
+            "trackable": false,
+            "virtual": false,
+            "consumable": false,
+            "units": ""
+          }
+        }
+      ]
+    },
+    {
+      "case": "allocate-four",
+      "physical": 10,
+      "reserved": 4,
+      "available": 6
+    },
+    {
+      "case": "complete",
+      "role": "operator",
+      "method": "POST",
+      "route": "/api/order/so/shipment/5/ship/",
+      "request": {},
+      "status": 200,
+      "response": {
+        "task_id": "029881b85f05453e90e85964b729543c",
+        "exists": true,
+        "pending": true,
+        "complete": false,
+        "success": false,
+        "http_status": 200
+      }
+    },
+    {
+      "case": "complete-poll",
+      "role": "operator",
+      "method": "GET",
+      "route": "/api/background-task/029881b85f05453e90e85964b729543c/",
+      "request": null,
+      "status": 200,
+      "response": {
+        "task_id": "029881b85f05453e90e85964b729543c",
+        "exists": true,
+        "pending": false,
+        "complete": true,
+        "success": true,
+        "http_status": 200
+      }
+    },
+    {
+      "case": "complete",
+      "persisted": {
+        "allocations": [
+          {
+            "item_id": 6,
+            "line_id": 5,
+            "pk": 4,
+            "quantity": "4.00000",
+            "shipment_id": 5
+          }
+        ],
+        "lines": [
+          {
+            "pk": 5,
+            "quantity": "4.00000",
+            "shipped": "4.00000"
+          }
+        ],
+        "orders": [
+          {
+            "pk": 5,
+            "reference": "SQE-83215bf1d046457398e011fb",
+            "status": 10
+          }
+        ],
+        "shipments": [
+          {
+            "checked_by_id": 2,
+            "invoice_number": "",
+            "pk": 5,
+            "shipment_date": "2026-11-27",
+            "tracking_number": ""
+          }
+        ],
+        "stock": [
+          {
+            "customer_id": null,
+            "location_id": 5,
+            "parent_id": null,
+            "pk": 5,
+            "quantity": "6.00000",
+            "sales_order_id": null
+          },
+          {
+            "customer_id": 5,
+            "location_id": null,
+            "parent_id": 5,
+            "pk": 6,
+            "quantity": "4.00000",
+            "sales_order_id": 5
+          }
+        ]
+      }
+    },
+    {
+      "case": "complete",
+      "role": "operator",
+      "method": "GET",
+      "route": "/api/order/so/shipment/5/",
+      "request": null,
+      "status": 200,
+      "response": {
+        "pk": 5,
+        "order": 5,
+        "allocated_items": 1,
+        "shipment_date": "2026-11-27",
+        "shipment_address": null,
+        "contact": null,
+        "delivery_date": null,
+        "checked_by": 2,
+        "reference": "S1",
+        "tracking_number": "",
+        "invoice_number": "",
+        "barcode_hash": "",
+        "link": "",
+        "checked_by_detail": {
+          "pk": 2,
+          "username": "[redacted]",
+          "first_name": "",
+          "last_name": "",
+          "email": "[redacted]@example.invalid"
+        },
+        "contact_detail": null,
+        "order_detail": {
+          "pk": 5,
+          "created_by": null,
+          "creation_date": "2026-11-27",
+          "issue_date": null,
+          "start_date": null,
+          "target_date": null,
+          "description": "Synthetic SQE order",
+          "line_items": null,
+          "completed_lines": null,
+          "link": "",
+          "project_code": null,
+          "reference": "SQE-83215bf1d046457398e011fb",
+          "responsible": null,
+          "contact": null,
+          "address": null,
+          "status": 10,
+          "status_text": "Pending",
+          "status_custom_key": null,
+          "barcode_hash": "",
+          "overdue": null,
+          "address_detail": null,
+          "contact_detail": null,
+          "project_code_detail": null,
+          "project_code_label": null,
+          "responsible_detail": null,
+          "customer": 5,
+          "customer_reference": "",
+          "shipment_date": null,
+          "total_price": 0.0,
+          "order_currency": null,
+          "shipments_count": null,
+          "completed_shipments_count": null,
+          "allocated_lines": null,
+          "updated_at": "2026-11-27 14:00"
+        },
+        "shipment_address_detail": null
+      }
+    },
+    {
+      "case": "complete",
+      "role": "operator",
+      "method": "GET",
+      "route": "/api/order/so-allocation/?shipment=5",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "pk": 4,
+          "item": 6,
+          "quantity": 4.0,
+          "shipment": 5,
+          "line": 5,
+          "part": 5,
+          "order": 5,
+          "serial": null,
+          "location": null,
+          "shipment_detail": {
+            "pk": 5,
+            "order": 5,
+            "allocated_items": null,
+            "shipment_date": "2026-11-27",
+            "shipment_address": null,
+            "contact": null,
+            "delivery_date": null,
+            "checked_by": 2,
+            "reference": "S1",
+            "tracking_number": "",
+            "invoice_number": "",
+            "barcode_hash": "",
+            "link": "",
+            "checked_by_detail": {
+              "pk": 2,
+              "username": "[redacted]",
+              "first_name": "",
+              "last_name": "",
+              "email": "[redacted]@example.invalid"
+            },
+            "contact_detail": null,
+            "shipment_address_detail": null
+          }
+        }
+      ]
+    },
+    {
+      "case": "complete",
+      "role": "operator",
+      "method": "GET",
+      "route": "/api/order/so-line/5/",
+      "request": null,
+      "status": 200,
+      "response": {
+        "pk": 5,
+        "line": "",
+        "link": "",
+        "notes": "",
+        "order": 5,
+        "project_code": null,
+        "quantity": 4.0,
+        "reference": "",
+        "target_date": null,
+        "project_code_label": null,
+        "project_code_detail": null,
+        "allocated": 4.0,
+        "discount": 0.0,
+        "overdue": false,
+        "part": 5,
+        "sale_price": null,
+        "sale_price_currency": "USD",
+        "shipped": 4.0,
+        "available_stock": 6.0,
+        "available_variant_stock": 0.0,
+        "building": 0.0,
+        "on_order": 0.0
+      }
+    },
+    {
+      "case": "complete",
+      "role": "operator",
+      "method": "GET",
+      "route": "/api/stock/?part=5",
+      "request": null,
+      "status": 200,
+      "response": [
+        {
+          "pk": 6,
+          "part": 5,
+          "quantity": 4.0,
+          "serial": null,
+          "batch": "",
+          "location": null,
+          "belongs_to": null,
+          "build": null,
+          "consumed_by": null,
+          "customer": 5,
+          "delete_on_deplete": true,
+          "expiry_date": null,
+          "in_stock": false,
+          "is_building": false,
+          "link": "",
+          "owner": null,
+          "packaging": null,
+          "parent": 5,
+          "purchase_order": null,
+          "purchase_order_reference": null,
+          "sales_order": 5,
+          "sales_order_reference": "SQE-83215bf1d046457398e011fb",
+          "status": 10,
+          "status_text": "OK",
+          "status_custom_key": 10,
+          "supplier_part": null,
+          "SKU": null,
+          "MPN": null,
+          "barcode_hash": "",
+          "creation_date": "2026-11-27 14:03",
+          "stocktake_date": null,
+          "updated": "2026-11-27 14:03",
+          "purchase_price": null,
+          "purchase_price_currency": "USD",
+          "allocated": 0.0,
+          "expired": false,
+          "installed_items": 0,
+          "child_items": 0,
+          "stale": false,
+          "part_detail": {
+            "pk": 5,
+            "IPN": null,
+            "barcode_hash": "",
+            "category_default_location": null,
+            "default_location": null,
+            "default_expiry": 0,
+            "name": "SQE-83215bf1d046457398e011fb",
+            "revision": null,
+            "full_name": "SQE-83215bf1d046457398e011fb",
+            "description": "Synthetic SQE part",
+            "image": null,
+            "thumbnail": "/static/img/blank_image.thumbnail.png",
+            "active": true,
+            "locked": false,
+            "assembly": false,
+            "component": true,
+            "minimum_stock": "0.000000",
+            "is_template": false,
+            "purchaseable": true,
+            "salable": true,
+            "testable": false,
+            "trackable": false,
+            "virtual": false,
+            "consumable": false,
+            "units": ""
+          }
+        },
+        {
+          "pk": 5,
+          "part": 5,
+          "quantity": 6.0,
+          "serial": null,
+          "batch": "",
+          "location": 5,
+          "belongs_to": null,
+          "build": null,
+          "consumed_by": null,
+          "customer": null,
+          "delete_on_deplete": true,
+          "expiry_date": null,
+          "in_stock": true,
+          "is_building": false,
+          "link": "",
+          "owner": null,
+          "packaging": null,
+          "parent": null,
+          "purchase_order": null,
+          "purchase_order_reference": null,
+          "sales_order": null,
+          "sales_order_reference": null,
+          "status": 10,
+          "status_text": "OK",
+          "status_custom_key": 10,
+          "supplier_part": null,
+          "SKU": null,
+          "MPN": null,
+          "barcode_hash": "",
+          "creation_date": "2026-11-27 14:00",
+          "stocktake_date": null,
+          "updated": "2026-11-27 14:00",
+          "purchase_price": null,
+          "purchase_price_currency": "USD",
+          "allocated": 0.0,
+          "expired": false,
+          "installed_items": 0,
+          "child_items": 1,
+          "stale": false,
+          "part_detail": {
+            "pk": 5,
+            "IPN": null,
+            "barcode_hash": "",
+            "category_default_location": null,
+            "default_location": null,
+            "default_expiry": 0,
+            "name": "SQE-83215bf1d046457398e011fb",
+            "revision": null,
+            "full_name": "SQE-83215bf1d046457398e011fb",
+            "description": "Synthetic SQE part",
+            "image": null,
+            "thumbnail": "/static/img/blank_image.thumbnail.png",
+            "active": true,
+            "locked": false,
+            "assembly": false,
+            "component": true,
+            "minimum_stock": "0.000000",
+            "is_template": false,
+            "purchaseable": true,
+            "salable": true,
+            "testable": false,
+            "trackable": false,
+            "virtual": false,
+            "consumable": false,
+            "units": ""
+          }
+        }
+      ]
+    },
+    {
+      "case": "repeat",
+      "role": "operator",
+      "method": "POST",
+      "route": "/api/order/so/shipment/5/ship/",
+      "request": {},
+      "status": 400,
+      "response": {
+        "non_field_errors": [
+          "Shipment has already been sent"
+        ]
+      }
+    },
+    {
+      "case": "repeat",
+      "persisted": {
+        "allocations": [
+          {
+            "item_id": 6,
+            "line_id": 5,
+            "pk": 4,
+            "quantity": "4.00000",
+            "shipment_id": 5
+          }
+        ],
+        "lines": [
+          {
+            "pk": 5,
+            "quantity": "4.00000",
+            "shipped": "4.00000"
+          }
+        ],
+        "orders": [
+          {
+            "pk": 5,
+            "reference": "SQE-83215bf1d046457398e011fb",
+            "status": 10
+          }
+        ],
+        "shipments": [
+          {
+            "checked_by_id": 2,
+            "invoice_number": "",
+            "pk": 5,
+            "shipment_date": "2026-11-27",
+            "tracking_number": ""
+          }
+        ],
+        "stock": [
+          {
+            "customer_id": null,
+            "location_id": 5,
+            "parent_id": null,
+            "pk": 5,
+            "quantity": "6.00000",
+            "sales_order_id": null
+          },
+          {
+            "customer_id": 5,
+            "location_id": null,
+            "parent_id": 5,
+            "pk": 6,
+            "quantity": "4.00000",
+            "sales_order_id": 5
+          }
+        ]
+      }
+    },
+    {
+      "case": "main",
+      "cleanup": {
+        "name": "SQE-83215bf1d046457398e011fb",
+        "remaining": 0
+      }
+    },
+    {
+      "case": "shipment-omitted",
+      "scenario_name": "SQE-c21c4577e24f4de6b2725905",
+      "phase": "seed-started"
+    },
+    {
+      "case": "shipment-omitted",
+      "fixture": {
+        "customer": 6,
+        "initial_stock": 10,
+        "line": 6,
+        "location": 6,
+        "name": "SQE-c21c4577e24f4de6b2725905",
+        "order": 6,
+        "part": 6,
+        "required": 4,
+        "shipment": 6,
+        "stock": 7
+      }
+    },
+    {
+      "case": "shipment-omitted-before",
+      "persisted": {
+        "allocations": [],
+        "lines": [
+          {
+            "pk": 6,
+            "quantity": "4.00000",
+            "shipped": "0.00000"
+          }
+        ],
+        "orders": [
+          {
+            "pk": 6,
+            "reference": "SQE-c21c4577e24f4de6b2725905",
+            "status": 10
+          }
+        ],
+        "shipments": [
+          {
+            "checked_by_id": 2,
+            "invoice_number": "",
+            "pk": 6,
+            "shipment_date": null,
+            "tracking_number": ""
+          }
+        ],
+        "stock": [
+          {
+            "customer_id": null,
+            "location_id": 6,
+            "parent_id": null,
+            "pk": 7,
+            "quantity": "10.00000",
+            "sales_order_id": null
+          }
+        ]
+      }
+    },
+    {
+      "case": "shipment-omitted",
+      "role": "operator",
+      "method": "POST",
+      "route": "/api/order/so/6/allocate/",
+      "request": {
+        "items": [
+          {
+            "line_item": 6,
+            "stock_item": 7,
+            "quantity": "4"
+          }
+        ]
+      },
+      "status": 201,
+      "response": {
+        "items": [
+          {
+            "line_item": 6,
+            "stock_item": 7,
+            "quantity": "4.00000"
+          }
+        ],
+        "shipment": null
+      }
+    },
+    {
+      "case": "shipment-omitted",
+      "persisted": {
+        "allocations": [
+          {
+            "item_id": 7,
+            "line_id": 6,
+            "pk": 5,
+            "quantity": "4.00000",
+            "shipment_id": null
+          }
+        ],
+        "lines": [
+          {
+            "pk": 6,
+            "quantity": "4.00000",
+            "shipped": "0.00000"
+          }
+        ],
+        "orders": [
+          {
+            "pk": 6,
+            "reference": "SQE-c21c4577e24f4de6b2725905",
+            "status": 10
+          }
+        ],
+        "shipments": [
+          {
+            "checked_by_id": 2,
+            "invoice_number": "",
+            "pk": 6,
+            "shipment_date": null,
+            "tracking_number": ""
+          }
+        ],
+        "stock": [
+          {
+            "customer_id": null,
+            "location_id": 6,
+            "parent_id": null,
+            "pk": 7,
+            "quantity": "10.00000",
+            "sales_order_id": null
+          }
+        ]
+      }
+    },
+    {
+      "case": "shipment-omitted",
+      "cleanup": {
+        "name": "SQE-c21c4577e24f4de6b2725905",
+        "remaining": 0
+      }
+    }
+  ],
+  "failed_scenarios": []
+}
