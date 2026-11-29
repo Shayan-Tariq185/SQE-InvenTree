@@ -121,3 +121,4 @@ InvenTree/web/static
 _tests*.txt
 .codspeed/
 /coverage-sonar.xml
+/output/

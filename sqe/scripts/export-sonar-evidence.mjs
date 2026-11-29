@@ -8,6 +8,9 @@ const token=process.env.SONAR_TOKEN?.trim();
 const project=process.env.SONAR_PROJECT_KEY;
 const host=process.env.SONAR_HOST_URL??'https://sonarcloud.io';
 const pullRequest=process.env.SONAR_EXPORT_PULL_REQUEST||undefined;
+// PR scans and branch scans are different Sonar contexts. A feature-branch push
+// must never read the default branch's missing or historical gate/metrics.
+const branch=pullRequest?undefined:(process.env.SONAR_EXPORT_BRANCH||process.env.GITHUB_REF_NAME||undefined);
 if(!label||!/^\w[\w-]*$/.test(label)||!token||!project)throw Error('Fresh label, SONAR_TOKEN and actual SONAR_PROJECT_KEY required; do not put credentials in CLI arguments');
 const origin=new URL(host);
 if(origin.protocol!=='https:'||origin.username||origin.password)throw Error('A verified HTTPS Sonar origin is required');
@@ -38,17 +41,17 @@ const availability={};
 let gate;
 try{
  for(const metric of metrics){
-  const result=await get('measure-'+metric,'/api/measures/component',{component:project,metricKeys:metric,pullRequest});
+  const result=await get('measure-'+metric,'/api/measures/component',{component:project,metricKeys:metric,pullRequest,branch});
   availability[metric]={httpStatus:result.httpStatus,
    returned:result.body.component?.measures?.find(item=>item.metric===metric)??null};
  }
- gate=await get('quality-gate','/api/qualitygates/project_status',{projectKey:project,pullRequest});
+ gate=await get('quality-gate','/api/qualitygates/project_status',{projectKey:project,pullRequest,branch});
  await get('file-complexity','/api/measures/component_tree',{component:project,qualifiers:'FIL',
-  metricKeys:'complexity,cognitive_complexity',ps:500,pullRequest});
- await get('issues-page-1','/api/issues/search',{componentKeys:project,ps:500,p:1,pullRequest});
+  metricKeys:'complexity,cognitive_complexity',ps:500,pullRequest,branch});
+ await get('issues-page-1','/api/issues/search',{componentKeys:project,ps:500,p:1,pullRequest,branch});
 }finally{
  const summary={started,finished:new Date().toISOString(),host:origin.origin,project,
-  pullRequest:pullRequest??null,githubRevision:process.env.GITHUB_SHA??null,nodeVersion:process.version,availability,queries,
+  pullRequest:pullRequest??null,branch:branch??null,githubRevision:process.env.GITHUB_SHA??null,nodeVersion:process.version,availability,queries,
   gateStatus:gate?.body.projectStatus?.status??null,
   allRequestsSucceeded:queries.length===metrics.length+3&&queries.every(item=>item.httpStatus===200),
   limitations:'Missing measures remain null, never zero. File complexity is not function complexity. Issue/file pages have a 500-record limit; inspect paging totals before claiming complete inventory. Project/PR scope is explicit. No function-level Sonar/manual comparison is inferred.'};

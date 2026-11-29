@@ -1,0 +1,22 @@
+{
+  "requestedAt": "2026-11-29T15:35:18.123Z",
+  "url": "https://sonarcloud.io/api/issues/search?componentKeys=mahrukh-m_SQE-InvenTree&rules=python%3AS1541&ps=100&pullRequest=15",
+  "httpStatus": 200,
+  "authentication": "none; public project read",
+  "body": {
+    "total": 0,
+    "p": 1,
+    "ps": 100,
+    "paging": {
+      "pageIndex": 1,
+      "pageSize": 100,
+      "total": 0
+    },
+    "effortTotal": 0,
+    "debtTotal": 0,
+    "issues": [],
+    "components": [],
+    "organizations": [],
+    "facets": []
+  }
+}

@@ -1,0 +1,161 @@
+﻿{
+    "total_count":  1,
+    "jobs":  [
+                 {
+                     "id":  141379209380,
+                     "run_id":  46273425914,
+                     "workflow_name":  "SQE quality gate",
+                     "head_branch":  "member3/browser-accessibility-security",
+                     "run_url":  "https://api.github.com/repos/Shayan-Tariq185/SQE-InvenTree/actions/runs/46273425914",
+                     "run_attempt":  1,
+                     "node_id":  "CR_kwDOV2Veg88AAAAg6tuIpA",
+                     "head_sha":  "3ba34ef0c5ace781118f1afafd8f6f9e7adc5275",
+                     "url":  "https://api.github.com/repos/Shayan-Tariq185/SQE-InvenTree/actions/jobs/141379209380",
+                     "html_url":  "https://github.com/Shayan-Tariq185/SQE-InvenTree/actions/runs/46273425914/job/141379209380",
+                     "status":  "in_progress",
+                     "conclusion":  null,
+                     "created_at":  "2026-11-29T14:32:53Z",
+                     "started_at":  "2026-11-29T14:32:54Z",
+                     "completed_at":  null,
+                     "name":  "Real team verification",
+                     "steps":  [
+                                   {
+                                       "name":  "Set up job",
+                                       "status":  "completed",
+                                       "conclusion":  "success",
+                                       "number":  1,
+                                       "started_at":  "2026-11-29T14:32:55Z",
+                                       "completed_at":  "2026-11-29T14:32:56Z"
+                                   },
+                                   {
+                                       "name":  "Run actions/checkout@v4",
+                                       "status":  "completed",
+                                       "conclusion":  "success",
+                                       "number":  2,
+                                       "started_at":  "2026-11-29T14:32:56Z",
+                                       "completed_at":  "2026-11-29T14:33:14Z"
+                                   },
+                                   {
+                                       "name":  "Run actions/setup-node@v4",
+                                       "status":  "completed",
+                                       "conclusion":  "success",
+                                       "number":  3,
+                                       "started_at":  "2026-11-29T14:33:14Z",
+                                       "completed_at":  "2026-11-29T14:33:19Z"
+                                   },
+                                   {
+                                       "name":  "Install shared tooling and browser",
+                                       "status":  "completed",
+                                       "conclusion":  "success",
+                                       "number":  4,
+                                       "started_at":  "2026-11-29T14:33:19Z",
+                                       "completed_at":  "2026-11-29T14:33:50Z"
+                                   },
+                                   {
+                                       "name":  "Build and start isolated source application",
+                                       "status":  "in_progress",
+                                       "conclusion":  null,
+                                       "number":  5,
+                                       "started_at":  "2026-11-29T14:33:50Z",
+                                       "completed_at":  null
+                                   },
+                                   {
+                                       "name":  "Unit tests and complete scoped coverage gate",
+                                       "status":  "pending",
+                                       "conclusion":  null,
+                                       "number":  6,
+                                       "started_at":  null,
+                                       "completed_at":  null
+                                   },
+                                   {
+                                       "name":  "Execute all scoped mutants and enforce reviewed score",
+                                       "status":  "pending",
+                                       "conclusion":  null,
+                                       "number":  7,
+                                       "started_at":  null,
+                                       "completed_at":  null
+                                   },
+                                   {
+                                       "name":  "Run Cosmic Ray in an isolated copy and enforce its scoped score",
+                                       "status":  "pending",
+                                       "conclusion":  null,
+                                       "number":  8,
+                                       "started_at":  null,
+                                       "completed_at":  null
+                                   },
+                                   {
+                                       "name":  "Run generated and workflow API tests",
+                                       "status":  "pending",
+                                       "conclusion":  null,
+                                       "number":  9,
+                                       "started_at":  null,
+                                       "completed_at":  null
+                                   },
+                                   {
+                                       "name":  "Install and start source frontend",
+                                       "status":  "pending",
+                                       "conclusion":  null,
+                                       "number":  10,
+                                       "started_at":  null,
+                                       "completed_at":  null
+                                   },
+                                   {
+                                       "name":  "Run all three members\u0027 browser cases",
+                                       "status":  "pending",
+                                       "conclusion":  null,
+                                       "number":  11,
+                                       "started_at":  null,
+                                       "completed_at":  null
+                                   },
+                                   {
+                                       "name":  "Upload coverage for Sonar",
+                                       "status":  "pending",
+                                       "conclusion":  null,
+                                       "number":  12,
+                                       "started_at":  null,
+                                       "completed_at":  null
+                                   },
+                                   {
+                                       "name":  "Preserve genuine execution evidence, including failures",
+                                       "status":  "pending",
+                                       "conclusion":  null,
+                                       "number":  13,
+                                       "started_at":  null,
+                                       "completed_at":  null
+                                   },
+                                   {
+                                       "name":  "Stop isolated application",
+                                       "status":  "pending",
+                                       "conclusion":  null,
+                                       "number":  14,
+                                       "started_at":  null,
+                                       "completed_at":  null
+                                   },
+                                   {
+                                       "name":  "Post Run actions/setup-node@v4",
+                                       "status":  "pending",
+                                       "conclusion":  null,
+                                       "number":  27,
+                                       "started_at":  null,
+                                       "completed_at":  null
+                                   },
+                                   {
+                                       "name":  "Post Run actions/checkout@v4",
+                                       "status":  "pending",
+                                       "conclusion":  null,
+                                       "number":  28,
+                                       "started_at":  null,
+                                       "completed_at":  null
+                                   }
+                               ],
+                     "check_run_url":  "https://api.github.com/repos/Shayan-Tariq185/SQE-InvenTree/check-runs/141379209380",
+                     "labels":  [
+                                    "ubuntu-latest"
+                                ],
+                     "runner_id":  1000000613,
+                     "runner_name":  "GitHub Actions 1000000613",
+                     "runner_group_id":  0,
+                     "runner_group_name":  "GitHub Actions"
+                 }
+             ]
+}

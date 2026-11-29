@@ -147,3 +147,19 @@ effort remain unverified. Original raw reports were excluded from automatic form
 only legacy narrative/inactive scaffold whitespace was normalized, with emitted-code
 equality checked for the inactive TypeScript files. Active acceptance source was not
 changed by that formatting step. The user retains all Git and external PR actions.
+# Report integration update, 29 November 2026
+
+Shayan used Codex to help select the smaller shipment-readiness business-rule CFG,
+generate a labelled reference, and review his hand drawing. Shayan supplied the
+original photograph and a revised photograph correcting three labels. Both original
+JPEGs are retained without digital editing. The selected explicit-raise graph has
+15 nodes, 19 edges and complexity 6; no Sonar agreement is invented.
+
+Codex also extracted two original screenshots from accepted Playwright attachment
+data and captured four retained Lighthouse HTML reports for the report appendix.
+These are formatting/presentation derivatives, not new test executions. Original
+JSON/HTML outputs and hashes are retained. Public GitHub API snapshots corroborate
+the published PR and review/run status. Supplied CI screenshots are transcribed
+with provenance while their original local image files remain pending.
+
+Codex corrected a Sonar export context bug: feature-branch push reads omitted the branch parameter after a successful scan. Four explicit simulated-service regression cases checked 60 request contexts, including a NONE-gate rejection. Fake response data stayed in ignored .runtime; the public receipt is labelled a unit test. Duplicate feature-push workflow triggers were removed while retaining every-main-PR and main-push gates. The corrected remote workflow result remains separate from prior passing CI.

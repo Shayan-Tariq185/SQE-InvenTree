@@ -26,9 +26,10 @@ const result = { checked: new Date().toISOString(), evidenceLinks: links.length,
   missingEvidencePaths: missing,
   allNamesPresent: ['Muhammad Shayan Tariq','Mahrukh Masroor','Ahmad Jamal'].every(name => html.includes(name)),
   draftLabelPresent: html.includes('Integration draft requiring final evidence and review'),
+  submissionLabelPresent: html.includes('Test completion report with disclosed limitations'),
   knownPrivateValueFound: secrets.some(secret => secret && html.includes(secret)),
   pdfExists: fs.existsSync(latest.pdf), pdfBytes: fs.statSync(latest.pdf).size,
   limits: 'Git object paths and known private values checked locally; this does not prove external examiner access or replace visual review.' };
 fs.writeFileSync(latest.receipt.replace(/\.json$/, '.qa.json'), JSON.stringify(result, null, 2));
 console.log(JSON.stringify(result, null, 2));
-if (missing.length || !result.allNamesPresent || !result.draftLabelPresent || result.knownPrivateValueFound || !result.pdfExists) process.exitCode = 1;
+if (missing.length || !result.allNamesPresent || !(result.draftLabelPresent || result.submissionLabelPresent) || result.knownPrivateValueFound || !result.pdfExists) process.exitCode = 1;

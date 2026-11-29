@@ -1,0 +1,4730 @@
+{
+  "requestedAt": "2026-11-29T15:10:39.515Z",
+  "url": "https://sonarcloud.io/api/issues/search?componentKeys=mahrukh-m_SQE-InvenTree&rules=python%3AS1541&ps=100",
+  "httpStatus": 200,
+  "authentication": "none; public project read",
+  "body": {
+    "total": 408,
+    "p": 1,
+    "ps": 100,
+    "paging": {
+      "pageIndex": 1,
+      "pageSize": 100,
+      "total": 408
+    },
+    "effortTotal": 5168,
+    "debtTotal": 5168,
+    "issues": [
+      {
+        "key": "AaIeURYPsEIsEcCbvkkR",
+        "rule": "javascript:S8786",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 21,
+        "hash": "d7eb7de064db4078ce346e3a69abc962",
+        "textRange": {
+          "startLine": 21,
+          "endLine": 21,
+          "startOffset": 1870,
+          "endOffset": 1906
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "effort": "20min",
+        "debt": "20min",
+        "tags": [
+          "performance",
+          "regex"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "EFFICIENT",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYPsEIsEcCbvkkS",
+        "rule": "javascript:S8786",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 21,
+        "hash": "d7eb7de064db4078ce346e3a69abc962",
+        "textRange": {
+          "startLine": 21,
+          "endLine": 21,
+          "startOffset": 2899,
+          "endOffset": 2971
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "effort": "20min",
+        "debt": "20min",
+        "tags": [
+          "performance",
+          "regex"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "EFFICIENT",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYPsEIsEcCbvkkT",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 10752,
+          "endOffset": 10836
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYPsEIsEcCbvkkU",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 10870,
+          "endOffset": 10966
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYPsEIsEcCbvkkV",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 12292,
+          "endOffset": 12420
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYPsEIsEcCbvkkW",
+        "rule": "javascript:S1244",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 14748,
+          "endOffset": 14786
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Do not check floating point equality or inequality with exact values, use a range instead.",
+        "effort": "5min",
+        "debt": "5min",
+        "tags": [],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYPsEIsEcCbvkkX",
+        "rule": "javascript:S1244",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 15070,
+          "endOffset": 15082
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Do not check floating point equality or inequality with exact values, use a range instead.",
+        "effort": "5min",
+        "debt": "5min",
+        "tags": [],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYPsEIsEcCbvkkY",
+        "rule": "javascript:S3516",
+        "severity": "BLOCKER",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 37148,
+          "endOffset": 37172
+        },
+        "flows": [
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/allocation-lighthouse.html",
+                "textRange": {
+                  "startLine": 2783,
+                  "endLine": 2783,
+                  "startOffset": 37269,
+                  "endOffset": 37270
+                },
+                "msg": "Returned value."
+              }
+            ]
+          },
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/allocation-lighthouse.html",
+                "textRange": {
+                  "startLine": 2783,
+                  "endLine": 2783,
+                  "startOffset": 37343,
+                  "endOffset": 37344
+                },
+                "msg": "Returned value."
+              }
+            ]
+          },
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/allocation-lighthouse.html",
+                "textRange": {
+                  "startLine": 2783,
+                  "endLine": 2783,
+                  "startOffset": 37462,
+                  "endOffset": 37463
+                },
+                "msg": "Returned value."
+              }
+            ]
+          }
+        ],
+        "status": "OPEN",
+        "message": "Refactor this function to not always return the same value.",
+        "effort": "6min",
+        "debt": "6min",
+        "tags": [
+          "editable-source"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "MAINTAINABILITY",
+            "severity": "BLOCKER"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYPsEIsEcCbvkkZ",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 50996,
+          "endOffset": 51111
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYPsEIsEcCbvkka",
+        "rule": "javascript:S8786",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 59883,
+          "endOffset": 59904
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "effort": "20min",
+        "debt": "20min",
+        "tags": [
+          "performance",
+          "regex"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "EFFICIENT",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYPsEIsEcCbvkkb",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 1287,
+          "endOffset": 1609
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYPsEIsEcCbvkkc",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 5334,
+          "endOffset": 5817
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYPsEIsEcCbvkkd",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 8226,
+          "endOffset": 8590
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYPsEIsEcCbvkke",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 13175,
+          "endOffset": 13314
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYhsEIsEcCbvkkf",
+        "rule": "javascript:S8786",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 21,
+        "hash": "d7eb7de064db4078ce346e3a69abc962",
+        "textRange": {
+          "startLine": 21,
+          "endLine": 21,
+          "startOffset": 1870,
+          "endOffset": 1906
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "effort": "20min",
+        "debt": "20min",
+        "tags": [
+          "performance",
+          "regex"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "EFFICIENT",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYhsEIsEcCbvkkg",
+        "rule": "javascript:S8786",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 21,
+        "hash": "d7eb7de064db4078ce346e3a69abc962",
+        "textRange": {
+          "startLine": 21,
+          "endLine": 21,
+          "startOffset": 2899,
+          "endOffset": 2971
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "effort": "20min",
+        "debt": "20min",
+        "tags": [
+          "performance",
+          "regex"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "EFFICIENT",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYhsEIsEcCbvkkh",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 10752,
+          "endOffset": 10836
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYhsEIsEcCbvkki",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 10870,
+          "endOffset": 10966
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYhsEIsEcCbvkkj",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 12292,
+          "endOffset": 12420
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYhsEIsEcCbvkkk",
+        "rule": "javascript:S1244",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 14748,
+          "endOffset": 14786
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Do not check floating point equality or inequality with exact values, use a range instead.",
+        "effort": "5min",
+        "debt": "5min",
+        "tags": [],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYhsEIsEcCbvkkl",
+        "rule": "javascript:S1244",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 15070,
+          "endOffset": 15082
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Do not check floating point equality or inequality with exact values, use a range instead.",
+        "effort": "5min",
+        "debt": "5min",
+        "tags": [],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYhsEIsEcCbvkkm",
+        "rule": "javascript:S3516",
+        "severity": "BLOCKER",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 37148,
+          "endOffset": 37172
+        },
+        "flows": [
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/completion-lighthouse.html",
+                "textRange": {
+                  "startLine": 2783,
+                  "endLine": 2783,
+                  "startOffset": 37269,
+                  "endOffset": 37270
+                },
+                "msg": "Returned value."
+              }
+            ]
+          },
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/completion-lighthouse.html",
+                "textRange": {
+                  "startLine": 2783,
+                  "endLine": 2783,
+                  "startOffset": 37343,
+                  "endOffset": 37344
+                },
+                "msg": "Returned value."
+              }
+            ]
+          },
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/completion-lighthouse.html",
+                "textRange": {
+                  "startLine": 2783,
+                  "endLine": 2783,
+                  "startOffset": 37462,
+                  "endOffset": 37463
+                },
+                "msg": "Returned value."
+              }
+            ]
+          }
+        ],
+        "status": "OPEN",
+        "message": "Refactor this function to not always return the same value.",
+        "effort": "6min",
+        "debt": "6min",
+        "tags": [
+          "editable-source"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "MAINTAINABILITY",
+            "severity": "BLOCKER"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYhsEIsEcCbvkkn",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 50996,
+          "endOffset": 51111
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYhsEIsEcCbvkko",
+        "rule": "javascript:S8786",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 59883,
+          "endOffset": 59904
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "effort": "20min",
+        "debt": "20min",
+        "tags": [
+          "performance",
+          "regex"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "EFFICIENT",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYhsEIsEcCbvkkp",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 1287,
+          "endOffset": 1609
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYhsEIsEcCbvkkq",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 5334,
+          "endOffset": 5817
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYhsEIsEcCbvkkr",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 8226,
+          "endOffset": 8590
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYhsEIsEcCbvkks",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 13175,
+          "endOffset": 13314
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXXsEIsEcCbvkjn",
+        "rule": "javascript:S8786",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 21,
+        "hash": "d7eb7de064db4078ce346e3a69abc962",
+        "textRange": {
+          "startLine": 21,
+          "endLine": 21,
+          "startOffset": 1870,
+          "endOffset": 1906
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "effort": "20min",
+        "debt": "20min",
+        "tags": [
+          "performance",
+          "regex"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "EFFICIENT",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXXsEIsEcCbvkjo",
+        "rule": "javascript:S8786",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 21,
+        "hash": "d7eb7de064db4078ce346e3a69abc962",
+        "textRange": {
+          "startLine": 21,
+          "endLine": 21,
+          "startOffset": 2899,
+          "endOffset": 2971
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "effort": "20min",
+        "debt": "20min",
+        "tags": [
+          "performance",
+          "regex"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "EFFICIENT",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXXsEIsEcCbvkjp",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 10752,
+          "endOffset": 10836
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXXsEIsEcCbvkjq",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 10870,
+          "endOffset": 10966
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXXsEIsEcCbvkjr",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 12292,
+          "endOffset": 12420
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXXsEIsEcCbvkjs",
+        "rule": "javascript:S1244",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 14748,
+          "endOffset": 14786
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Do not check floating point equality or inequality with exact values, use a range instead.",
+        "effort": "5min",
+        "debt": "5min",
+        "tags": [],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXXsEIsEcCbvkjt",
+        "rule": "javascript:S1244",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 15070,
+          "endOffset": 15082
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Do not check floating point equality or inequality with exact values, use a range instead.",
+        "effort": "5min",
+        "debt": "5min",
+        "tags": [],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXXsEIsEcCbvkju",
+        "rule": "javascript:S3516",
+        "severity": "BLOCKER",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 37148,
+          "endOffset": 37172
+        },
+        "flows": [
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/allocation-lighthouse.html",
+                "textRange": {
+                  "startLine": 2783,
+                  "endLine": 2783,
+                  "startOffset": 37269,
+                  "endOffset": 37270
+                },
+                "msg": "Returned value."
+              }
+            ]
+          },
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/allocation-lighthouse.html",
+                "textRange": {
+                  "startLine": 2783,
+                  "endLine": 2783,
+                  "startOffset": 37343,
+                  "endOffset": 37344
+                },
+                "msg": "Returned value."
+              }
+            ]
+          },
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/allocation-lighthouse.html",
+                "textRange": {
+                  "startLine": 2783,
+                  "endLine": 2783,
+                  "startOffset": 37462,
+                  "endOffset": 37463
+                },
+                "msg": "Returned value."
+              }
+            ]
+          }
+        ],
+        "status": "OPEN",
+        "message": "Refactor this function to not always return the same value.",
+        "effort": "6min",
+        "debt": "6min",
+        "tags": [
+          "editable-source"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "MAINTAINABILITY",
+            "severity": "BLOCKER"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXXsEIsEcCbvkjv",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 50996,
+          "endOffset": 51111
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXXsEIsEcCbvkjw",
+        "rule": "javascript:S8786",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 59883,
+          "endOffset": 59904
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "effort": "20min",
+        "debt": "20min",
+        "tags": [
+          "performance",
+          "regex"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "EFFICIENT",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXXsEIsEcCbvkj0",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 13175,
+          "endOffset": 13314
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXXsEIsEcCbvkjx",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 1287,
+          "endOffset": 1609
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXXsEIsEcCbvkjy",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 5334,
+          "endOffset": 5817
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXXsEIsEcCbvkjz",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 8226,
+          "endOffset": 8590
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXFsEIsEcCbvkjZ",
+        "rule": "javascript:S8786",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 21,
+        "hash": "d7eb7de064db4078ce346e3a69abc962",
+        "textRange": {
+          "startLine": 21,
+          "endLine": 21,
+          "startOffset": 1870,
+          "endOffset": 1906
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "effort": "20min",
+        "debt": "20min",
+        "tags": [
+          "performance",
+          "regex"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "EFFICIENT",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXFsEIsEcCbvkja",
+        "rule": "javascript:S8786",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 21,
+        "hash": "d7eb7de064db4078ce346e3a69abc962",
+        "textRange": {
+          "startLine": 21,
+          "endLine": 21,
+          "startOffset": 2899,
+          "endOffset": 2971
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "effort": "20min",
+        "debt": "20min",
+        "tags": [
+          "performance",
+          "regex"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "EFFICIENT",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXFsEIsEcCbvkjb",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 10752,
+          "endOffset": 10836
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXFsEIsEcCbvkjc",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 10870,
+          "endOffset": 10966
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXFsEIsEcCbvkjd",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 12292,
+          "endOffset": 12420
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXFsEIsEcCbvkje",
+        "rule": "javascript:S1244",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 14748,
+          "endOffset": 14786
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Do not check floating point equality or inequality with exact values, use a range instead.",
+        "effort": "5min",
+        "debt": "5min",
+        "tags": [],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXFsEIsEcCbvkjf",
+        "rule": "javascript:S1244",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 15070,
+          "endOffset": 15082
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Do not check floating point equality or inequality with exact values, use a range instead.",
+        "effort": "5min",
+        "debt": "5min",
+        "tags": [],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXFsEIsEcCbvkjg",
+        "rule": "javascript:S3516",
+        "severity": "BLOCKER",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 37148,
+          "endOffset": 37172
+        },
+        "flows": [
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/completion-lighthouse.html",
+                "textRange": {
+                  "startLine": 2783,
+                  "endLine": 2783,
+                  "startOffset": 37269,
+                  "endOffset": 37270
+                },
+                "msg": "Returned value."
+              }
+            ]
+          },
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/completion-lighthouse.html",
+                "textRange": {
+                  "startLine": 2783,
+                  "endLine": 2783,
+                  "startOffset": 37343,
+                  "endOffset": 37344
+                },
+                "msg": "Returned value."
+              }
+            ]
+          },
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/completion-lighthouse.html",
+                "textRange": {
+                  "startLine": 2783,
+                  "endLine": 2783,
+                  "startOffset": 37462,
+                  "endOffset": 37463
+                },
+                "msg": "Returned value."
+              }
+            ]
+          }
+        ],
+        "status": "OPEN",
+        "message": "Refactor this function to not always return the same value.",
+        "effort": "6min",
+        "debt": "6min",
+        "tags": [
+          "editable-source"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "MAINTAINABILITY",
+            "severity": "BLOCKER"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXFsEIsEcCbvkjh",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 50996,
+          "endOffset": 51111
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXFsEIsEcCbvkji",
+        "rule": "javascript:S8786",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 59883,
+          "endOffset": 59904
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "effort": "20min",
+        "debt": "20min",
+        "tags": [
+          "performance",
+          "regex"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "EFFICIENT",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXFsEIsEcCbvkjj",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 1287,
+          "endOffset": 1609
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXFsEIsEcCbvkjk",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 5334,
+          "endOffset": 5817
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXFsEIsEcCbvkjl",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 8226,
+          "endOffset": 8590
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXFsEIsEcCbvkjm",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 13175,
+          "endOffset": 13314
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURX8sEIsEcCbvkkD",
+        "rule": "javascript:S8786",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 21,
+        "hash": "d7eb7de064db4078ce346e3a69abc962",
+        "textRange": {
+          "startLine": 21,
+          "endLine": 21,
+          "startOffset": 1870,
+          "endOffset": 1906
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "effort": "20min",
+        "debt": "20min",
+        "tags": [
+          "performance",
+          "regex"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "EFFICIENT",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURX8sEIsEcCbvkkE",
+        "rule": "javascript:S8786",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 21,
+        "hash": "d7eb7de064db4078ce346e3a69abc962",
+        "textRange": {
+          "startLine": 21,
+          "endLine": 21,
+          "startOffset": 2899,
+          "endOffset": 2971
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "effort": "20min",
+        "debt": "20min",
+        "tags": [
+          "performance",
+          "regex"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "EFFICIENT",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURX8sEIsEcCbvkkF",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 10752,
+          "endOffset": 10836
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURX8sEIsEcCbvkkG",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 10870,
+          "endOffset": 10966
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURX8sEIsEcCbvkkH",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 12292,
+          "endOffset": 12420
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURX8sEIsEcCbvkkI",
+        "rule": "javascript:S1244",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 14748,
+          "endOffset": 14786
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Do not check floating point equality or inequality with exact values, use a range instead.",
+        "effort": "5min",
+        "debt": "5min",
+        "tags": [],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURX8sEIsEcCbvkkJ",
+        "rule": "javascript:S1244",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 15070,
+          "endOffset": 15082
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Do not check floating point equality or inequality with exact values, use a range instead.",
+        "effort": "5min",
+        "debt": "5min",
+        "tags": [],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURX8sEIsEcCbvkkK",
+        "rule": "javascript:S3516",
+        "severity": "BLOCKER",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 37148,
+          "endOffset": 37172
+        },
+        "flows": [
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/allocation-lighthouse.html",
+                "textRange": {
+                  "startLine": 2783,
+                  "endLine": 2783,
+                  "startOffset": 37269,
+                  "endOffset": 37270
+                },
+                "msg": "Returned value."
+              }
+            ]
+          },
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/allocation-lighthouse.html",
+                "textRange": {
+                  "startLine": 2783,
+                  "endLine": 2783,
+                  "startOffset": 37343,
+                  "endOffset": 37344
+                },
+                "msg": "Returned value."
+              }
+            ]
+          },
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/allocation-lighthouse.html",
+                "textRange": {
+                  "startLine": 2783,
+                  "endLine": 2783,
+                  "startOffset": 37462,
+                  "endOffset": 37463
+                },
+                "msg": "Returned value."
+              }
+            ]
+          }
+        ],
+        "status": "OPEN",
+        "message": "Refactor this function to not always return the same value.",
+        "effort": "6min",
+        "debt": "6min",
+        "tags": [
+          "editable-source"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "MAINTAINABILITY",
+            "severity": "BLOCKER"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURX8sEIsEcCbvkkL",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 50996,
+          "endOffset": 51111
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURX8sEIsEcCbvkkM",
+        "rule": "javascript:S8786",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 59883,
+          "endOffset": 59904
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "effort": "20min",
+        "debt": "20min",
+        "tags": [
+          "performance",
+          "regex"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "EFFICIENT",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURX8sEIsEcCbvkkN",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 1287,
+          "endOffset": 1609
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURX8sEIsEcCbvkkO",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 5334,
+          "endOffset": 5817
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURX8sEIsEcCbvkkP",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 8226,
+          "endOffset": 8590
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURX8sEIsEcCbvkkQ",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/allocation-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 13175,
+          "endOffset": 13314
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXqsEIsEcCbvkj1",
+        "rule": "javascript:S8786",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 21,
+        "hash": "d7eb7de064db4078ce346e3a69abc962",
+        "textRange": {
+          "startLine": 21,
+          "endLine": 21,
+          "startOffset": 1870,
+          "endOffset": 1906
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "effort": "20min",
+        "debt": "20min",
+        "tags": [
+          "performance",
+          "regex"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "EFFICIENT",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXqsEIsEcCbvkj2",
+        "rule": "javascript:S8786",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 21,
+        "hash": "d7eb7de064db4078ce346e3a69abc962",
+        "textRange": {
+          "startLine": 21,
+          "endLine": 21,
+          "startOffset": 2899,
+          "endOffset": 2971
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "effort": "20min",
+        "debt": "20min",
+        "tags": [
+          "performance",
+          "regex"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "EFFICIENT",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXqsEIsEcCbvkj-",
+        "rule": "javascript:S8786",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 59883,
+          "endOffset": 59904
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "effort": "20min",
+        "debt": "20min",
+        "tags": [
+          "performance",
+          "regex"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "EFFICIENT",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXqsEIsEcCbvkj3",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 10752,
+          "endOffset": 10836
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXqsEIsEcCbvkj4",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 10870,
+          "endOffset": 10966
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXqsEIsEcCbvkj5",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 12292,
+          "endOffset": 12420
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXqsEIsEcCbvkj6",
+        "rule": "javascript:S1244",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 14748,
+          "endOffset": 14786
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Do not check floating point equality or inequality with exact values, use a range instead.",
+        "effort": "5min",
+        "debt": "5min",
+        "tags": [],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXqsEIsEcCbvkj7",
+        "rule": "javascript:S1244",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 15070,
+          "endOffset": 15082
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Do not check floating point equality or inequality with exact values, use a range instead.",
+        "effort": "5min",
+        "debt": "5min",
+        "tags": [],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXqsEIsEcCbvkj8",
+        "rule": "javascript:S3516",
+        "severity": "BLOCKER",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 37148,
+          "endOffset": 37172
+        },
+        "flows": [
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/completion-lighthouse.html",
+                "textRange": {
+                  "startLine": 2783,
+                  "endLine": 2783,
+                  "startOffset": 37269,
+                  "endOffset": 37270
+                },
+                "msg": "Returned value."
+              }
+            ]
+          },
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/completion-lighthouse.html",
+                "textRange": {
+                  "startLine": 2783,
+                  "endLine": 2783,
+                  "startOffset": 37343,
+                  "endOffset": 37344
+                },
+                "msg": "Returned value."
+              }
+            ]
+          },
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/completion-lighthouse.html",
+                "textRange": {
+                  "startLine": 2783,
+                  "endLine": 2783,
+                  "startOffset": 37462,
+                  "endOffset": 37463
+                },
+                "msg": "Returned value."
+              }
+            ]
+          }
+        ],
+        "status": "OPEN",
+        "message": "Refactor this function to not always return the same value.",
+        "effort": "6min",
+        "debt": "6min",
+        "tags": [
+          "editable-source"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "MAINTAINABILITY",
+            "severity": "BLOCKER"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXqsEIsEcCbvkj9",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2783,
+        "hash": "7cf07afd4516652635af1754ab59c22d",
+        "textRange": {
+          "startLine": 2783,
+          "endLine": 2783,
+          "startOffset": 50996,
+          "endOffset": 51111
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXqsEIsEcCbvkj_",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 1287,
+          "endOffset": 1609
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXqsEIsEcCbvkkA",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 5334,
+          "endOffset": 5817
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXqsEIsEcCbvkkB",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 8226,
+          "endOffset": 8590
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURXqsEIsEcCbvkkC",
+        "rule": "javascript:S905",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/completion-lighthouse.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 2784,
+        "hash": "de20b30bf3103384369a3d66e8b92df2",
+        "textRange": {
+          "startLine": 2784,
+          "endLine": 2784,
+          "startOffset": 13175,
+          "endOffset": 13314
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Expected an assignment or function call and instead saw an expression.",
+        "effort": "10min",
+        "debt": "10min",
+        "tags": [
+          "cwe",
+          "unused"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CLEAR",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURWnsEIsEcCbvkjW",
+        "rule": "Web:S5254",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/browser/2026-11-21T08-14-33-675Z/html/index.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 4,
+        "hash": "8bcb60752e54283c77f8829d6dc117e4",
+        "textRange": {
+          "startLine": 4,
+          "endLine": 4,
+          "startOffset": 0,
+          "endOffset": 51
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to the \"<html>\" or \"<body>\" element",
+        "effort": "2min",
+        "debt": "2min",
+        "tags": [
+          "accessibility",
+          "wcag2-a"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "COMPLETE",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURWtsEIsEcCbvkjX",
+        "rule": "Web:S5254",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/browser/2026-11-21T08-14-54-024Z/html/index.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 4,
+        "hash": "8bcb60752e54283c77f8829d6dc117e4",
+        "textRange": {
+          "startLine": 4,
+          "endLine": 4,
+          "startOffset": 0,
+          "endOffset": 51
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to the \"<html>\" or \"<body>\" element",
+        "effort": "2min",
+        "debt": "2min",
+        "tags": [
+          "accessibility",
+          "wcag2-a"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "COMPLETE",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURWysEIsEcCbvkjY",
+        "rule": "Web:S5254",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/browser/allocation-correction-01/html/index.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 4,
+        "hash": "8bcb60752e54283c77f8829d6dc117e4",
+        "textRange": {
+          "startLine": 4,
+          "endLine": 4,
+          "startOffset": 0,
+          "endOffset": 51
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to the \"<html>\" or \"<body>\" element",
+        "effort": "2min",
+        "debt": "2min",
+        "tags": [
+          "accessibility",
+          "wcag2-a"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "COMPLETE",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURWhsEIsEcCbvkjV",
+        "rule": "Web:S5254",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/browser/passive-02/html/index.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 4,
+        "hash": "8bcb60752e54283c77f8829d6dc117e4",
+        "textRange": {
+          "startLine": 4,
+          "endLine": 4,
+          "startOffset": 0,
+          "endOffset": 51
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Add \"lang\" and/or \"xml:lang\" attributes to the \"<html>\" or \"<body>\" element",
+        "effort": "2min",
+        "debt": "2min",
+        "tags": [
+          "accessibility",
+          "wcag2-a"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "BUG",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "COMPLETE",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYksEIsEcCbvkkv",
+        "rule": "Web:S6793",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/discovery/allocation-form/dialog.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 1,
+        "hash": "8ff9a1aa91d27ce2fa95166c0e5ffdcd",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startOffset": 0,
+          "endOffset": 19371
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "The value of the attribute \"aria-activedescendant\" must be a string that represents a DOM element ID.",
+        "effort": "5min",
+        "debt": "5min",
+        "tags": [
+          "accessibility"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "MAINTAINABILITY",
+            "severity": "LOW"
+          },
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYksEIsEcCbvkkw",
+        "rule": "Web:S6793",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/discovery/allocation-form/dialog.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 1,
+        "hash": "8ff9a1aa91d27ce2fa95166c0e5ffdcd",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startOffset": 0,
+          "endOffset": 19371
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "The value of the attribute \"aria-activedescendant\" must be a string that represents a DOM element ID.",
+        "effort": "5min",
+        "debt": "5min",
+        "tags": [
+          "accessibility"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "MAINTAINABILITY",
+            "severity": "LOW"
+          },
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYjsEIsEcCbvkkt",
+        "rule": "Web:S6793",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/discovery/allocation-success/dialog.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 1,
+        "hash": "217411a0dc77b8f3d66a89a46539d60f",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startOffset": 0,
+          "endOffset": 24977
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "The value of the attribute \"aria-activedescendant\" must be a string that represents a DOM element ID.",
+        "effort": "5min",
+        "debt": "5min",
+        "tags": [
+          "accessibility"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "MAINTAINABILITY",
+            "severity": "LOW"
+          },
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURYjsEIsEcCbvkku",
+        "rule": "Web:S6793",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/evidence/discovery/allocation-success/dialog.html",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 1,
+        "hash": "217411a0dc77b8f3d66a89a46539d60f",
+        "textRange": {
+          "startLine": 1,
+          "endLine": 1,
+          "startOffset": 0,
+          "endOffset": 24977
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "The value of the attribute \"aria-activedescendant\" must be a string that represents a DOM element ID.",
+        "effort": "5min",
+        "debt": "5min",
+        "tags": [
+          "accessibility"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "LOGICAL",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "MAINTAINABILITY",
+            "severity": "LOW"
+          },
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURWWsEIsEcCbvkjQ",
+        "rule": "shell:S7688",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/scripts/audit-backend.sh",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 5,
+        "hash": "0045b98798e966e23509e2e283d76ba8",
+        "textRange": {
+          "startLine": 5,
+          "endLine": 5,
+          "startOffset": 0,
+          "endOffset": 4
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Use '[[' instead of 'test' command for conditional tests. The '[[' construct is safer and more feature-rich.",
+        "effort": "2min",
+        "debt": "2min",
+        "tags": [
+          "bash",
+          "best-practices",
+          "scripting",
+          "shell"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CONVENTIONAL",
+        "cleanCodeAttributeCategory": "CONSISTENT",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "HIGH"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURU6sEIsEcCbvkjM",
+        "rule": "jssecurity:S5145",
+        "severity": "MINOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/scripts/collect-zap.mjs",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 24,
+        "hash": "a666df93f3b3ccdb77e63019f740757b",
+        "textRange": {
+          "startLine": 24,
+          "endLine": 24,
+          "startOffset": 8,
+          "endOffset": 11
+        },
+        "flows": [
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/scripts/collect-zap.mjs",
+                "textRange": {
+                  "startLine": 24,
+                  "endLine": 24,
+                  "startOffset": 8,
+                  "endOffset": 11
+                },
+                "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+              },
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/scripts/collect-zap.mjs",
+                "textRange": {
+                  "startLine": 24,
+                  "endLine": 24,
+                  "startOffset": 44,
+                  "endOffset": 57
+                },
+                "msg": "A malicious value was previously assigned to field ‘recordsToScan’"
+              },
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/scripts/zap-api.mjs",
+                "textRange": {
+                  "startLine": 12,
+                  "endLine": 12,
+                  "startOffset": 26,
+                  "endOffset": 30
+                },
+                "msg": "Source: when this remote server gets compromised, this response will contain malicious data"
+              }
+            ]
+          }
+        ],
+        "status": "OPEN",
+        "message": "Log Injection via unsanitized user input",
+        "effort": "30min",
+        "debt": "30min",
+        "tags": [
+          "cwe"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "VULNERABILITY",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "COMPLETE",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "SECURITY",
+            "severity": "LOW"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURU6sEIsEcCbvkjK",
+        "rule": "javascript:S8786",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/scripts/collect-zap.mjs",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 47,
+        "hash": "a1ec4c291a09f77978b4443a682d8c14",
+        "textRange": {
+          "startLine": 47,
+          "endLine": 47,
+          "startOffset": 51,
+          "endOffset": 71
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "effort": "20min",
+        "debt": "20min",
+        "tags": [
+          "performance",
+          "regex"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "EFFICIENT",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURU6sEIsEcCbvkjL",
+        "rule": "javascript:S8786",
+        "severity": "MAJOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/scripts/collect-zap.mjs",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 74,
+        "hash": "eda6bed3a346d98b3e02070757220686",
+        "textRange": {
+          "startLine": 74,
+          "endLine": 74,
+          "startOffset": 43,
+          "endOffset": 61
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+        "effort": "20min",
+        "debt": "20min",
+        "tags": [
+          "performance",
+          "regex"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "CODE_SMELL",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "EFFICIENT",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "RELIABILITY",
+            "severity": "MEDIUM"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURWXsEIsEcCbvkjR",
+        "rule": "jssecurity:S6109",
+        "severity": "BLOCKER",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/scripts/local-relay.mjs",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 16,
+        "hash": "3037f9458cd959b52a97088b730927c2",
+        "textRange": {
+          "startLine": 16,
+          "endLine": 16,
+          "startOffset": 8,
+          "endOffset": 17
+        },
+        "flows": [
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/scripts/local-relay.mjs",
+                "textRange": {
+                  "startLine": 16,
+                  "endLine": 16,
+                  "startOffset": 8,
+                  "endOffset": 17
+                },
+                "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+              },
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/scripts/local-relay.mjs",
+                "textRange": {
+                  "startLine": 14,
+                  "endLine": 14,
+                  "startOffset": 24,
+                  "endOffset": 31
+                },
+                "msg": "Source: when this remote server gets compromised, this response will contain malicious data"
+              }
+            ]
+          }
+        ],
+        "status": "OPEN",
+        "message": "Prototype Pollution via unsanitized user input",
+        "effort": "30min",
+        "debt": "30min",
+        "tags": [
+          "cwe"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "VULNERABILITY",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "CONVENTIONAL",
+        "cleanCodeAttributeCategory": "CONSISTENT",
+        "impacts": [
+          {
+            "softwareQuality": "SECURITY",
+            "severity": "BLOCKER"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURWXsEIsEcCbvkjS",
+        "rule": "jssecurity:S5146",
+        "severity": "BLOCKER",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/scripts/local-relay.mjs",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 16,
+        "hash": "3037f9458cd959b52a97088b730927c2",
+        "textRange": {
+          "startLine": 16,
+          "endLine": 16,
+          "startOffset": 8,
+          "endOffset": 17
+        },
+        "flows": [
+          {
+            "locations": [
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/scripts/local-relay.mjs",
+                "textRange": {
+                  "startLine": 16,
+                  "endLine": 16,
+                  "startOffset": 8,
+                  "endOffset": 17
+                },
+                "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+              },
+              {
+                "component": "mahrukh-m_SQE-InvenTree:sqe/scripts/local-relay.mjs",
+                "textRange": {
+                  "startLine": 14,
+                  "endLine": 14,
+                  "startOffset": 24,
+                  "endOffset": 31
+                },
+                "msg": "Source: when this remote server gets compromised, this response will contain malicious data"
+              }
+            ]
+          }
+        ],
+        "status": "OPEN",
+        "message": "Open Redirect via unsanitized user input",
+        "effort": "30min",
+        "debt": "30min",
+        "tags": [
+          "cwe"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "VULNERABILITY",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "COMPLETE",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "SECURITY",
+            "severity": "BLOCKER"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURWasEIsEcCbvkjU",
+        "rule": "javascript:S4036",
+        "severity": "MINOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/scripts/runtime-versions.mjs",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 7,
+        "hash": "548c0a1702d0e23d13ebf6b7d643d67d",
+        "textRange": {
+          "startLine": 7,
+          "endLine": 7,
+          "startOffset": 22,
+          "endOffset": 30
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Make sure the \"PATH\" variable only contains fixed, unwriteable directories.",
+        "effort": "15min",
+        "debt": "15min",
+        "tags": [
+          "cwe",
+          "former-hotspot"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "VULNERABILITY",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "COMPLETE",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "SECURITY",
+            "severity": "LOW"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      },
+      {
+        "key": "AaIeURWYsEIsEcCbvkjT",
+        "rule": "javascript:S4036",
+        "severity": "MINOR",
+        "component": "mahrukh-m_SQE-InvenTree:sqe/scripts/start-zap.mjs",
+        "project": "mahrukh-m_SQE-InvenTree",
+        "line": 12,
+        "hash": "2afe85467e0a8aaa3b27d6fdbed47865",
+        "textRange": {
+          "startLine": 12,
+          "endLine": 12,
+          "startOffset": 24,
+          "endOffset": 32
+        },
+        "flows": [],
+        "status": "OPEN",
+        "message": "Make sure the \"PATH\" variable only contains fixed, unwriteable directories.",
+        "effort": "15min",
+        "debt": "15min",
+        "tags": [
+          "cwe",
+          "former-hotspot"
+        ],
+        "creationDate": "2026-11-21T12:33:15+0000",
+        "updateDate": "2026-11-27T18:40:29+0000",
+        "type": "VULNERABILITY",
+        "organization": "mahrukh-m",
+        "cleanCodeAttribute": "COMPLETE",
+        "cleanCodeAttributeCategory": "INTENTIONAL",
+        "impacts": [
+          {
+            "softwareQuality": "SECURITY",
+            "severity": "LOW"
+          }
+        ],
+        "issueStatus": "OPEN",
+        "projectName": "SQE-InvenTree",
+        "internalTags": [],
+        "lastChangeAnalysisUuid": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "lastChangeSource": "ANALYSIS",
+        "producer": "SCANNER"
+      }
+    ],
+    "components": [
+      {
+        "organization": "mahrukh-m",
+        "key": "mahrukh-m_SQE-InvenTree:sqe/evidence/browser/2026-11-21T08-14-33-675Z/html/index.html",
+        "uuid": "AaIeURFMsEIsEcCbvkJq",
+        "enabled": true,
+        "qualifier": "FIL",
+        "name": "index.html",
+        "longName": "sqe/evidence/browser/2026-11-21T08-14-33-675Z/html/index.html",
+        "path": "sqe/evidence/browser/2026-11-21T08-14-33-675Z/html/index.html"
+      },
+      {
+        "organization": "mahrukh-m",
+        "key": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/allocation-lighthouse.html",
+        "uuid": "AaIeURFNsEIsEcCbvkJ1",
+        "enabled": true,
+        "qualifier": "FIL",
+        "name": "allocation-lighthouse.html",
+        "longName": "sqe/evidence/accessibility/before/allocation-lighthouse.html",
+        "path": "sqe/evidence/accessibility/before/allocation-lighthouse.html"
+      },
+      {
+        "organization": "mahrukh-m",
+        "key": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before/completion-lighthouse.html",
+        "uuid": "AaIeURFNsEIsEcCbvkJ0",
+        "enabled": true,
+        "qualifier": "FIL",
+        "name": "completion-lighthouse.html",
+        "longName": "sqe/evidence/accessibility/before/completion-lighthouse.html",
+        "path": "sqe/evidence/accessibility/before/completion-lighthouse.html"
+      },
+      {
+        "organization": "mahrukh-m",
+        "key": "mahrukh-m_SQE-InvenTree:sqe/evidence/browser/2026-11-21T08-14-54-024Z/html/index.html",
+        "uuid": "AaIeURFMsEIsEcCbvkJs",
+        "enabled": true,
+        "qualifier": "FIL",
+        "name": "index.html",
+        "longName": "sqe/evidence/browser/2026-11-21T08-14-54-024Z/html/index.html",
+        "path": "sqe/evidence/browser/2026-11-21T08-14-54-024Z/html/index.html"
+      },
+      {
+        "organization": "mahrukh-m",
+        "key": "mahrukh-m_SQE-InvenTree:sqe/scripts/zap-api.mjs",
+        "uuid": "AaIeURFMsEIsEcCbvkJm",
+        "enabled": true,
+        "qualifier": "FIL",
+        "name": "zap-api.mjs",
+        "longName": "sqe/scripts/zap-api.mjs",
+        "path": "sqe/scripts/zap-api.mjs"
+      },
+      {
+        "organization": "mahrukh-m",
+        "key": "mahrukh-m_SQE-InvenTree:sqe/evidence/browser/passive-02/html/index.html",
+        "uuid": "AaIeURFMsEIsEcCbvkJo",
+        "enabled": true,
+        "qualifier": "FIL",
+        "name": "index.html",
+        "longName": "sqe/evidence/browser/passive-02/html/index.html",
+        "path": "sqe/evidence/browser/passive-02/html/index.html"
+      },
+      {
+        "organization": "mahrukh-m",
+        "key": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/completion-lighthouse.html",
+        "uuid": "AaIeURFMsEIsEcCbvkJx",
+        "enabled": true,
+        "qualifier": "FIL",
+        "name": "completion-lighthouse.html",
+        "longName": "sqe/evidence/accessibility/before-steady/completion-lighthouse.html",
+        "path": "sqe/evidence/accessibility/before-steady/completion-lighthouse.html"
+      },
+      {
+        "organization": "mahrukh-m",
+        "key": "mahrukh-m_SQE-InvenTree:sqe/scripts/audit-backend.sh",
+        "uuid": "AaIeURFMsEIsEcCbvkJX",
+        "enabled": true,
+        "qualifier": "FIL",
+        "name": "audit-backend.sh",
+        "longName": "sqe/scripts/audit-backend.sh",
+        "path": "sqe/scripts/audit-backend.sh"
+      },
+      {
+        "organization": "mahrukh-m",
+        "key": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/before-steady/allocation-lighthouse.html",
+        "uuid": "AaIeURFNsEIsEcCbvkJy",
+        "enabled": true,
+        "qualifier": "FIL",
+        "name": "allocation-lighthouse.html",
+        "longName": "sqe/evidence/accessibility/before-steady/allocation-lighthouse.html",
+        "path": "sqe/evidence/accessibility/before-steady/allocation-lighthouse.html"
+      },
+      {
+        "organization": "mahrukh-m",
+        "key": "mahrukh-m_SQE-InvenTree:sqe/scripts/local-relay.mjs",
+        "uuid": "AaIeURFMsEIsEcCbvkJZ",
+        "enabled": true,
+        "qualifier": "FIL",
+        "name": "local-relay.mjs",
+        "longName": "sqe/scripts/local-relay.mjs",
+        "path": "sqe/scripts/local-relay.mjs"
+      },
+      {
+        "organization": "mahrukh-m",
+        "key": "mahrukh-m_SQE-InvenTree:sqe/evidence/discovery/allocation-success/dialog.html",
+        "uuid": "AaIeURFNsEIsEcCbvkJ7",
+        "enabled": true,
+        "qualifier": "FIL",
+        "name": "dialog.html",
+        "longName": "sqe/evidence/discovery/allocation-success/dialog.html",
+        "path": "sqe/evidence/discovery/allocation-success/dialog.html"
+      },
+      {
+        "organization": "mahrukh-m",
+        "key": "mahrukh-m_SQE-InvenTree:sqe/evidence/browser/allocation-correction-01/html/index.html",
+        "uuid": "AaIeURFMsEIsEcCbvkJu",
+        "enabled": true,
+        "qualifier": "FIL",
+        "name": "index.html",
+        "longName": "sqe/evidence/browser/allocation-correction-01/html/index.html",
+        "path": "sqe/evidence/browser/allocation-correction-01/html/index.html"
+      },
+      {
+        "organization": "mahrukh-m",
+        "key": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/completion-lighthouse.html",
+        "uuid": "AaIeURFNsEIsEcCbvkJ4",
+        "enabled": true,
+        "qualifier": "FIL",
+        "name": "completion-lighthouse.html",
+        "longName": "sqe/evidence/accessibility/after/completion-lighthouse.html",
+        "path": "sqe/evidence/accessibility/after/completion-lighthouse.html"
+      },
+      {
+        "organization": "mahrukh-m",
+        "key": "mahrukh-m_SQE-InvenTree:sqe/evidence/accessibility/after/allocation-lighthouse.html",
+        "uuid": "AaIeURFNsEIsEcCbvkJ3",
+        "enabled": true,
+        "qualifier": "FIL",
+        "name": "allocation-lighthouse.html",
+        "longName": "sqe/evidence/accessibility/after/allocation-lighthouse.html",
+        "path": "sqe/evidence/accessibility/after/allocation-lighthouse.html"
+      },
+      {
+        "organization": "mahrukh-m",
+        "key": "mahrukh-m_SQE-InvenTree:sqe/evidence/discovery/allocation-form/dialog.html",
+        "uuid": "AaIeURFNsEIsEcCbvkKB",
+        "enabled": true,
+        "qualifier": "FIL",
+        "name": "dialog.html",
+        "longName": "sqe/evidence/discovery/allocation-form/dialog.html",
+        "path": "sqe/evidence/discovery/allocation-form/dialog.html"
+      },
+      {
+        "organization": "mahrukh-m",
+        "key": "mahrukh-m_SQE-InvenTree:sqe/scripts/start-zap.mjs",
+        "uuid": "AaIeURFMsEIsEcCbvkJc",
+        "enabled": true,
+        "qualifier": "FIL",
+        "name": "start-zap.mjs",
+        "longName": "sqe/scripts/start-zap.mjs",
+        "path": "sqe/scripts/start-zap.mjs"
+      },
+      {
+        "organization": "mahrukh-m",
+        "key": "mahrukh-m_SQE-InvenTree",
+        "uuid": "AaIeRosZwnWyEqGvF_uL",
+        "enabled": true,
+        "qualifier": "TRK",
+        "name": "SQE-InvenTree",
+        "longName": "SQE-InvenTree"
+      },
+      {
+        "organization": "mahrukh-m",
+        "key": "mahrukh-m_SQE-InvenTree:sqe/scripts/runtime-versions.mjs",
+        "uuid": "AaIeURFMsEIsEcCbvkJh",
+        "enabled": true,
+        "qualifier": "FIL",
+        "name": "runtime-versions.mjs",
+        "longName": "sqe/scripts/runtime-versions.mjs",
+        "path": "sqe/scripts/runtime-versions.mjs"
+      },
+      {
+        "organization": "mahrukh-m",
+        "key": "mahrukh-m_SQE-InvenTree:sqe/scripts/collect-zap.mjs",
+        "uuid": "AaIeURFLsEIsEcCbvkJL",
+        "enabled": true,
+        "qualifier": "FIL",
+        "name": "collect-zap.mjs",
+        "longName": "sqe/scripts/collect-zap.mjs",
+        "path": "sqe/scripts/collect-zap.mjs"
+      }
+    ],
+    "organizations": [
+      {
+        "key": "mahrukh-m",
+        "name": "Mahrukh Masroor"
+      }
+    ],
+    "facets": []
+  }
+}

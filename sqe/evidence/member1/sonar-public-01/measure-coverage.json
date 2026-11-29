@@ -1,0 +1,15 @@
+{
+  "requestedAt": "2026-11-29T15:10:36.451Z",
+  "url": "https://sonarcloud.io/api/measures/component?component=mahrukh-m_SQE-InvenTree&metricKeys=coverage",
+  "httpStatus": 200,
+  "authentication": "none; public project read",
+  "body": {
+    "component": {
+      "id": "AaIeRosZwnWyEqGvF_uL",
+      "key": "mahrukh-m_SQE-InvenTree",
+      "name": "SQE-InvenTree",
+      "qualifier": "TRK",
+      "measures": []
+    }
+  }
+}

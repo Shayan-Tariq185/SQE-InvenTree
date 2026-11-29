@@ -7,14 +7,42 @@
   "timezone": "Asia/Karachi",
   "repository": "https://github.com/Shayan-Tariq185/SQE-InvenTree",
   "partnerPullRequests": [
-    { "url": "https://github.com/Shayan-Tariq185/SQE-InvenTree/pull/11", "status": "unmerged, as reported by user", "memberMapping": "not independently verified" },
-    { "url": "https://github.com/Shayan-Tariq185/SQE-InvenTree/pull/10", "status": "unmerged, as reported by user", "memberMapping": "not independently verified" }
+    {
+      "url": "https://github.com/Shayan-Tariq185/SQE-InvenTree/pull/11",
+      "status": "merged in main 41baed1e2",
+      "memberMapping": "Member 2; verified merge history"
+    },
+    {
+      "url": "https://github.com/Shayan-Tariq185/SQE-InvenTree/pull/10",
+      "status": "merged in main 41baed1e2",
+      "memberMapping": "Member 1; verified merge history"
+    }
   ],
   "members": [
-    { "name": "Muhammad Shayan Tariq", "rollNumber": "24I-3024", "role": "Member 3" },
-    { "name": "Mahrukh Masroor", "rollNumber": "24I-0778", "role": "Member 1" },
-    { "name": "Ahmad Jamal", "rollNumber": "24I-3006", "role": "Member 2" }
+    {
+      "name": "Muhammad Shayan Tariq",
+      "rollNumber": "24I-3024",
+      "role": "Member 3"
+    },
+    {
+      "name": "Mahrukh Masroor",
+      "rollNumber": "24I-0778",
+      "role": "Member 1"
+    },
+    {
+      "name": "Ahmad Jamal",
+      "rollNumber": "24I-3006",
+      "role": "Member 2"
+    }
   ],
   "submissionStem": "Project_24I-3024_24I-0778_24I-3006_5A",
-  "source": "Names, roll numbers, section, deadline and role mapping supplied by the user on 29 November 2026"
+  "source": "Names, roll numbers, section, deadline and role mapping supplied by the user on 29 November 2026",
+  "integrationPullRequest": {
+    "url": "https://github.com/Shayan-Tariq185/SQE-InvenTree/pull/15",
+    "verifiedFix": "3ba34ef0c5ace781118f1afafd8f6f9e7adc5275",
+    "ciRun": "https://github.com/Shayan-Tariq185/SQE-InvenTree/actions/runs/46273425914",
+    "ciAttempt": 2,
+    "ciConclusion": "success; verification, Sonar and aggregate gate",
+    "mergeStatus": "Pending actual merge; separate push rerun in progress"
+  }
 }

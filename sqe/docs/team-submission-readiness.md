@@ -1,5 +1,30 @@
 # Final team submission preparation
 
+## Closing update, 29 November at 19:38 PKT
+
+Partner PRs 10 and 11 are merged in main `41baed1e2`. The user published the
+reviewed integration in PR 15, baseline-defect commit `0e8457a63`. Actual run
+46268597231 caught the expected null-part AttributeError: 50 passed, one failed,
+12 subtests passed. After switching the same repository to public, requiring the
+SQE gate and obtaining Ahmad's approval, the supplied screenshot shows required
+failed checks still blocking merge. The fix is now published as `3ba34ef0c`; its
+new CI run is active and not yet a passing-after result. Public API snapshots are
+saved under `sqe/evidence/ci/pr15-public-observation-01/`.
+
+The selected hand CFG is now shipment readiness, not the larger allocation
+validator. Shayan's revised original photograph is retained and visually reviewed:
+15 nodes, 19 edges, complexity 6 with explicit raises entering the catch handler.
+The actual Sonar function value remains pending.
+
+The current 38-page PDF draft embeds the corrected hand drawing, both real
+workflow outcomes, before/after Lighthouse captures and supplied Sonar screenshots.
+All pages were rendered and visually reviewed; link validation finds no missing
+paths. Original CI screenshots from chat still need local image files for embedding.
+Sonar configuration/passing-after CI, human effort/registration confirmation,
+human-written GitHub defects and final PDF/committed ZIP remain pending. A public
+issues API read returned no non-PR issues at this observation; local findings are
+not misrepresented as filed GitHub defects.
+
 ## Accepted local verification, 29 November at 18:12 PKT
 
 `team-final-03` passed **33/33 in one run, no retries**. The final audit confirms all

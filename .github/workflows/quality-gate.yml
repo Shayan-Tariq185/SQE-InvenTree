@@ -4,7 +4,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: [main, 'member1/**', 'member3/**', 'm2/**']
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -50,6 +50,8 @@ jobs:
           node sqe/scripts/export-member1-coverage.mjs "$SQE_CI_LABEL-unit"
           node sqe/scripts/summarize-member1-coverage.mjs "$SQE_CI_LABEL-unit" --allow-documented-defense
           node sqe/scripts/prepare-sonar-coverage.mjs "$SQE_CI_LABEL-unit"
+      - name: Verify Sonar exporter branch and PR context
+        run: node sqe/scripts/test-sonar-export-context.mjs ci-${{ github.run_id }}-${{ github.run_attempt }}-sonar-context
       - name: Execute all scoped mutants and enforce reviewed score
         run: node sqe/scripts/run-member1-mutation.mjs final "$SQE_CI_LABEL-mutation" --review
       - name: Run Cosmic Ray in an isolated copy and enforce its scoped score

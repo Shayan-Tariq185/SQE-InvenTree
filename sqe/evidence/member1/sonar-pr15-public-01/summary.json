@@ -1,0 +1,92 @@
+{
+  "capturedAt": "2026-11-29T15:35:18.125Z",
+  "project": "mahrukh-m_SQE-InvenTree",
+  "pullRequest": "15",
+  "scope": "Public read of the specified PR analysis; project/analyses metadata remains default-branch context. Correlate with the actual CI run and revision.",
+  "metrics": {
+    "complexity": null,
+    "cognitive_complexity": null,
+    "duplicated_lines_density": null,
+    "code_smells": null,
+    "bugs": null,
+    "vulnerabilities": null,
+    "coverage": null,
+    "sqale_index": null,
+    "sqale_rating": null,
+    "reliability_rating": null,
+    "security_rating": null,
+    "ncloc": null
+  },
+  "requests": [
+    {
+      "file": "project.json",
+      "httpStatus": 404
+    },
+    {
+      "file": "analyses.json",
+      "httpStatus": 404
+    },
+    {
+      "file": "quality-gate.json",
+      "httpStatus": 404
+    },
+    {
+      "file": "measure-complexity.json",
+      "httpStatus": 404
+    },
+    {
+      "file": "measure-cognitive_complexity.json",
+      "httpStatus": 404
+    },
+    {
+      "file": "measure-duplicated_lines_density.json",
+      "httpStatus": 404
+    },
+    {
+      "file": "measure-code_smells.json",
+      "httpStatus": 404
+    },
+    {
+      "file": "measure-bugs.json",
+      "httpStatus": 404
+    },
+    {
+      "file": "measure-vulnerabilities.json",
+      "httpStatus": 404
+    },
+    {
+      "file": "measure-coverage.json",
+      "httpStatus": 404
+    },
+    {
+      "file": "measure-sqale_index.json",
+      "httpStatus": 404
+    },
+    {
+      "file": "measure-sqale_rating.json",
+      "httpStatus": 404
+    },
+    {
+      "file": "measure-reliability_rating.json",
+      "httpStatus": 404
+    },
+    {
+      "file": "measure-security_rating.json",
+      "httpStatus": 404
+    },
+    {
+      "file": "measure-ncloc.json",
+      "httpStatus": 404
+    },
+    {
+      "file": "file-complexity.json",
+      "httpStatus": 404
+    },
+    {
+      "file": "complex-function-issues.json",
+      "httpStatus": 200
+    }
+  ],
+  "allRequestsSucceeded": false,
+  "limitations": "Missing metrics remain null. File totals are not function complexity. Paging limits apply. Historical versus current CI analysis must be distinguished. Inspect returned rule IDs before assuming requested issue filters were honoured."
+}

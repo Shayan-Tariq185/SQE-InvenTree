@@ -1,0 +1,133 @@
+{
+  "capturedAt": "2026-11-29T15:10:39.518Z",
+  "project": "mahrukh-m_SQE-InvenTree",
+  "scope": "Latest public project/default-branch analysis as returned by Sonar; inspect analyses.json for exact revision/date. This is not execution of CI analysis or a passing-after gate demonstration.",
+  "metrics": {
+    "complexity": {
+      "metric": "complexity",
+      "value": "27450"
+    },
+    "cognitive_complexity": {
+      "metric": "cognitive_complexity",
+      "value": "18527",
+      "bestValue": false
+    },
+    "duplicated_lines_density": {
+      "metric": "duplicated_lines_density",
+      "value": "6.0",
+      "bestValue": false
+    },
+    "code_smells": {
+      "metric": "code_smells",
+      "value": "196",
+      "bestValue": false
+    },
+    "bugs": {
+      "metric": "bugs",
+      "value": "154",
+      "bestValue": false
+    },
+    "vulnerabilities": {
+      "metric": "vulnerabilities",
+      "value": "58",
+      "bestValue": false
+    },
+    "coverage": null,
+    "sqale_index": {
+      "metric": "sqale_index",
+      "value": "2150",
+      "bestValue": false
+    },
+    "sqale_rating": {
+      "metric": "sqale_rating",
+      "value": "1.0",
+      "bestValue": true
+    },
+    "reliability_rating": {
+      "metric": "reliability_rating",
+      "value": "5.0",
+      "bestValue": false
+    },
+    "security_rating": {
+      "metric": "security_rating",
+      "value": "5.0",
+      "bestValue": false
+    },
+    "ncloc": {
+      "metric": "ncloc",
+      "value": "246274"
+    }
+  },
+  "requests": [
+    {
+      "file": "project.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "analyses.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "quality-gate.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-complexity.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-cognitive_complexity.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-duplicated_lines_density.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-code_smells.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-bugs.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-vulnerabilities.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-coverage.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-sqale_index.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-sqale_rating.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-reliability_rating.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-security_rating.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-ncloc.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "file-complexity.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "complex-function-issues.json",
+      "httpStatus": 200
+    }
+  ],
+  "allRequestsSucceeded": true,
+  "limitations": "Missing metrics remain null. File totals are not function complexity. Paging limits apply. Historical versus current CI analysis must be distinguished."
+}

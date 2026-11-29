@@ -1,0 +1,13 @@
+{
+  "requestedAt": "2026-11-29T15:35:15.241Z",
+  "url": "https://sonarcloud.io/api/measures/component?component=mahrukh-m_SQE-InvenTree&metricKeys=duplicated_lines_density&pullRequest=15",
+  "httpStatus": 404,
+  "authentication": "none; public project read",
+  "body": {
+    "errors": [
+      {
+        "msg": "Project doesn't exist"
+      }
+    ]
+  }
+}

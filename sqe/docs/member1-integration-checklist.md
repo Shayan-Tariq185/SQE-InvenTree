@@ -29,8 +29,11 @@ execution to Mahrukh. No Git mutation is performed by the assistant.
   raw scoped coverage 136/137 statements and 55/56 branches. The one defensive path
   retains a source-bound explanation; raw measurements are not relabelled 100%.
 - [x] Actual-source decision inventory, manual complexity and MCC/MC/DC mappings.
-- [ ] Team draws/reviews the hand CFG and confirms graph counts before submission,
-  as requested by Shayan. The explanatory Mermaid diagram collapses some decisions.
+- [x] Shayan supplied and corrected a hand CFG for the smaller shipment readiness
+  function. Revised photo `sqe/evidence/cfg/hand-drawn-02/original.jpeg` was reviewed:
+  15 labelled nodes, 19 edges, complexity 6 under the explicit-raise convention.
+  The real Sonar function comparison remains pending; this is a changed function
+  choice, not the earlier allocation-validator complexity 15.
 - [x] Custom mutation: complete inventory 62, initial 37 detected, final 55 detected;
   targeted retest subsequently kills three of seven survivors. Preserve separate runs.
 - [x] Named tool Cosmic Ray 8.9.0: all 13 preselected in-scope comparison mutants killed;

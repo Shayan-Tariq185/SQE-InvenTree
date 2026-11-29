@@ -1,0 +1,13 @@
+{
+  "requestedAt": "2026-11-29T15:35:13.651Z",
+  "url": "https://sonarcloud.io/api/components/show?component=mahrukh-m_SQE-InvenTree",
+  "httpStatus": 404,
+  "authentication": "none; public project read",
+  "body": {
+    "errors": [
+      {
+        "msg": "Project doesn't exist"
+      }
+    ]
+  }
+}
