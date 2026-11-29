@@ -1,7 +1,10 @@
+> INTEGRATION REVIEW: historical submitted narrative; numerical results and example IDs below are not accepted execution evidence.
+> Accepted execution: ../../sqe/evidence/member1/m1-final-07/ (51 pytest tests plus 12 subtests). Coverage and actual-source decision mappings are in ../../sqe/docs/member1-coverage-review.md and ../../sqe/docs/member1-source-decisions.md.
+
 # White-Box Unit Tests, MCC, and MC/DC Coverage
 
-**Role:** Member 1 (M1)  
-**Test Suite Path:** `tests/team/m1/unit/`  
+**Role:** Member 1 (M1)
+**Test Suite Path:** `tests/team/m1/unit/`
 **Test Matrix Convention:** `UT-BR<Rule>-<Number>` and `UT-D<Decision>-R<Row>`
 
 ---

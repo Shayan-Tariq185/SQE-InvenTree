@@ -1,0 +1,15 @@
+SQE_MUTATION_SOURCE={"order": {"path": "/sqe-data/m1-cosmic-01/work/order/models.py", "sha256": "29f27650397a41428a92f7ff0b9e8651600cda3b6a14f57c5a5666fce960455d"}, "stock": {"path": "/sqe-data/m1-cosmic-01/work/stock/models.py", "sha256": "9e170700c5f5397033a9dc72af43e05ea23ce1a398f0f5edbf505bce0888e869"}}
+................................................             [100%]
+=============================== warnings summary ===============================
+../../../root/.local/lib/python3.14/site-packages/stdimage/models.py:22
+  /root/.local/lib/python3.14/site-packages/stdimage/models.py:22: DeprecationWarning: The django-stdimage is deprecated in favor of django-pictures.
+  Migration instructions are available in the README:
+  https://github.com/codingjoe/django-stdimage#migration-instructions
+    warnings.warn(
+
+../../../root/.local/lib/python3.14/site-packages/weasyprint/text/ffi.py:528
+  /root/.local/lib/python3.14/site-packages/weasyprint/text/ffi.py:528: DeprecationWarning: HarfBuzz-Subset will be required by future versions of WeasyPrint. Please install this library with your package manager.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+48 passed, 2 warnings, 12 subtests passed in 125.27s (0:02:05)

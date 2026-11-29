@@ -12,6 +12,8 @@ targets:
       - SalesOrderAllocation.complete_allocation
       - SalesOrderShipment.complete_shipment
       - SalesOrderShipment.is_complete
+      - SalesOrderShipment.check_can_complete
+      - SalesOrderShipment.complete_allocations
 
   - file: stock/models.py
     functions:

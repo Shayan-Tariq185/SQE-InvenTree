@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {execFileSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+const root=fileURLToPath(new URL('../../',import.meta.url));
+const output=path.join(root,'sqe/evidence/member1/source-analysis-01.json');
+if(fs.existsSync(output))throw Error('Evidence already exists');
+const result=execFileSync('docker',['compose','-f','sqe/compose.yml','exec','-T','server','python','sqe/scripts/analyze-member1-source.py'],{cwd:root,encoding:'utf8'});
+const parsed=JSON.parse(result);
+fs.writeFileSync(output,result,{flag:'wx'});
+console.log(`Recorded ${parsed.function}: complexity ${parsed.complexity}, source ${parsed.sha256}`);

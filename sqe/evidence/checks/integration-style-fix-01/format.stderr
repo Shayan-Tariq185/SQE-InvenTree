@@ -1,0 +1,16 @@
+ Container sqe-member3-server-run-8bb5bd108cb1 Creating 
+ Container sqe-member3-server-run-8bb5bd108cb1 Created 
+error: Failed to write sqe/scripts/analyze-member1-source.py: Read-only file system (os error 30)
+error: Failed to write sqe/scripts/bootstrap.py: Read-only file system (os error 30)
+error: Failed to write sqe/scripts/check-team-workflow.py: Read-only file system (os error 30)
+error: Failed to write sqe/scripts/cosmic-member1.py: Read-only file system (os error 30)
+error: Failed to write sqe/scripts/export-cosmic-reports.py: Read-only file system (os error 30)
+error: Failed to write sqe/scripts/inventory-scenarios.py: Read-only file system (os error 30)
+error: Failed to write sqe/scripts/mutation-integration.py: Read-only file system (os error 30)
+error: Failed to write sqe/scripts/scenario.py: Read-only file system (os error 30)
+error: Failed to write sqe/scripts/security-config.py: Read-only file system (os error 30)
+error: Failed to write sqe/scripts/server.py: Read-only file system (os error 30)
+error: Failed to write tools/func_coverage.py: Read-only file system (os error 30)
+error: Failed to write tools/mutation/analyse_survivors.py: Read-only file system (os error 30)
+error: Failed to write tools/mutation/custom_ops.py: Read-only file system (os error 30)
+

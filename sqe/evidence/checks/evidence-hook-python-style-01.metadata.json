@@ -1,0 +1,21 @@
+{
+  "command": "docker",
+  "args": [
+    "compose",
+    "-f",
+    "compose.yml",
+    "exec",
+    "-T",
+    "server",
+    "/sqe-data/team-lint-deps/bin/ruff",
+    "check",
+    "--no-cache",
+    "--preview",
+    "sqe/scripts/check-evidence-hooks.py"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-29T09:30:32.414Z",
+  "finished": "2026-11-29T09:30:32.768Z",
+  "exitCode": 1,
+  "signal": null
+}

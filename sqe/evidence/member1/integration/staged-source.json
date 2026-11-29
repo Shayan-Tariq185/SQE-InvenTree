@@ -1,0 +1,33 @@
+{
+  "head": "8d1718ae71c4d3e8999513bb1458065db74342f7",
+  "added": [
+    "docs/m1/01_source_mapping.md",
+    "docs/m1/02_sonar_and_complexity.md",
+    "docs/m1/03_unit_tests_mcc_mcdc.md",
+    "docs/m1/04_mutation.md",
+    "docs/m1/05_ci_quality_gates.md",
+    "docs/m1/06_browser_use_cases.md",
+    "docs/m1/ai_use.md",
+    "docs/m1/coverage_scope.yml",
+    "tests/team/__init__.py",
+    "tests/team/m1/__init__.py",
+    "tests/team/m1/browser/fixtures.ts",
+    "tests/team/m1/browser/test_uc_m1_1_allocate.spec.ts",
+    "tests/team/m1/browser/test_uc_m1_2_complete_shipment.spec.ts",
+    "tests/team/m1/helpers/__init__.py",
+    "tests/team/m1/helpers/factories.py",
+    "tests/team/m1/unit/__init__.py",
+    "tests/team/m1/unit/test_allocation_rules.py",
+    "tests/team/m1/unit/test_br2_part_validation.py",
+    "tests/team/m1/unit/test_mcc_mcdc_allocation.py",
+    "tests/team/m1/unit/test_shipment_complete_rules.py",
+    "tools/func_coverage.py",
+    "tools/mutation/analyse_survivors.py",
+    "tools/mutation/custom_ops.py",
+    "tools/mutation/run_mutation.sh",
+    "tools/mutation/run_tests.sh",
+    "tools/verify_fresh_clone.sh"
+  ],
+  "recordedAt": "2026-11-29T06:18:02.468Z",
+  "purpose": "Local integration verification; original M1 authorship retained. No Git mutation."
+}

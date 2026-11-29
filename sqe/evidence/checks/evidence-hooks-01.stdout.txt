@@ -1,0 +1,9 @@
+{
+  "kind": "Local pre-commit configuration audit; not a GitHub or secret-scan run",
+  "checks": {
+    "generated_artifacts_preserved": true,
+    "authored_source_still_checked": true,
+    "secret_scanner_still_covers_artifacts": true
+  },
+  "passed": true
+}

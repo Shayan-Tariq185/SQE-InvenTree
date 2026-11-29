@@ -1,0 +1,16 @@
+{
+  "started": "2026-11-29T08:50:02.111Z",
+  "finished": "2026-11-29T08:52:34.579Z",
+  "command": [
+    "docker",
+    "compose",
+    "-f",
+    "sqe/compose.yml",
+    "exec",
+    "-T",
+    "server",
+    "python",
+    "sqe/tests/member2/test_m2_api.py"
+  ],
+  "exitCode": 0
+}

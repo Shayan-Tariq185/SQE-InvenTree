@@ -1,0 +1,73 @@
+{
+  "kind": "Read-only checks; no source formatting changed",
+  "results": [
+    {
+      "name": "ruff-check",
+      "started": "2026-11-29T07:31:49.893Z",
+      "finished": "2026-11-29T07:31:50.589Z",
+      "exitCode": 1,
+      "command": [
+        "docker",
+        "compose",
+        "-f",
+        "sqe/compose.yml",
+        "exec",
+        "-T",
+        "server",
+        "/sqe-data/team-lint-deps/bin/ruff",
+        "check",
+        "--no-cache",
+        "--force-exclude",
+        "--preview",
+        "--output-format",
+        "json",
+        "sqe/scripts",
+        "tools",
+        "tests/team/m1",
+        "src/backend/InvenTree/order/models.py"
+      ],
+      "issueCount": 64,
+      "rules": {
+        "I001": 13,
+        "F401": 6,
+        "DOC402": 1,
+        "D103": 7,
+        "C408": 1,
+        "D205": 6,
+        "D212": 11,
+        "D415": 2,
+        "PLW1510": 2,
+        "RUF002": 4,
+        "D107": 3,
+        "D102": 6,
+        "B033": 1,
+        "RUF005": 1
+      }
+    },
+    {
+      "name": "ruff-format",
+      "started": "2026-11-29T07:31:50.592Z",
+      "finished": "2026-11-29T07:31:51.167Z",
+      "exitCode": 1,
+      "command": [
+        "docker",
+        "compose",
+        "-f",
+        "sqe/compose.yml",
+        "exec",
+        "-T",
+        "server",
+        "/sqe-data/team-lint-deps/bin/ruff",
+        "format",
+        "--no-cache",
+        "--check",
+        "--force-exclude",
+        "--preview",
+        "sqe/scripts",
+        "tools",
+        "tests/team/m1",
+        "src/backend/InvenTree/order/models.py"
+      ]
+    }
+  ]
+}

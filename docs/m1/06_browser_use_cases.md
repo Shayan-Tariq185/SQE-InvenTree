@@ -1,7 +1,10 @@
+> INTEGRATION REVIEW: historical submitted narrative; numerical results and example IDs below are not accepted execution evidence.
+> Historical duplicate goals are superseded by ../../sqe/docs/member1-use-cases.md and sqe/tests/member1. Use execution evidence rather than this document to determine passing status.
+
 # Browser Use-Case Specifications & Playwright Implementation
 
-**Role:** Member 1 (M1)  
-**Automated Suite:** Playwright (`tests/team/m1/browser/`)  
+**Role:** Member 1 (M1)
+**Automated Suite:** Playwright (`tests/team/m1/browser/`)
 **Scope:** Workflow 1 (Stock Allocation) and Workflow 2 (Shipment Completion)
 
 ---

@@ -78,7 +78,7 @@ class TestMccAllocationDecision(TestCase):
             item = StockItem.objects.create(
                 part=self.ctx.wrong_part,
                 location=self.ctx.location,
-                quantity=15,
+                quantity=10,
             )
         else:
             item = self.ctx.stock_item

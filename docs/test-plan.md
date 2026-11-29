@@ -1,9 +1,17 @@
 # SQE Project Master Test Plan
 
-**Project:** InvenTree Open-Source Inventory Management System  
-**Lead Author:** Member 1 (M1 - Code Quality, White-Box Testing, CI/CD)  
-**Contributors:** Member 2 (M2 - API, Generator, Recovery), Member 3 (M3 - Browser, Security, A11y)  
-**Baseline Commit:** Tracked in `docs/BASELINE_COMMIT.txt`  
+> INTEGRATION REVIEW, 29 November: this is the original proposed M1 plan, not an
+> acceptance report. Its numerical "Actual Hours" column (105 hours total) has not
+> been confirmed by the member or a time record and is not accepted as measured
+> actual effort. Original values remain for provenance. Use the current team plan,
+> crosswalk and observed metrics under sqe/docs. SQLite/upstream-pass assumptions,
+> risk scales and proposed exit criteria below must not be mistaken for executed
+> PostgreSQL results or enforced GitHub checks. Current release recommendation is HOLD.
+
+**Project:** InvenTree Open-Source Inventory Management System
+**Lead Author:** Member 1 (M1 - Code Quality, White-Box Testing, CI/CD)
+**Contributors:** Member 2 (M2 - API, Generator, Recovery), Member 3 (M3 - Browser, Security, A11y)
+**Baseline Commit:** Tracked in `docs/BASELINE_COMMIT.txt`
 **License:** MIT
 
 ---

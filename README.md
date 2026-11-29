@@ -1,3 +1,13 @@
+## SQE course project
+
+Our three-member assessment tests stock allocation to a pending Sales Order shipment
+and completion of that shipment. Start with [the team documentation](sqe/README.md),
+[setup and execution commands](sqe/docs/run-instructions.md), and
+[current submission status](sqe/docs/team-submission-readiness.md).
+Course tests, findings, reports and public execution evidence are under `sqe/`;
+Member 1 unit tests are under `tests/team/m1/unit/`. Upstream InvenTree provenance,
+the MIT licence and baseline commit are recorded in the team documentation.
+
 <div align="center">
   <img src="assets/images/logo/inventree.png" alt="InvenTree logo" width="200" height="auto" />
   <h1>InvenTree</h1>

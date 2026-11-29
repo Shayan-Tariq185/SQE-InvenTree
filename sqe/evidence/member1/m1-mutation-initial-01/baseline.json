@@ -1,0 +1,11 @@
+{
+  "tests": 30,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "seconds": 28.779410314000415,
+  "failedTests": [],
+  "errorTests": [],
+  "output": "..............................\n----------------------------------------------------------------------\nRan 30 tests in 28.779s\n\nOK\n"
+}

@@ -27,11 +27,10 @@ export async function openAllocation(page: Page, data: Scenario) {
 
 export async function setAllocationQuantity(page: Page, quantity: number) {
   const input = page.getByRole('dialog').getByLabel('number-field-quantity', { exact: true });
-  // Wait for an actionable input, then keep each keyboard action tied to that input.
-  // The event probe verifies normal typing and blur retain partial/invalid values.
-  await input.click();
-  await input.press('ControlOrMeta+A');
-  await input.pressSequentially(String(quantity), { delay: 100 });
+  // Replace the value in one actionable browser operation. Separate selection and
+  // typing left the original value intact in team-final-02; never submit that value.
+  // Keyboard focus/order and Enter submission remain explicit in the main flow.
+  await input.fill(String(quantity));
   await expect(input).toHaveValue(String(quantity));
 }
 

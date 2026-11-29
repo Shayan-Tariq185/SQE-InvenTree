@@ -1,0 +1,18 @@
+{
+  "command": "docker",
+  "args": [
+    "compose",
+    "-f",
+    "compose.yml",
+    "exec",
+    "-T",
+    "server",
+    "python",
+    "sqe/scripts/check-team-workflow.py"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-29T13:17:52.626Z",
+  "finished": "2026-11-29T13:17:52.980Z",
+  "exitCode": 0,
+  "signal": null
+}

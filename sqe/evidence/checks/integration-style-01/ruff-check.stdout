@@ -1,0 +1,1746 @@
+[
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 11,
+      "row": 6
+    },
+    "filename": "/home/inventree/sqe/scripts/analyze-member1-source.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import ast\nimport hashlib\nimport json\nimport sys\nfrom pathlib import Path\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 8
+          },
+          "location": {
+            "column": 1,
+            "row": 2
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 2
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "noqa_row": 2,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "F401",
+    "end_location": {
+      "column": 11,
+      "row": 6
+    },
+    "filename": "/home/inventree/sqe/scripts/analyze-member1-source.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 1,
+            "row": 7
+          },
+          "location": {
+            "column": 1,
+            "row": 6
+          }
+        }
+      ],
+      "message": "Remove unused import: `sys`"
+    },
+    "location": {
+      "column": 8,
+      "row": 6
+    },
+    "message": "`sys` imported but unused",
+    "noqa_row": 6,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unused-import"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 33,
+      "row": 19
+    },
+    "filename": "/home/inventree/sqe/scripts/bootstrap.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "from django.conf import settings\nfrom django.contrib.auth.models import Group, User\n\nfrom allauth.account.models import EmailAddress\n\nfrom common.models import InvenTreeSetting\nfrom users.models import RuleSet, TipResult\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 21
+          },
+          "location": {
+            "column": 1,
+            "row": 15
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 15
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "noqa_row": 15,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 12,
+      "row": 5
+    },
+    "filename": "/home/inventree/sqe/scripts/check-team-workflow.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import hashlib\nimport json\nfrom pathlib import Path\n\nimport yaml\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 7
+          },
+          "location": {
+            "column": 1,
+            "row": 2
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 2
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "noqa_row": 2,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 14,
+      "row": 8
+    },
+    "filename": "/home/inventree/sqe/scripts/inventory-scenarios.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import django\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 9
+          },
+          "location": {
+            "column": 1,
+            "row": 8
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 8
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "noqa_row": 8,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 29,
+      "row": 12
+    },
+    "filename": "/home/inventree/sqe/scripts/inventory-scenarios.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "from django.conf import settings\n\nfrom order.models import SalesOrder\nfrom part.models import Part\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 14
+          },
+          "location": {
+            "column": 1,
+            "row": 10
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 10
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "noqa_row": 10,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 16,
+      "row": 19
+    },
+    "filename": "/home/inventree/sqe/scripts/mutation-integration.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import argparse\nimport ast\nimport copy\nimport hashlib\nimport inspect\nimport io\nimport json\nimport os\nimport sys\nimport textwrap\nimport time\nimport types\nimport unittest\nfrom pathlib import Path\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 21
+          },
+          "location": {
+            "column": 1,
+            "row": 6
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 6
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "noqa_row": 6,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 14,
+      "row": 24
+    },
+    "filename": "/home/inventree/sqe/scripts/mutation-integration.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import django\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 25
+          },
+          "location": {
+            "column": 1,
+            "row": 24
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 24
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "noqa_row": 24,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 35,
+      "row": 30
+    },
+    "filename": "/home/inventree/sqe/scripts/mutation-integration.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "from django.core.cache import cache\nfrom django.db import transaction\nfrom django.test.runner import DiscoverRunner\n\nfrom order.models import SalesOrderAllocation, SalesOrderShipment\nfrom stock.models import StockItem\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 32
+          },
+          "location": {
+            "column": 1,
+            "row": 26
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 26
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "noqa_row": 26,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "DOC402",
+    "end_location": {
+      "column": 86,
+      "row": 47
+    },
+    "filename": "/home/inventree/sqe/scripts/mutation-integration.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 47
+    },
+    "message": "`yield` is not documented in docstring",
+    "noqa_row": 47,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/docstring-missing-yields"
+  },
+  {
+    "cell": null,
+    "code": "D103",
+    "end_location": {
+      "column": 14,
+      "row": 77
+    },
+    "filename": "/home/inventree/sqe/scripts/mutation-integration.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 77
+    },
+    "message": "Missing docstring in public function",
+    "noqa_row": 77,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-function"
+  },
+  {
+    "cell": null,
+    "code": "D103",
+    "end_location": {
+      "column": 19,
+      "row": 87
+    },
+    "filename": "/home/inventree/sqe/scripts/mutation-integration.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 87
+    },
+    "message": "Missing docstring in public function",
+    "noqa_row": 87,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-function"
+  },
+  {
+    "cell": null,
+    "code": "D103",
+    "end_location": {
+      "column": 12,
+      "row": 148
+    },
+    "filename": "/home/inventree/sqe/scripts/mutation-integration.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 148
+    },
+    "message": "Missing docstring in public function",
+    "noqa_row": 148,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-function"
+  },
+  {
+    "cell": null,
+    "code": "F401",
+    "end_location": {
+      "column": 25,
+      "row": 8
+    },
+    "filename": "/home/inventree/sqe/scripts/scenario.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 1,
+            "row": 9
+          },
+          "location": {
+            "column": 1,
+            "row": 8
+          }
+        }
+      ],
+      "message": "Remove unused import: `pathlib.Path`"
+    },
+    "location": {
+      "column": 21,
+      "row": 8
+    },
+    "message": "`pathlib.Path` imported but unused",
+    "noqa_row": 8,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unused-import"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 50,
+      "row": 22
+    },
+    "filename": "/home/inventree/sqe/scripts/scenario.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "from django.conf import settings\nfrom django.contrib.auth.models import User\nfrom django.db import transaction\n\nfrom company.models import Company\nfrom order.models import (\n    SalesOrder,\n    SalesOrderAllocation,\n    SalesOrderLineItem,\n    SalesOrderShipment,\n)\nfrom part.models import Part\nfrom stock.models import StockItem, StockLocation\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 24
+          },
+          "location": {
+            "column": 1,
+            "row": 16
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 16
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "noqa_row": 16,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 72,
+      "row": 55
+    },
+    "filename": "/home/inventree/sqe/scripts/scenario.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'name': name, 'customer': customer.pk, 'part': part.pk, 'location': location.pk,\n                      'stock': stock.pk, 'order': order.pk, 'line': line.pk, 'shipment': shipment.pk,\n                      'required': args.required, 'initial_stock': args.stock}",
+          "end_location": {
+            "column": 72,
+            "row": 55
+          },
+          "location": {
+            "column": 18,
+            "row": 53
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 18,
+      "row": 53
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "noqa_row": 53,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 14,
+      "row": 8
+    },
+    "filename": "/home/inventree/sqe/scripts/security-config.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import django\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 9
+          },
+          "location": {
+            "column": 1,
+            "row": 8
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 8
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "noqa_row": 8,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 25,
+      "row": 10
+    },
+    "filename": "/home/inventree/sqe/scripts/server.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import hashlib\nimport json\nimport os\nimport shutil\nimport subprocess\nimport sys\nfrom datetime import datetime, timezone\nfrom pathlib import Path\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 12
+          },
+          "location": {
+            "column": 1,
+            "row": 3
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 3
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "noqa_row": 3,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "D205",
+    "end_location": {
+      "column": 4,
+      "row": 23
+    },
+    "filename": "/home/inventree/tools/func_coverage.py",
+    "fix": null,
+    "location": {
+      "column": 1,
+      "row": 2
+    },
+    "message": "1 blank line required between summary line and description",
+    "noqa_row": 23,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-summary"
+  },
+  {
+    "cell": null,
+    "code": "D212",
+    "end_location": {
+      "column": 4,
+      "row": 23
+    },
+    "filename": "/home/inventree/tools/func_coverage.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 1,
+            "row": 3
+          },
+          "location": {
+            "column": 4,
+            "row": 2
+          }
+        }
+      ],
+      "message": "Remove whitespace after opening quotes"
+    },
+    "location": {
+      "column": 1,
+      "row": 2
+    },
+    "message": "Multi-line docstring summary should start at the first line",
+    "noqa_row": 23,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multi-line-summary-first-line"
+  },
+  {
+    "cell": null,
+    "code": "D205",
+    "end_location": {
+      "column": 8,
+      "row": 45
+    },
+    "filename": "/home/inventree/tools/func_coverage.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 38
+    },
+    "message": "1 blank line required between summary line and description",
+    "noqa_row": 45,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-summary"
+  },
+  {
+    "cell": null,
+    "code": "D212",
+    "end_location": {
+      "column": 8,
+      "row": 45
+    },
+    "filename": "/home/inventree/tools/func_coverage.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 5,
+            "row": 39
+          },
+          "location": {
+            "column": 8,
+            "row": 38
+          }
+        }
+      ],
+      "message": "Remove whitespace after opening quotes"
+    },
+    "location": {
+      "column": 5,
+      "row": 38
+    },
+    "message": "Multi-line docstring summary should start at the first line",
+    "noqa_row": 45,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multi-line-summary-first-line"
+  },
+  {
+    "cell": null,
+    "code": "D205",
+    "end_location": {
+      "column": 8,
+      "row": 70
+    },
+    "filename": "/home/inventree/tools/func_coverage.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 67
+    },
+    "message": "1 blank line required between summary line and description",
+    "noqa_row": 70,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-summary"
+  },
+  {
+    "cell": null,
+    "code": "D212",
+    "end_location": {
+      "column": 8,
+      "row": 70
+    },
+    "filename": "/home/inventree/tools/func_coverage.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 5,
+            "row": 68
+          },
+          "location": {
+            "column": 8,
+            "row": 67
+          }
+        }
+      ],
+      "message": "Remove whitespace after opening quotes"
+    },
+    "location": {
+      "column": 5,
+      "row": 67
+    },
+    "message": "Multi-line docstring summary should start at the first line",
+    "noqa_row": 70,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multi-line-summary-first-line"
+  },
+  {
+    "cell": null,
+    "code": "D103",
+    "end_location": {
+      "column": 9,
+      "row": 121
+    },
+    "filename": "/home/inventree/tools/func_coverage.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 121
+    },
+    "message": "Missing docstring in public function",
+    "noqa_row": 121,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-function"
+  },
+  {
+    "cell": null,
+    "code": "D212",
+    "end_location": {
+      "column": 4,
+      "row": 10
+    },
+    "filename": "/home/inventree/tools/mutation/analyse_survivors.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 1,
+            "row": 2
+          },
+          "location": {
+            "column": 4,
+            "row": 1
+          }
+        }
+      ],
+      "message": "Remove whitespace after opening quotes"
+    },
+    "location": {
+      "column": 1,
+      "row": 1
+    },
+    "message": "Multi-line docstring summary should start at the first line",
+    "noqa_row": 10,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multi-line-summary-first-line"
+  },
+  {
+    "cell": null,
+    "code": "D415",
+    "end_location": {
+      "column": 4,
+      "row": 10
+    },
+    "filename": "/home/inventree/tools/mutation/analyse_survivors.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": ".",
+          "end_location": {
+            "column": 36,
+            "row": 2
+          },
+          "location": {
+            "column": 36,
+            "row": 2
+          }
+        }
+      ],
+      "message": "Add closing punctuation"
+    },
+    "location": {
+      "column": 1,
+      "row": 1
+    },
+    "message": "First line should end with a period, question mark, or exclamation point",
+    "noqa_row": 10,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/missing-terminal-punctuation"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 25,
+      "row": 15
+    },
+    "filename": "/home/inventree/tools/mutation/analyse_survivors.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import argparse\nimport json\nimport sys\nfrom pathlib import Path\n\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 18
+          },
+          "location": {
+            "column": 1,
+            "row": 12
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 12
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "noqa_row": 12,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "PLW1510",
+    "end_location": {
+      "column": 28,
+      "row": 21
+    },
+    "filename": "/home/inventree/tools/mutation/analyse_survivors.py",
+    "fix": {
+      "applicability": "displayonly",
+      "edits": [
+        {
+          "content": "check=False, ",
+          "end_location": {
+            "column": 9,
+            "row": 23
+          },
+          "location": {
+            "column": 9,
+            "row": 23
+          }
+        }
+      ],
+      "message": "Add explicit `check=False`"
+    },
+    "location": {
+      "column": 14,
+      "row": 21
+    },
+    "message": "`subprocess.run` without explicit `check` argument",
+    "noqa_row": 21,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/subprocess-run-without-check"
+  },
+  {
+    "cell": null,
+    "code": "D103",
+    "end_location": {
+      "column": 16,
+      "row": 34
+    },
+    "filename": "/home/inventree/tools/mutation/analyse_survivors.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 34
+    },
+    "message": "Missing docstring in public function",
+    "noqa_row": 34,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-function"
+  },
+  {
+    "cell": null,
+    "code": "D103",
+    "end_location": {
+      "column": 18,
+      "row": 41
+    },
+    "filename": "/home/inventree/tools/mutation/analyse_survivors.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 41
+    },
+    "message": "Missing docstring in public function",
+    "noqa_row": 41,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-function"
+  },
+  {
+    "cell": null,
+    "code": "D205",
+    "end_location": {
+      "column": 8,
+      "row": 55
+    },
+    "filename": "/home/inventree/tools/mutation/analyse_survivors.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 52
+    },
+    "message": "1 blank line required between summary line and description",
+    "noqa_row": 55,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-summary"
+  },
+  {
+    "cell": null,
+    "code": "D212",
+    "end_location": {
+      "column": 8,
+      "row": 55
+    },
+    "filename": "/home/inventree/tools/mutation/analyse_survivors.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 5,
+            "row": 53
+          },
+          "location": {
+            "column": 8,
+            "row": 52
+          }
+        }
+      ],
+      "message": "Remove whitespace after opening quotes"
+    },
+    "location": {
+      "column": 5,
+      "row": 52
+    },
+    "message": "Multi-line docstring summary should start at the first line",
+    "noqa_row": 55,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multi-line-summary-first-line"
+  },
+  {
+    "cell": null,
+    "code": "D415",
+    "end_location": {
+      "column": 8,
+      "row": 55
+    },
+    "filename": "/home/inventree/tools/mutation/analyse_survivors.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": ".",
+          "end_location": {
+            "column": 74,
+            "row": 54
+          },
+          "location": {
+            "column": 74,
+            "row": 54
+          }
+        }
+      ],
+      "message": "Add closing punctuation"
+    },
+    "location": {
+      "column": 5,
+      "row": 52
+    },
+    "message": "First line should end with a period, question mark, or exclamation point",
+    "noqa_row": 55,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/missing-terminal-punctuation"
+  },
+  {
+    "cell": null,
+    "code": "RUF002",
+    "end_location": {
+      "column": 31,
+      "row": 53
+    },
+    "filename": "/home/inventree/tools/mutation/analyse_survivors.py",
+    "fix": null,
+    "location": {
+      "column": 30,
+      "row": 53
+    },
+    "message": "Docstring contains ambiguous `–` (EN DASH). Did you mean `-` (HYPHEN-MINUS)?",
+    "noqa_row": 55,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/ambiguous-unicode-character-docstring"
+  },
+  {
+    "cell": null,
+    "code": "D103",
+    "end_location": {
+      "column": 9,
+      "row": 69
+    },
+    "filename": "/home/inventree/tools/mutation/analyse_survivors.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 69
+    },
+    "message": "Missing docstring in public function",
+    "noqa_row": 69,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-function"
+  },
+  {
+    "cell": null,
+    "code": "D212",
+    "end_location": {
+      "column": 4,
+      "row": 19
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 1,
+            "row": 2
+          },
+          "location": {
+            "column": 4,
+            "row": 1
+          }
+        }
+      ],
+      "message": "Remove whitespace after opening quotes"
+    },
+    "location": {
+      "column": 1,
+      "row": 1
+    },
+    "message": "Multi-line docstring summary should start at the first line",
+    "noqa_row": 19,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multi-line-summary-first-line"
+  },
+  {
+    "cell": null,
+    "code": "RUF002",
+    "end_location": {
+      "column": 26,
+      "row": 5
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 25,
+      "row": 5
+    },
+    "message": "Docstring contains ambiguous `–` (EN DASH). Did you mean `-` (HYPHEN-MINUS)?",
+    "noqa_row": 19,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/ambiguous-unicode-character-docstring"
+  },
+  {
+    "cell": null,
+    "code": "RUF002",
+    "end_location": {
+      "column": 26,
+      "row": 6
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 25,
+      "row": 6
+    },
+    "message": "Docstring contains ambiguous `–` (EN DASH). Did you mean `-` (HYPHEN-MINUS)?",
+    "noqa_row": 19,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/ambiguous-unicode-character-docstring"
+  },
+  {
+    "cell": null,
+    "code": "RUF002",
+    "end_location": {
+      "column": 26,
+      "row": 7
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 25,
+      "row": 7
+    },
+    "message": "Docstring contains ambiguous `–` (EN DASH). Did you mean `-` (HYPHEN-MINUS)?",
+    "noqa_row": 19,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/ambiguous-unicode-character-docstring"
+  },
+  {
+    "cell": null,
+    "code": "I001",
+    "end_location": {
+      "column": 25,
+      "row": 29
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "import argparse\nimport ast\nimport json\nimport os\nimport shutil\nimport subprocess\nimport sys\nimport tempfile\nfrom pathlib import Path\n\n",
+          "end_location": {
+            "column": 1,
+            "row": 31
+          },
+          "location": {
+            "column": 1,
+            "row": 21
+          }
+        }
+      ],
+      "message": "Organize imports"
+    },
+    "location": {
+      "column": 1,
+      "row": 21
+    },
+    "message": "Import block is un-sorted or un-formatted",
+    "noqa_row": 21,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unsorted-imports"
+  },
+  {
+    "cell": null,
+    "code": "F401",
+    "end_location": {
+      "column": 11,
+      "row": 22
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 1,
+            "row": 23
+          },
+          "location": {
+            "column": 1,
+            "row": 22
+          }
+        }
+      ],
+      "message": "Remove unused import: `sys`"
+    },
+    "location": {
+      "column": 8,
+      "row": 22
+    },
+    "message": "`sys` imported but unused",
+    "noqa_row": 22,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unused-import"
+  },
+  {
+    "cell": null,
+    "code": "F401",
+    "end_location": {
+      "column": 10,
+      "row": 23
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 1,
+            "row": 24
+          },
+          "location": {
+            "column": 1,
+            "row": 23
+          }
+        }
+      ],
+      "message": "Remove unused import: `os`"
+    },
+    "location": {
+      "column": 8,
+      "row": 23
+    },
+    "message": "`os` imported but unused",
+    "noqa_row": 23,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unused-import"
+  },
+  {
+    "cell": null,
+    "code": "F401",
+    "end_location": {
+      "column": 14,
+      "row": 25
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 1,
+            "row": 26
+          },
+          "location": {
+            "column": 1,
+            "row": 25
+          }
+        }
+      ],
+      "message": "Remove unused import: `shutil`"
+    },
+    "location": {
+      "column": 8,
+      "row": 25
+    },
+    "message": "`shutil` imported but unused",
+    "noqa_row": 25,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unused-import"
+  },
+  {
+    "cell": null,
+    "code": "F401",
+    "end_location": {
+      "column": 16,
+      "row": 28
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 1,
+            "row": 29
+          },
+          "location": {
+            "column": 1,
+            "row": 28
+          }
+        }
+      ],
+      "message": "Remove unused import: `tempfile`"
+    },
+    "location": {
+      "column": 8,
+      "row": 28
+    },
+    "message": "`tempfile` imported but unused",
+    "noqa_row": 28,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unused-import"
+  },
+  {
+    "cell": null,
+    "code": "D212",
+    "end_location": {
+      "column": 8,
+      "row": 58
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 5,
+            "row": 50
+          },
+          "location": {
+            "column": 8,
+            "row": 49
+          }
+        }
+      ],
+      "message": "Remove whitespace after opening quotes"
+    },
+    "location": {
+      "column": 5,
+      "row": 49
+    },
+    "message": "Multi-line docstring summary should start at the first line",
+    "noqa_row": 58,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multi-line-summary-first-line"
+  },
+  {
+    "cell": null,
+    "code": "D107",
+    "end_location": {
+      "column": 17,
+      "row": 67
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 67
+    },
+    "message": "Missing docstring in `__init__`",
+    "noqa_row": 67,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-init"
+  },
+  {
+    "cell": null,
+    "code": "D102",
+    "end_location": {
+      "column": 22,
+      "row": 72
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 72
+    },
+    "message": "Missing docstring in public method",
+    "noqa_row": 72,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-method"
+  },
+  {
+    "cell": null,
+    "code": "D102",
+    "end_location": {
+      "column": 19,
+      "row": 82
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 82
+    },
+    "message": "Missing docstring in public method",
+    "noqa_row": 82,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-method"
+  },
+  {
+    "cell": null,
+    "code": "D212",
+    "end_location": {
+      "column": 8,
+      "row": 99
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 5,
+            "row": 90
+          },
+          "location": {
+            "column": 8,
+            "row": 89
+          }
+        }
+      ],
+      "message": "Remove whitespace after opening quotes"
+    },
+    "location": {
+      "column": 5,
+      "row": 89
+    },
+    "message": "Multi-line docstring summary should start at the first line",
+    "noqa_row": 99,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multi-line-summary-first-line"
+  },
+  {
+    "cell": null,
+    "code": "D107",
+    "end_location": {
+      "column": 17,
+      "row": 101
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 101
+    },
+    "message": "Missing docstring in `__init__`",
+    "noqa_row": 101,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-init"
+  },
+  {
+    "cell": null,
+    "code": "D102",
+    "end_location": {
+      "column": 21,
+      "row": 107
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 107
+    },
+    "message": "Missing docstring in public method",
+    "noqa_row": 107,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-method"
+  },
+  {
+    "cell": null,
+    "code": "D102",
+    "end_location": {
+      "column": 19,
+      "row": 131
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 131
+    },
+    "message": "Missing docstring in public method",
+    "noqa_row": 131,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-method"
+  },
+  {
+    "cell": null,
+    "code": "D212",
+    "end_location": {
+      "column": 8,
+      "row": 146
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 5,
+            "row": 139
+          },
+          "location": {
+            "column": 8,
+            "row": 138
+          }
+        }
+      ],
+      "message": "Remove whitespace after opening quotes"
+    },
+    "location": {
+      "column": 5,
+      "row": 138
+    },
+    "message": "Multi-line docstring summary should start at the first line",
+    "noqa_row": 146,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multi-line-summary-first-line"
+  },
+  {
+    "cell": null,
+    "code": "B033",
+    "end_location": {
+      "column": 49,
+      "row": 150
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 49,
+            "row": 150
+          },
+          "location": {
+            "column": 32,
+            "row": 150
+          }
+        }
+      ],
+      "message": "Remove duplicate item"
+    },
+    "location": {
+      "column": 34,
+      "row": 150
+    },
+    "message": "Sets should not contain duplicate item `\"shipment_date\"`",
+    "noqa_row": 150,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/duplicate-value"
+  },
+  {
+    "cell": null,
+    "code": "D107",
+    "end_location": {
+      "column": 17,
+      "row": 153
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 153
+    },
+    "message": "Missing docstring in `__init__`",
+    "noqa_row": 153,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-init"
+  },
+  {
+    "cell": null,
+    "code": "D102",
+    "end_location": {
+      "column": 21,
+      "row": 158
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 158
+    },
+    "message": "Missing docstring in public method",
+    "noqa_row": 158,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-method"
+  },
+  {
+    "cell": null,
+    "code": "D102",
+    "end_location": {
+      "column": 19,
+      "row": 171
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 171
+    },
+    "message": "Missing docstring in public method",
+    "noqa_row": 171,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-method"
+  },
+  {
+    "cell": null,
+    "code": "D205",
+    "end_location": {
+      "column": 8,
+      "row": 196
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 193
+    },
+    "message": "1 blank line required between summary line and description",
+    "noqa_row": 196,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-summary"
+  },
+  {
+    "cell": null,
+    "code": "D212",
+    "end_location": {
+      "column": 8,
+      "row": 196
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 5,
+            "row": 194
+          },
+          "location": {
+            "column": 8,
+            "row": 193
+          }
+        }
+      ],
+      "message": "Remove whitespace after opening quotes"
+    },
+    "location": {
+      "column": 5,
+      "row": 193
+    },
+    "message": "Multi-line docstring summary should start at the first line",
+    "noqa_row": 196,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multi-line-summary-first-line"
+  },
+  {
+    "cell": null,
+    "code": "D205",
+    "end_location": {
+      "column": 8,
+      "row": 211
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 208
+    },
+    "message": "1 blank line required between summary line and description",
+    "noqa_row": 211,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-summary"
+  },
+  {
+    "cell": null,
+    "code": "D212",
+    "end_location": {
+      "column": 8,
+      "row": 211
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 5,
+            "row": 209
+          },
+          "location": {
+            "column": 8,
+            "row": 208
+          }
+        }
+      ],
+      "message": "Remove whitespace after opening quotes"
+    },
+    "location": {
+      "column": 5,
+      "row": 208
+    },
+    "message": "Multi-line docstring summary should start at the first line",
+    "noqa_row": 211,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multi-line-summary-first-line"
+  },
+  {
+    "cell": null,
+    "code": "PLW1510",
+    "end_location": {
+      "column": 44,
+      "row": 238
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": {
+      "applicability": "displayonly",
+      "edits": [
+        {
+          "content": "check=False, ",
+          "end_location": {
+            "column": 25,
+            "row": 240
+          },
+          "location": {
+            "column": 25,
+            "row": 240
+          }
+        }
+      ],
+      "message": "Add explicit `check=False`"
+    },
+    "location": {
+      "column": 30,
+      "row": 238
+    },
+    "message": "`subprocess.run` without explicit `check` argument",
+    "noqa_row": 238,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/subprocess-run-without-check"
+  },
+  {
+    "cell": null,
+    "code": "RUF005",
+    "end_location": {
+      "column": 72,
+      "row": 285
+    },
+    "filename": "/home/inventree/tools/mutation/custom_ops.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "[*list(OPERATORS), \"ALL\"]",
+          "end_location": {
+            "column": 72,
+            "row": 285
+          },
+          "location": {
+            "column": 47,
+            "row": 285
+          }
+        }
+      ],
+      "message": "Replace with `[*list(OPERATORS), \"ALL\"]`"
+    },
+    "location": {
+      "column": 47,
+      "row": 285
+    },
+    "message": "Consider `[*list(OPERATORS), \"ALL\"]` instead of concatenation",
+    "noqa_row": 285,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/collection-literal-concatenation"
+  }
+]

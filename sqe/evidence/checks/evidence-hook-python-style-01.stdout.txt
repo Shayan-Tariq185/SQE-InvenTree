@@ -1,0 +1,14 @@
+error[PLW1514]: `pathlib.Path(...).read_text` without explicit `encoding` argument
+  --> sqe/scripts/check-evidence-hooks.py:9:25
+   |
+ 7 | import yaml
+ 8 |
+ 9 | config = yaml.safe_load(Path('/home/inventree/.pre-commit-config.yaml').read_text())
+   |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 | hooks = {hook['id']: hook for repo in config['repos'] for hook in repo['hooks']}
+11 | artifacts = ['sqe/evidence/example/report.html', 'evidence/example/report.json']
+   |
+help: Add explicit `encoding` argument
+
+Found 1 error.
+No fixes available (1 hidden fix can be enabled with the `--unsafe-fixes` option).

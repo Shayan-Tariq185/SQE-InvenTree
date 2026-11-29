@@ -1,0 +1,11 @@
+{
+  "command": [
+    "/sqe-data/team-standard-tools/bin/cosmic-ray",
+    "baseline",
+    "/sqe-data/m1-cosmic-01/cosmic.toml",
+    "--session-file",
+    "/sqe-data/m1-cosmic-01/baseline-session.sqlite"
+  ],
+  "exitCode": 0,
+  "durationSeconds": 37.09537808099958
+}

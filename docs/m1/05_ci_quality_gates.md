@@ -1,6 +1,9 @@
+> INTEGRATION REVIEW: historical submitted narrative; numerical results and example IDs below are not accepted execution evidence.
+> The original workflow contained bypasses and stubs. Its replacement is prepared locally; real GitHub execution, Sonar configuration and required-check enforcement remain unverified. See ../../sqe/docs/team-ci-integration.md.
+
 # CI/CD Quality Gates & Branch Protection
 
-**Role:** Member 1 (M1)  
+**Role:** Member 1 (M1)
 **CI Engine:** GitHub Actions (`.github/workflows/quality-gate.yml`)
 
 ---

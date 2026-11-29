@@ -1,0 +1,58 @@
+{
+  "kind": "Read-only checks; no source formatting changed",
+  "results": [
+    {
+      "name": "ruff-check",
+      "started": "2026-11-29T09:27:26.216Z",
+      "finished": "2026-11-29T09:27:26.713Z",
+      "exitCode": 0,
+      "command": [
+        "docker",
+        "compose",
+        "-f",
+        "sqe/compose.yml",
+        "exec",
+        "-T",
+        "server",
+        "/sqe-data/team-lint-deps/bin/ruff",
+        "check",
+        "--no-cache",
+        "--force-exclude",
+        "--preview",
+        "--output-format",
+        "json",
+        "sqe/scripts",
+        "tools",
+        "tests/team/m1",
+        "src/backend/InvenTree/order/models.py"
+      ],
+      "issueCount": 0,
+      "rules": {}
+    },
+    {
+      "name": "ruff-format",
+      "started": "2026-11-29T09:27:26.716Z",
+      "finished": "2026-11-29T09:27:27.095Z",
+      "exitCode": 0,
+      "command": [
+        "docker",
+        "compose",
+        "-f",
+        "sqe/compose.yml",
+        "exec",
+        "-T",
+        "server",
+        "/sqe-data/team-lint-deps/bin/ruff",
+        "format",
+        "--no-cache",
+        "--check",
+        "--force-exclude",
+        "--preview",
+        "sqe/scripts",
+        "tools",
+        "tests/team/m1",
+        "src/backend/InvenTree/order/models.py"
+      ]
+    }
+  ]
+}

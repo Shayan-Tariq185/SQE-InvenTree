@@ -1,10 +1,9 @@
-"""
-Custom mutation operators for the InvenTree SQE project.
+"""Custom mutation operators for the InvenTree SQE project.
 
 Operators:
-  CO-1: BoundaryShift   – swap >/>=, </<=, and ±1 on quantity comparisons (BR-1)
-  CO-2: GuardWeaken     – replace `or` with `and`, or drop one operand (BR-2, BR-4)
-  CO-3: StateUpdateDel  – delete state-changing assignments in complete_shipment (BR-3)
+  CO-1: BoundaryShift   - swap >/>=, </<=, and ±1 on quantity comparisons (BR-1)
+  CO-2: GuardWeaken     - replace `or` with `and`, or drop one operand (BR-2, BR-4)
+  CO-3: StateUpdateDel  - delete state-changing assignments in complete_shipment (BR-3)
 
 Usage:
   python tools/mutation/custom_ops.py <source_file.py> --operator CO-1 --index 0
@@ -19,18 +18,13 @@ Design principle:
 """
 
 import ast
-import sys
-import os
 import json
-import shutil
 import subprocess
-import argparse
-import tempfile
 from pathlib import Path
 
 # ─── Helpers ─────────────────────────────────────────────────────────────────
 
-QTY_NAMES = {"quantity", "available", "unallocated", "qty", "outstanding"}
+QTY_NAMES = {'quantity', 'available', 'unallocated', 'qty', 'outstanding'}
 
 
 def _mentions_qty(node: ast.AST) -> bool:
@@ -45,9 +39,9 @@ def _mentions_qty(node: ast.AST) -> bool:
 
 # ─── CO-1: BoundaryShift ─────────────────────────────────────────────────────
 
+
 class BoundaryShift(ast.NodeTransformer):
-    """
-    CO-1: Swap comparison operators (>/>=, </<=) in quantity-related comparisons.
+    """CO-1: Swap comparison operators (>/>=, </<=) in quantity-related comparisons.
 
     Realistic fault model: off-by-one in boundary conditions leads to
     allowing allocation of exactly 'available' units when it should be
@@ -57,19 +51,16 @@ class BoundaryShift(ast.NodeTransformer):
     Expected killer: BVA tests UT-BR1-02 (at limit) and UT-BR1-03 (above limit).
     """
 
-    SWAP = {
-        ast.Gt:  ast.GtE,
-        ast.GtE: ast.Gt,
-        ast.Lt:  ast.LtE,
-        ast.LtE: ast.Lt,
-    }
+    SWAP = {ast.Gt: ast.GtE, ast.GtE: ast.Gt, ast.Lt: ast.LtE, ast.LtE: ast.Lt}
 
     def __init__(self, target_index: int = 0):
+        """Choose the legacy candidate site and mode."""
         self._site_count = 0
         self._target = target_index
         self.applied = False
 
     def visit_Compare(self, node: ast.Compare) -> ast.AST:
+        """Mutate the selected legacy candidate."""
         self.generic_visit(node)
         if _mentions_qty(node) and node.ops and type(node.ops[0]) in self.SWAP:
             if self._site_count == self._target:
@@ -80,14 +71,15 @@ class BoundaryShift(ast.NodeTransformer):
 
     @property
     def site_count(self) -> int:
+        """Return the number of visited candidate sites."""
         return self._site_count
 
 
 # ─── CO-2: GuardWeaken ───────────────────────────────────────────────────────
 
+
 class GuardWeaken(ast.NodeTransformer):
-    """
-    CO-2: Weaken validation guard conditions.
+    """CO-2: Weaken validation guard conditions.
 
     Mode 'flip':       replace `or` with `and` in BoolOp nodes
     Mode 'drop_left':  drop the left operand (turn `A or B` into `B`)
@@ -98,27 +90,29 @@ class GuardWeaken(ast.NodeTransformer):
     Expected killer: MC/DC tests (UT-D1-R5 for A, UT-D1-R3 for B, etc.)
     """
 
-    def __init__(self, target_index: int = 0, mode: str = "flip"):
+    def __init__(self, target_index: int = 0, mode: str = 'flip'):
+        """Choose the legacy candidate site and mode."""
         self._site_count = 0
         self._target = target_index
         self.mode = mode
         self.applied = False
 
     def visit_BoolOp(self, node: ast.BoolOp) -> ast.AST:
+        """Mutate the selected legacy candidate."""
         self.generic_visit(node)
         # Only operate on `or` nodes used as validation guards
         if isinstance(node.op, ast.Or):
             if self._site_count == self._target:
-                if self.mode == "flip":
+                if self.mode == 'flip':
                     node.op = ast.And()
                     self.applied = True
-                elif self.mode == "drop_left" and len(node.values) >= 2:
+                elif self.mode == 'drop_left' and len(node.values) >= 2:
                     result = ast.BoolOp(op=node.op, values=node.values[1:])
                     ast.copy_location(result, node)
                     self.applied = True
                     self._site_count += 1
                     return result
-                elif self.mode == "drop_right" and len(node.values) >= 2:
+                elif self.mode == 'drop_right' and len(node.values) >= 2:
                     result = ast.BoolOp(op=node.op, values=node.values[:-1])
                     ast.copy_location(result, node)
                     self.applied = True
@@ -129,14 +123,15 @@ class GuardWeaken(ast.NodeTransformer):
 
     @property
     def site_count(self) -> int:
+        """Return the number of visited candidate sites."""
         return self._site_count
 
 
 # ─── CO-3: StateUpdateDel ────────────────────────────────────────────────────
 
+
 class StateUpdateDel(ast.NodeTransformer):
-    """
-    CO-3: Delete state-updating assignments in complete_shipment.
+    """CO-3: Delete state-updating assignments in complete_shipment.
 
     Targets assignments to: shipment_date, status, tracking_number,
     shipped_date, completed.
@@ -146,16 +141,22 @@ class StateUpdateDel(ast.NodeTransformer):
     """
 
     STATE_FIELDS = {
-        "shipment_date", "shipped_date", "status", "tracking_number",
-        "completed", "complete", "shipment_date",
+        'shipment_date',
+        'shipped_date',
+        'status',
+        'tracking_number',
+        'completed',
+        'complete',
     }
 
     def __init__(self, target_index: int = 0):
+        """Choose the legacy candidate site and mode."""
         self._site_count = 0
         self._target = target_index
         self.applied = False
 
     def visit_Assign(self, node: ast.Assign) -> ast.AST | None:
+        """Mutate the selected legacy candidate."""
         self.generic_visit(node)
         for t in node.targets:
             if isinstance(t, ast.Attribute) and t.attr in self.STATE_FIELDS:
@@ -169,44 +170,41 @@ class StateUpdateDel(ast.NodeTransformer):
 
     @property
     def site_count(self) -> int:
+        """Return the number of visited candidate sites."""
         return self._site_count
 
 
 # ─── Harness ──────────────────────────────────────────────────────────────────
 
-OPERATORS = {
-    "CO-1": BoundaryShift,
-    "CO-2": GuardWeaken,
-    "CO-3": StateUpdateDel,
-}
+OPERATORS = {'CO-1': BoundaryShift, 'CO-2': GuardWeaken, 'CO-3': StateUpdateDel}
 
 
 def count_sites(source_path: str, op_class, **kwargs) -> int:
     """Parse source and count mutation sites (dry run, target_index=-999)."""
-    tree = ast.parse(Path(source_path).read_text(encoding="utf-8"))
+    tree = ast.parse(Path(source_path).read_text(encoding='utf-8'))
     op = op_class(target_index=-999, **kwargs)
     op.visit(tree)
     return op.site_count
 
 
 def apply_mutation(source_path: str, op_class, index: int, **kwargs) -> str:
-    """
-    Apply mutation at site `index`.
+    """Apply mutation at site `index`.
+
     Returns the mutated source as a string, or raises ValueError if not applied.
     """
-    source = Path(source_path).read_text(encoding="utf-8")
+    source = Path(source_path).read_text(encoding='utf-8')
     tree = ast.parse(source)
     op = op_class(target_index=index, **kwargs)
     new_tree = op.visit(tree)
     ast.fix_missing_locations(new_tree)
     if not op.applied:
-        raise ValueError(f"No site {index} found for {op_class.__name__}")
+        raise ValueError(f'No site {index} found for {op_class.__name__}')
     return ast.unparse(new_tree)
 
 
 def run_harness(source_path: str, test_command: str, results_path: str):
-    """
-    Run all custom operators over all sites.
+    """Run all custom operators over all sites.
+
     Records results as JSON: list of {id, operator, file, site, killed, test_output}.
     """
     results = []
@@ -214,77 +212,73 @@ def run_harness(source_path: str, test_command: str, results_path: str):
 
     for op_name, op_class in OPERATORS.items():
         kwargs = {}
-        modes = ["flip", "drop_left", "drop_right"] if op_name == "CO-2" else [None]
+        modes = ['flip', 'drop_left', 'drop_right'] if op_name == 'CO-2' else [None]
 
         for mode in modes:
             if mode:
-                kwargs = {"mode": mode}
+                kwargs = {'mode': mode}
             n_sites = count_sites(source_path, op_class, **kwargs)
-            print(f"{op_name} mode={mode}: {n_sites} sites", flush=True)
+            print(f'{op_name} mode={mode}: {n_sites} sites', flush=True)
 
             for idx in range(n_sites):
                 mutant_id += 1
-                mid = f"M-CO-{mutant_id:03d}"
+                mid = f'M-CO-{mutant_id:03d}'
                 try:
                     mutated = apply_mutation(source_path, op_class, idx, **kwargs)
                 except ValueError as e:
-                    print(f"  {mid}: SKIP ({e})")
+                    print(f'  {mid}: SKIP ({e})')
                     continue
 
                 # Write mutated file to a temp file, then overwrite source temporarily
-                orig_source = Path(source_path).read_text(encoding="utf-8")
+                orig_source = Path(source_path).read_text(encoding='utf-8')
                 try:
-                    Path(source_path).write_text(mutated, encoding="utf-8")
+                    Path(source_path).write_text(mutated, encoding='utf-8')
                     result = subprocess.run(
                         test_command,
                         shell=True,
                         capture_output=True,
                         text=True,
                         timeout=90,
+                        check=False,
                     )
                     killed = result.returncode != 0
-                    status = "killed" if killed else "survived"
-                    print(f"  {mid} ({op_name} site={idx}): {status}")
+                    status = 'killed' if killed else 'survived'
+                    print(f'  {mid} ({op_name} site={idx}): {status}')
                     results.append({
-                        "id": mid,
-                        "operator": op_name,
-                        "mode": mode,
-                        "file": source_path,
-                        "site": idx,
-                        "killed": killed,
-                        "returncode": result.returncode,
-                        "stdout": result.stdout[-500:],
-                        "stderr": result.stderr[-500:],
+                        'id': mid,
+                        'operator': op_name,
+                        'mode': mode,
+                        'file': source_path,
+                        'site': idx,
+                        'killed': killed,
+                        'returncode': result.returncode,
+                        'stdout': result.stdout[-500:],
+                        'stderr': result.stderr[-500:],
                     })
                 except subprocess.TimeoutExpired:
-                    print(f"  {mid}: TIMEOUT")
+                    print(f'  {mid}: TIMEOUT')
                     results.append({
-                        "id": mid,
-                        "operator": op_name,
-                        "mode": mode,
-                        "file": source_path,
-                        "site": idx,
-                        "killed": False,
-                        "status": "timeout",
+                        'id': mid,
+                        'operator': op_name,
+                        'mode': mode,
+                        'file': source_path,
+                        'site': idx,
+                        'killed': False,
+                        'status': 'timeout',
                     })
                 finally:
-                    Path(source_path).write_text(orig_source, encoding="utf-8")
+                    Path(source_path).write_text(orig_source, encoding='utf-8')
 
-    Path(results_path).write_text(json.dumps(results, indent=2), encoding="utf-8")
+    Path(results_path).write_text(json.dumps(results, indent=2), encoding='utf-8')
     total = len(results)
-    killed = sum(1 for r in results if r.get("killed"))
+    killed = sum(1 for r in results if r.get('killed'))
     score = 100.0 * killed / total if total else 0.0
-    print(f"\nCustom operator results: {killed}/{total} killed  score={score:.1f}%")
-    print(f"Results saved to: {results_path}")
+    print(f'\nCustom operator results: {killed}/{total} killed  score={score:.1f}%')
+    print(f'Results saved to: {results_path}')
     return score
 
 
-if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Custom mutation operators for InvenTree SQE")
-    parser.add_argument("source", help="Source file to mutate")
-    parser.add_argument("--operator", choices=list(OPERATORS) + ["ALL"], default="ALL")
-    parser.add_argument("--test-command", default="bash tools/mutation/run_tests.sh")
-    parser.add_argument("--results", default="docs/m1/evidence/mutation/custom_results.json")
-    args = parser.parse_args()
-
-    run_harness(args.source, args.test_command, args.results)
+if __name__ == '__main__':
+    raise SystemExit(
+        'Legacy source-overwriting draft CLI is disabled. Use sqe/scripts/run-member1-mutation.mjs or sqe/scripts/run-cosmic-member1.mjs.'
+    )

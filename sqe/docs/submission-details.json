@@ -1,0 +1,20 @@
+{
+  "project": "InvenTree Sales Orders quality engineering assessment",
+  "course": "Software Quality Engineering",
+  "section": "BS SE - 5A",
+  "filenameSection": "5A",
+  "deadline": "2026-11-29T22:00:00+05:00",
+  "timezone": "Asia/Karachi",
+  "repository": "https://github.com/Shayan-Tariq185/SQE-InvenTree",
+  "partnerPullRequests": [
+    { "url": "https://github.com/Shayan-Tariq185/SQE-InvenTree/pull/11", "status": "unmerged, as reported by user", "memberMapping": "not independently verified" },
+    { "url": "https://github.com/Shayan-Tariq185/SQE-InvenTree/pull/10", "status": "unmerged, as reported by user", "memberMapping": "not independently verified" }
+  ],
+  "members": [
+    { "name": "Muhammad Shayan Tariq", "rollNumber": "24I-3024", "role": "Member 3" },
+    { "name": "Mahrukh Masroor", "rollNumber": "24I-0778", "role": "Member 1" },
+    { "name": "Ahmad Jamal", "rollNumber": "24I-3006", "role": "Member 2" }
+  ],
+  "submissionStem": "Project_24I-3024_24I-0778_24I-3006_5A",
+  "source": "Names, roll numbers, section, deadline and role mapping supplied by the user on 29 November 2026"
+}

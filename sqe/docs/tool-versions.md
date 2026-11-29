@@ -40,3 +40,17 @@ The Compose PostgreSQL tag and initial ZAP download command are convenient setup
 future pulls can change. For an exact image reproduction, use the captured digest. The
 backend recipe retains the upstream locked Python requirements; native system packages
 also depend on the recorded base image/build context and should be reviewed on rebuild.
+
+## Additional integration tooling, 29 November 2026
+
+- coverage.py 7.13.4; parameterized 0.9.0, installed separately under
+  `/sqe-data/team-test-deps`.
+- Cosmic Ray 8.9.0; pytest 9.2.0; pytest-django 4.14.0 under
+  `/sqe-data/team-standard-tools`; executed versions are recorded in the named-tool receipt.
+- Ruff 0.15.12 under `/sqe-data/team-lint-deps`, matching repository configuration.
+- Codespell 2.4.2 in the same isolated directory, matching the repository hook.
+- Biome 1.9.4, matching the repository hook, isolated under ignored
+  `sqe/.runtime/format-tools`; the integration check compares normalized LF formatter
+  output without rewriting Windows source bytes.
+
+These are test/verification tools, not changes to production runtime dependencies.

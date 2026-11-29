@@ -1,6 +1,6 @@
 # Record of AI Assistance (AI-Use Log)
 
-**Role:** Member 1 (M1)  
+**Role:** Member 1 (M1)
 **Academic Requirement:** SE3002 SQE Project Plan — Section on Academic Transparency & Viva Preparedness
 
 ---

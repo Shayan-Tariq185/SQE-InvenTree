@@ -38,7 +38,7 @@ export const test = base.extend<{
     const seed = {
       salesOrderWithStock: async (options = { qty: 10, lineQty: 10 }) => {
         const uid = Math.random().toString(36).substring(2, 9);
-        
+
         // 1. Create company / customer
         const custRes = await api.post('/api/company/', {
           data: { name: `Customer-${uid}`, is_customer: true }

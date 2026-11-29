@@ -1,0 +1,18 @@
+{
+  "tool": "Cosmic Ray",
+  "versions": {
+    "cosmic-ray": "8.9.0",
+    "pytest": "9.2.0",
+    "pytest-django": "4.14.0"
+  },
+  "selected": 13,
+  "completed": 13,
+  "counts": {
+    "killed": 13
+  },
+  "score": 100.0,
+  "threshold": 80,
+  "sourcesRestored": true,
+  "passed": true,
+  "scope": "All boundary/equality/identity comparison mutants within the eight declared functions; distinct from the four custom-operator inventory"
+}

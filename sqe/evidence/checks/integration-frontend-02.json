@@ -1,0 +1,39 @@
+{
+  "started": "2026-11-29T12:29:14.400Z",
+  "finished": "2026-11-29T12:29:46.398Z",
+  "file": "src/frontend/src/forms/SalesOrderForms.tsx",
+  "sourceSha256": "f93821e46b3879ba1f923b1ea1439a0e549fdea7b1bc33a95023a120b60df996",
+  "tool": "Biome 1.9.4; frontend locked TypeScript",
+  "normalization": "CRLF to LF in formatter comparison input only; source bytes untouched",
+  "format": {
+    "args": [
+      "sqe/.runtime/format-tools/node_modules/@biomejs/biome/bin/biome",
+      "format",
+      "--stdin-file-path=src/frontend/src/forms/SalesOrderForms.tsx"
+    ],
+    "exitCode": 0,
+    "stderr": "",
+    "matchesNormalizedInput": true
+  },
+  "lint": {
+    "args": [
+      "sqe/.runtime/format-tools/node_modules/@biomejs/biome/bin/biome",
+      "check",
+      "--formatter-enabled=false",
+      "src/frontend/src/forms/SalesOrderForms.tsx"
+    ],
+    "exitCode": 0,
+    "stdout": "Checked 1 file in 20ms. No fixes applied.\n",
+    "stderr": ""
+  },
+  "types": {
+    "args": [
+      "node_modules/typescript/bin/tsc",
+      "--noEmit"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "passed": true
+}

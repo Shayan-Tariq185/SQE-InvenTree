@@ -1,0 +1,96 @@
+{
+  "source": "src/backend/InvenTree/order/models.py",
+  "sha256": "ef62d8d0c2059cdd37ed50903f8841d5c895717762e7bf68b866fdb5eb7aa39e",
+  "function": "SalesOrderAllocation.clean",
+  "start": 3292,
+  "end": 3355,
+  "convention": "1 + if/elif + extra short-circuit operands + exception handlers",
+  "complexity": 15,
+  "conditions": [
+    {
+      "line": 3307,
+      "kind": "if/elif",
+      "predicate": "not self.item",
+      "weight": 1
+    },
+    {
+      "line": 3309,
+      "kind": "exception handler",
+      "predicate": "stock.models.StockItem.DoesNotExist",
+      "weight": 1
+    },
+    {
+      "line": 3313,
+      "kind": "if/elif",
+      "predicate": "self.line.part is None",
+      "weight": 1
+    },
+    {
+      "line": 3315,
+      "kind": "if/elif",
+      "predicate": "self.line.part != self.item.part",
+      "weight": 1
+    },
+    {
+      "line": 3317,
+      "kind": "if/elif",
+      "predicate": "self.item.part not in variants",
+      "weight": 1
+    },
+    {
+      "line": 3321,
+      "kind": "exception handler",
+      "predicate": "PartModels.Part.DoesNotExist",
+      "weight": 1
+    },
+    {
+      "line": 3324,
+      "kind": "if/elif",
+      "predicate": "self.quantity > self.item.quantity",
+      "weight": 1
+    },
+    {
+      "line": 3341,
+      "kind": "if/elif",
+      "predicate": "total_allocation > self.item.quantity",
+      "weight": 1
+    },
+    {
+      "line": 3344,
+      "kind": "if/elif",
+      "predicate": "self.quantity <= 0",
+      "weight": 1
+    },
+    {
+      "line": 3347,
+      "kind": "if/elif",
+      "predicate": "self.item.serial and self.quantity != 1",
+      "weight": 1
+    },
+    {
+      "line": 3347,
+      "kind": "short-circuit",
+      "predicate": "self.item.serial and self.quantity != 1",
+      "weight": 1
+    },
+    {
+      "line": 3350,
+      "kind": "if/elif",
+      "predicate": "self.shipment and self.line.order != self.shipment.order",
+      "weight": 1
+    },
+    {
+      "line": 3350,
+      "kind": "short-circuit",
+      "predicate": "self.shipment and self.line.order != self.shipment.order",
+      "weight": 1
+    },
+    {
+      "line": 3354,
+      "kind": "if/elif",
+      "predicate": "len(errors) > 0",
+      "weight": 1
+    }
+  ],
+  "sonarFunctionMeasurement": null
+}

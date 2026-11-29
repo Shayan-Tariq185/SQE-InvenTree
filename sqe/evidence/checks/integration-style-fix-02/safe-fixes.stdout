@@ -1,0 +1,692 @@
+[
+  {
+    "cell": null,
+    "code": "DOC402",
+    "end_location": {
+      "column": 86,
+      "row": 50
+    },
+    "filename": "/repo/sqe/scripts/mutation-integration.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 50
+    },
+    "message": "`yield` is not documented in docstring",
+    "noqa_row": 50,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/docstring-missing-yields"
+  },
+  {
+    "cell": null,
+    "code": "D103",
+    "end_location": {
+      "column": 14,
+      "row": 80
+    },
+    "filename": "/repo/sqe/scripts/mutation-integration.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 80
+    },
+    "message": "Missing docstring in public function",
+    "noqa_row": 80,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-function"
+  },
+  {
+    "cell": null,
+    "code": "D103",
+    "end_location": {
+      "column": 19,
+      "row": 90
+    },
+    "filename": "/repo/sqe/scripts/mutation-integration.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 90
+    },
+    "message": "Missing docstring in public function",
+    "noqa_row": 90,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-function"
+  },
+  {
+    "cell": null,
+    "code": "D103",
+    "end_location": {
+      "column": 12,
+      "row": 156
+    },
+    "filename": "/repo/sqe/scripts/mutation-integration.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 156
+    },
+    "message": "Missing docstring in public function",
+    "noqa_row": 156,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-function"
+  },
+  {
+    "cell": null,
+    "code": "C408",
+    "end_location": {
+      "column": 72,
+      "row": 60
+    },
+    "filename": "/repo/sqe/scripts/scenario.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "{'name': name, 'customer': customer.pk, 'part': part.pk, 'location': location.pk,\n                      'stock': stock.pk, 'order': order.pk, 'line': line.pk, 'shipment': shipment.pk,\n                      'required': args.required, 'initial_stock': args.stock}",
+          "end_location": {
+            "column": 72,
+            "row": 60
+          },
+          "location": {
+            "column": 18,
+            "row": 58
+          }
+        }
+      ],
+      "message": "Rewrite as a literal"
+    },
+    "location": {
+      "column": 18,
+      "row": 58
+    },
+    "message": "Unnecessary `dict()` call (rewrite as a literal)",
+    "noqa_row": 58,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unnecessary-collection-call"
+  },
+  {
+    "cell": null,
+    "code": "D205",
+    "end_location": {
+      "column": 4,
+      "row": 22
+    },
+    "filename": "/repo/tools/func_coverage.py",
+    "fix": null,
+    "location": {
+      "column": 1,
+      "row": 2
+    },
+    "message": "1 blank line required between summary line and description",
+    "noqa_row": 22,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-summary"
+  },
+  {
+    "cell": null,
+    "code": "D205",
+    "end_location": {
+      "column": 8,
+      "row": 43
+    },
+    "filename": "/repo/tools/func_coverage.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 37
+    },
+    "message": "1 blank line required between summary line and description",
+    "noqa_row": 43,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-summary"
+  },
+  {
+    "cell": null,
+    "code": "D205",
+    "end_location": {
+      "column": 8,
+      "row": 67
+    },
+    "filename": "/repo/tools/func_coverage.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 65
+    },
+    "message": "1 blank line required between summary line and description",
+    "noqa_row": 67,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-summary"
+  },
+  {
+    "cell": null,
+    "code": "D103",
+    "end_location": {
+      "column": 9,
+      "row": 118
+    },
+    "filename": "/repo/tools/func_coverage.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 118
+    },
+    "message": "Missing docstring in public function",
+    "noqa_row": 118,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-function"
+  },
+  {
+    "cell": null,
+    "code": "D415",
+    "end_location": {
+      "column": 4,
+      "row": 9
+    },
+    "filename": "/repo/tools/mutation/analyse_survivors.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": ".",
+          "end_location": {
+            "column": 39,
+            "row": 1
+          },
+          "location": {
+            "column": 39,
+            "row": 1
+          }
+        }
+      ],
+      "message": "Add closing punctuation"
+    },
+    "location": {
+      "column": 1,
+      "row": 1
+    },
+    "message": "First line should end with a period, question mark, or exclamation point",
+    "noqa_row": 9,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/missing-terminal-punctuation"
+  },
+  {
+    "cell": null,
+    "code": "PLW1510",
+    "end_location": {
+      "column": 28,
+      "row": 20
+    },
+    "filename": "/repo/tools/mutation/analyse_survivors.py",
+    "fix": {
+      "applicability": "displayonly",
+      "edits": [
+        {
+          "content": "check=False, ",
+          "end_location": {
+            "column": 9,
+            "row": 22
+          },
+          "location": {
+            "column": 9,
+            "row": 22
+          }
+        }
+      ],
+      "message": "Add explicit `check=False`"
+    },
+    "location": {
+      "column": 14,
+      "row": 20
+    },
+    "message": "`subprocess.run` without explicit `check` argument",
+    "noqa_row": 20,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/subprocess-run-without-check"
+  },
+  {
+    "cell": null,
+    "code": "D103",
+    "end_location": {
+      "column": 16,
+      "row": 33
+    },
+    "filename": "/repo/tools/mutation/analyse_survivors.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 33
+    },
+    "message": "Missing docstring in public function",
+    "noqa_row": 33,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-function"
+  },
+  {
+    "cell": null,
+    "code": "D103",
+    "end_location": {
+      "column": 18,
+      "row": 40
+    },
+    "filename": "/repo/tools/mutation/analyse_survivors.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 40
+    },
+    "message": "Missing docstring in public function",
+    "noqa_row": 40,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-function"
+  },
+  {
+    "cell": null,
+    "code": "D205",
+    "end_location": {
+      "column": 8,
+      "row": 53
+    },
+    "filename": "/repo/tools/mutation/analyse_survivors.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 51
+    },
+    "message": "1 blank line required between summary line and description",
+    "noqa_row": 53,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-summary"
+  },
+  {
+    "cell": null,
+    "code": "D415",
+    "end_location": {
+      "column": 8,
+      "row": 53
+    },
+    "filename": "/repo/tools/mutation/analyse_survivors.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": ".",
+          "end_location": {
+            "column": 74,
+            "row": 52
+          },
+          "location": {
+            "column": 74,
+            "row": 52
+          }
+        }
+      ],
+      "message": "Add closing punctuation"
+    },
+    "location": {
+      "column": 5,
+      "row": 51
+    },
+    "message": "First line should end with a period, question mark, or exclamation point",
+    "noqa_row": 53,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/missing-terminal-punctuation"
+  },
+  {
+    "cell": null,
+    "code": "RUF002",
+    "end_location": {
+      "column": 34,
+      "row": 51
+    },
+    "filename": "/repo/tools/mutation/analyse_survivors.py",
+    "fix": null,
+    "location": {
+      "column": 33,
+      "row": 51
+    },
+    "message": "Docstring contains ambiguous `–` (EN DASH). Did you mean `-` (HYPHEN-MINUS)?",
+    "noqa_row": 53,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/ambiguous-unicode-character-docstring"
+  },
+  {
+    "cell": null,
+    "code": "D103",
+    "end_location": {
+      "column": 9,
+      "row": 67
+    },
+    "filename": "/repo/tools/mutation/analyse_survivors.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 67
+    },
+    "message": "Missing docstring in public function",
+    "noqa_row": 67,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-function"
+  },
+  {
+    "cell": null,
+    "code": "RUF002",
+    "end_location": {
+      "column": 26,
+      "row": 4
+    },
+    "filename": "/repo/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 25,
+      "row": 4
+    },
+    "message": "Docstring contains ambiguous `–` (EN DASH). Did you mean `-` (HYPHEN-MINUS)?",
+    "noqa_row": 18,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/ambiguous-unicode-character-docstring"
+  },
+  {
+    "cell": null,
+    "code": "RUF002",
+    "end_location": {
+      "column": 26,
+      "row": 5
+    },
+    "filename": "/repo/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 25,
+      "row": 5
+    },
+    "message": "Docstring contains ambiguous `–` (EN DASH). Did you mean `-` (HYPHEN-MINUS)?",
+    "noqa_row": 18,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/ambiguous-unicode-character-docstring"
+  },
+  {
+    "cell": null,
+    "code": "RUF002",
+    "end_location": {
+      "column": 26,
+      "row": 6
+    },
+    "filename": "/repo/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 25,
+      "row": 6
+    },
+    "message": "Docstring contains ambiguous `–` (EN DASH). Did you mean `-` (HYPHEN-MINUS)?",
+    "noqa_row": 18,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/ambiguous-unicode-character-docstring"
+  },
+  {
+    "cell": null,
+    "code": "D107",
+    "end_location": {
+      "column": 17,
+      "row": 61
+    },
+    "filename": "/repo/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 61
+    },
+    "message": "Missing docstring in `__init__`",
+    "noqa_row": 61,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-init"
+  },
+  {
+    "cell": null,
+    "code": "D102",
+    "end_location": {
+      "column": 22,
+      "row": 66
+    },
+    "filename": "/repo/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 66
+    },
+    "message": "Missing docstring in public method",
+    "noqa_row": 66,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-method"
+  },
+  {
+    "cell": null,
+    "code": "D102",
+    "end_location": {
+      "column": 19,
+      "row": 76
+    },
+    "filename": "/repo/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 76
+    },
+    "message": "Missing docstring in public method",
+    "noqa_row": 76,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-method"
+  },
+  {
+    "cell": null,
+    "code": "D107",
+    "end_location": {
+      "column": 17,
+      "row": 94
+    },
+    "filename": "/repo/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 94
+    },
+    "message": "Missing docstring in `__init__`",
+    "noqa_row": 94,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-init"
+  },
+  {
+    "cell": null,
+    "code": "D102",
+    "end_location": {
+      "column": 21,
+      "row": 100
+    },
+    "filename": "/repo/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 100
+    },
+    "message": "Missing docstring in public method",
+    "noqa_row": 100,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-method"
+  },
+  {
+    "cell": null,
+    "code": "D102",
+    "end_location": {
+      "column": 19,
+      "row": 124
+    },
+    "filename": "/repo/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 124
+    },
+    "message": "Missing docstring in public method",
+    "noqa_row": 124,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-method"
+  },
+  {
+    "cell": null,
+    "code": "D107",
+    "end_location": {
+      "column": 17,
+      "row": 145
+    },
+    "filename": "/repo/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 145
+    },
+    "message": "Missing docstring in `__init__`",
+    "noqa_row": 145,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-init"
+  },
+  {
+    "cell": null,
+    "code": "D102",
+    "end_location": {
+      "column": 21,
+      "row": 150
+    },
+    "filename": "/repo/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 150
+    },
+    "message": "Missing docstring in public method",
+    "noqa_row": 150,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-method"
+  },
+  {
+    "cell": null,
+    "code": "D102",
+    "end_location": {
+      "column": 19,
+      "row": 163
+    },
+    "filename": "/repo/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 163
+    },
+    "message": "Missing docstring in public method",
+    "noqa_row": 163,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undocumented-public-method"
+  },
+  {
+    "cell": null,
+    "code": "D205",
+    "end_location": {
+      "column": 8,
+      "row": 187
+    },
+    "filename": "/repo/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 185
+    },
+    "message": "1 blank line required between summary line and description",
+    "noqa_row": 187,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-summary"
+  },
+  {
+    "cell": null,
+    "code": "D205",
+    "end_location": {
+      "column": 8,
+      "row": 201
+    },
+    "filename": "/repo/tools/mutation/custom_ops.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 199
+    },
+    "message": "1 blank line required between summary line and description",
+    "noqa_row": 201,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/missing-blank-line-after-summary"
+  },
+  {
+    "cell": null,
+    "code": "PLW1510",
+    "end_location": {
+      "column": 44,
+      "row": 228
+    },
+    "filename": "/repo/tools/mutation/custom_ops.py",
+    "fix": {
+      "applicability": "displayonly",
+      "edits": [
+        {
+          "content": "check=False, ",
+          "end_location": {
+            "column": 25,
+            "row": 230
+          },
+          "location": {
+            "column": 25,
+            "row": 230
+          }
+        }
+      ],
+      "message": "Add explicit `check=False`"
+    },
+    "location": {
+      "column": 30,
+      "row": 228
+    },
+    "message": "`subprocess.run` without explicit `check` argument",
+    "noqa_row": 228,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/subprocess-run-without-check"
+  },
+  {
+    "cell": null,
+    "code": "RUF005",
+    "end_location": {
+      "column": 72,
+      "row": 275
+    },
+    "filename": "/repo/tools/mutation/custom_ops.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "[*list(OPERATORS), \"ALL\"]",
+          "end_location": {
+            "column": 72,
+            "row": 275
+          },
+          "location": {
+            "column": 47,
+            "row": 275
+          }
+        }
+      ],
+      "message": "Replace with `[*list(OPERATORS), \"ALL\"]`"
+    },
+    "location": {
+      "column": 47,
+      "row": 275
+    },
+    "message": "Consider `[*list(OPERATORS), \"ALL\"]` instead of concatenation",
+    "noqa_row": 275,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/collection-literal-concatenation"
+  }
+]

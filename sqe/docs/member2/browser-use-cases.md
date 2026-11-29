@@ -10,9 +10,9 @@ Neither use case sends the shipment or starts a worker task.
 The documented M3 goals are creating allocations, sending shipments and
 reviewer access. M2 instead uses the existing-reservation edit form and the
 pending-shipment edit form. M3's tracking case sets its value while sending.
-The M2 variant saves the value while the shipment remains pending. Combined
-discovery found M2 and M3 specs only. M1 overlap remains provisional pending
-the team's M1 use-case inventory. See the [M3 cases](../use-cases.md),
+The M2 variant saves the value while the shipment remains pending. The later team
+integration adds distinct M1 shipment-creation and readiness-checking goals; see
+[M1 integration cases](../member1-use-cases.md). See the [M3 cases](../use-cases.md),
 [team requirements](../test-basis.md) and [combined discovery](../../evidence/member2/m2-browser-final-01/combined-list.txt).
 
 ## UC-M2-01 · Revise a reservation before dispatch
@@ -54,5 +54,6 @@ tracking or link while a shipment is pending. Treat this case as a supporting
 scenario for FR06's checked-pending preconditions and for QR05–QR06, with FR09
 covering the operator's permitted workflow write. It does not claim direct FR06
 completion coverage. Sending and checking remain in the existing M3 and M2 API
-suites. M1's goal inventory remains unavailable, so overlap is provisional.
+suites. The later M1 integration goals are shipment creation and readiness checking,
+documented separately in the team use-case inventory.
 [Specification and executable cases](../../tests/member2/shipment-details.spec.ts)

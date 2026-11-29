@@ -1,5 +1,13 @@
 # M2 final review packet
 
+Team integration update, 29 November: M1's distinct shipment-creation/readiness goals
+are now documented, resolving the provisional goal-inventory comparison below.
+Fresh `team-api-final-01` records 90 passes, seven disclosed offline-only skips and
+zero failures/errors with 92 zero-remaining cleanup receipts. The complete
+`team-final-03` browser run passes all 33 team cases, including all ten M2 cases,
+with verified roles, cleanup and source identity. Original M2 raw results and missed
+performance targets remain unchanged; these later runs do not overwrite them.
+
 Baseline: `7933454b8916574c4bda2c1323dfe0b8f6fccb5b`. The official
 `ProjectStatement.pdf` was available in local Downloads (SHA-256
 `540710da9da238d661b7e2d777233dd2e4cbf02855b94c0702bdfdcf8467142a`).
