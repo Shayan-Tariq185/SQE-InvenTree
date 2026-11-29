@@ -1,0 +1,6 @@
+{
+  "outcome": "interrupted-during-fixture-setup",
+  "k6_started": false,
+  "cleanup_count": 320,
+  "remaining": 0
+}

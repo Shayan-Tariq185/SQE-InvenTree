@@ -1,0 +1,142 @@
+{
+  "config": {
+    "argv": [
+      "/home/ahmad/.nvm/versions/node/v22.23.5/bin/node",
+      "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/node_modules/@playwright/test/cli.js",
+      "test",
+      "--config",
+      "playwright.config.ts",
+      "member2",
+      "--grep",
+      "M2 setup diagnostic"
+    ],
+    "configFile": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/playwright.config.ts",
+    "rootDir": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-targeted-setup-03/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-targeted-setup-03/html"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "/home/ahmad/projects/inventree-sqe/SQE-InvenTree/sqe/evidence/browser/m2-targeted-setup-03/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.62.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "member2/setup-diagnostic.spec.ts",
+      "file": "member2/setup-diagnostic.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "M2 setup diagnostic: session login, current user, snapshot and teardown",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 600000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 168879,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T05:49:04.346Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "seeded-allocation-table-diagnostic",
+                      "contentType": "application/json",
+                      "body": "ewogICJ1cmwiOiAiaHR0cDovL2xvY2FsaG9zdDo1MTczL3dlYi9zYWxlcy9zYWxlcy1vcmRlci8xMTQyL2FsbG9jYXRpb25zIiwKICAicm93VmlzaWJsZSI6IHRydWUsCiAgInJlbmRlcmVkUm93cyI6IFsKICAgICJcdFxuUGFydFxuXHRcbklQTlxuXHRcbkRlc2NyaXB0aW9uXG5cdFxuU2VyaWFsIE51bWJlclxuXHRcbkJhdGNoIENvZGVcblx0XG5BdmFpbGFibGUgUXVhbnRpdHlcblx0XG5BbGxvY2F0ZWQgUXVhbnRpdHlcblx0XG5Mb2NhdGlvblxuXHRcblNoaXBtZW50XG5cdFxuU2hpcG1lbnQgRGF0ZVxuXHQiLAogICAgIlx0XG5TUUUtMTBiMWNhMmI5NjYxOWQzZGY3YjUxODZiXG5cdFx0XG5TeW50aGV0aWMgU1FFIHBhcnRcblx0XHRcdDEwXHQ0XHRcblxuU1FFLTEwYjFjYTJiOTY2MTlkM2RmN2I1MTg2YlxuXG5cdFMxXHROb3Qgc2hpcHBlZFx0IgogIF0sCiAgInRhYmxlUmVzcG9uc2VzIjogWwogICAgewogICAgICAic3RhdHVzIjogMjAwLAogICAgICAicGF0aG5hbWUiOiAiL2FwaS9vcmRlci9zby1hbGxvY2F0aW9uLyIsCiAgICAgICJzZWFyY2giOiAiP3BhcnRfZGV0YWlsPXRydWUmb3JkZXJfZGV0YWlsPWZhbHNlJml0ZW1fZGV0YWlsPXRydWUmbG9jYXRpb25fZGV0YWlsPXRydWUmb3JkZXI9MTE0MiZsaW1pdD0yNSZvZmZzZXQ9MCIsCiAgICAgICJtZXRob2QiOiAiR0VUIgogICAgfSwKICAgIHsKICAgICAgInN0YXR1cyI6IDIwMCwKICAgICAgInBhdGhuYW1lIjogIi9hcGkvb3JkZXIvc28tYWxsb2NhdGlvbi8iLAogICAgICAic2VhcmNoIjogIj9wYXJ0X2RldGFpbD10cnVlJm9yZGVyX2RldGFpbD1mYWxzZSZpdGVtX2RldGFpbD10cnVlJmxvY2F0aW9uX2RldGFpbD10cnVlJm9yZGVyPTExNDIiLAogICAgICAibWV0aG9kIjogIk9QVElPTlMiCiAgICB9CiAgXSwKICAicmVzcG9uc2VTdGF0dXMiOiAyMDAsCiAgInJlc3BvbnNlQ291bnQiOiAxLAogICJyZXNwb25zZVJlY29yZHMiOiBbCiAgICB7CiAgICAgICJwayI6IDI3OSwKICAgICAgImxpbmUiOiAxMTQyLAogICAgICAiaXRlbSI6IDExOTcsCiAgICAgICJwYXJ0X25hbWUiOiAiU1FFLTEwYjFjYTJiOTY2MTlkM2RmN2I1MTg2YiIsCiAgICAgICJvcmRlciI6IDExNDIsCiAgICAgICJxdWFudGl0eSI6IDQKICAgIH0KICBdCn0="
+                    },
+                    {
+                      "name": "sanitized-setup-diagnostic",
+                      "contentType": "application/json",
+                      "body": "ewogICJvcmlnaW5zIjogewogICAgImZyb250ZW5kIjogImh0dHA6Ly9sb2NhbGhvc3Q6NTE3MyIsCiAgICAiYXBpIjogImh0dHA6Ly9sb2NhbGhvc3Q6ODAwMCIKICB9LAogICJuYXZpZ2F0aW9uRXhwZWN0ZWRCeVNoYXJlZEhlbHBlciI6ICJodHRwOi8vbG9jYWxob3N0OjUxNzMvd2ViL2hvbWUiLAogICJzZXNzaW9uRGlzY292ZXJ5IjogewogICAgInN0YXR1cyI6IDQwMSwKICAgICJjc3JmQ29va2llUHJlc2VudCI6IHRydWUKICB9LAogICJzZXNzaW9uTG9naW4iOiB7CiAgICAic3RhdHVzIjogMjAwLAogICAgInJlZGlyZWN0ZWRVcmwiOiAiaHR0cDovL2xvY2FsaG9zdDo4MDAwL2FwaS9hdXRoL3YxL2F1dGgvbG9naW4iLAogICAgImNvb2tpZU5hbWVzIjogWwogICAgICAiY3NyZnRva2VuIiwKICAgICAgInNlc3Npb25pZCIKICAgIF0sCiAgICAic2Vzc2lvbkNvb2tpZVByZXNlbnQiOiB0cnVlLAogICAgImNvb2tpZU9yaWdpbnMiOiBbCiAgICAgIHsKICAgICAgICAibmFtZSI6ICJjc3JmdG9rZW4iLAogICAgICAgICJkb21haW4iOiAibG9jYWxob3N0IiwKICAgICAgICAicGF0aCI6ICIvIiwKICAgICAgICAic2VjdXJlIjogZmFsc2UsCiAgICAgICAgInNhbWVTaXRlIjogIkxheCIKICAgICAgfSwKICAgICAgewogICAgICAgICJuYW1lIjogInNlc3Npb25pZCIsCiAgICAgICAgImRvbWFpbiI6ICJsb2NhbGhvc3QiLAogICAgICAgICJwYXRoIjogIi8iLAogICAgICAgICJzZWN1cmUiOiBmYWxzZSwKICAgICAgICAic2FtZVNpdGUiOiAiTGF4IgogICAgICB9CiAgICBdCiAgfSwKICAiY3VycmVudFVzZXJBZnRlclNlc3Npb25Mb2dpbiI6IHsKICAgICJzdGF0dXMiOiAyMDAsCiAgICAiaWRlbnRpdHkiOiB7CiAgICAgICJhdXRoZW50aWNhdGVkIjogdHJ1ZSwKICAgICAgImlzX3N0YWZmIjogZmFsc2UsCiAgICAgICJpc19zdXBlcnVzZXIiOiBmYWxzZSwKICAgICAgInJvbGVDb3VudCI6IG51bGwKICAgIH0KICB9LAogICJzaGFyZWRTZXNzaW9uSGVscGVyIjogewogICAgIm5hdmlnYXRpb25VcmwiOiAiaHR0cDovL2xvY2FsaG9zdDo1MTczL3dlYi9ob21lIiwKICAgICJuYXZWaXNpYmxlIjogdHJ1ZSwKICAgICJsb2dpbkZvcm1WaXNpYmxlIjogZmFsc2UsCiAgICAiaGVscGVyRXJyb3IiOiBudWxsLAogICAgImN1cnJlbnRVc2VyU3RhdHVzIjogMjAwLAogICAgImZyb250ZW5kVXNlclJlc3BvbnNlcyI6IFsKICAgICAgewogICAgICAgICJzdGF0dXMiOiAyMDAsCiAgICAgICAgInBhdGhuYW1lIjogIi9hcGkvYXV0aC92MS9hdXRoL3Nlc3Npb24iCiAgICAgIH0sCiAgICAgIHsKICAgICAgICAic3RhdHVzIjogMjAwLAogICAgICAgICJwYXRobmFtZSI6ICIvYXBpL2F1dGgvdjEvYXV0aC9zZXNzaW9uIgogICAgICB9LAogICAgICB7CiAgICAgICAgInN0YXR1cyI6IDIwMCwKICAgICAgICAicGF0aG5hbWUiOiAiL2FwaS91c2VyL21lLyIKICAgICAgfSwKICAgICAgewogICAgICAgICJzdGF0dXMiOiAyMDAsCiAgICAgICAgInBhdGhuYW1lIjogIi9hcGkvdXNlci9tZS8iCiAgICAgIH0KICAgIF0KICB9LAogICJrbm93blVpTG9naW5Db21wYXJpc29uIjogewogICAgIm5hdmlnYXRpb25VcmwiOiAiaHR0cDovL2xvY2FsaG9zdDo1MTczL3dlYi9ob21lIiwKICAgICJuYXZWaXNpYmxlIjogdHJ1ZSwKICAgICJsb2dpbkZvcm1WaXNpYmxlIjogZmFsc2UsCiAgICAibG9naW5TdGF0dXNlcyI6IFsKICAgICAgMjAwCiAgICBdLAogICAgImN1cnJlbnRVc2VyU3RhdHVzIjogMjAwLAogICAgImhlbHBlckVycm9yIjogbnVsbAogIH0sCiAgImNvbXBvc2VTZXJ2aWNlcyI6IFsKICAgIHsKICAgICAgInNlcnZpY2UiOiAiZGIiLAogICAgICAic3RhdGUiOiAicnVubmluZyIsCiAgICAgICJzdGF0dXMiOiAiVXAgMTggaG91cnMgKGhlYWx0aHkpIiwKICAgICAgImhlYWx0aCI6ICJoZWFsdGh5IgogICAgfSwKICAgIHsKICAgICAgInNlcnZpY2UiOiAic2VydmVyIiwKICAgICAgInN0YXRlIjogInJ1bm5pbmciLAogICAgICAic3RhdHVzIjogIlVwIDE4IGhvdXJzIChoZWFsdGh5KSIsCiAgICAgICJoZWFsdGgiOiAiaGVhbHRoeSIKICAgIH0sCiAgICB7CiAgICAgICJzZXJ2aWNlIjogIndvcmtlciIsCiAgICAgICJzdGF0ZSI6ICJydW5uaW5nIiwKICAgICAgInN0YXR1cyI6ICJVcCAxNyBob3VycyIsCiAgICAgICJoZWFsdGgiOiAiIgogICAgfQogIF0sCiAgInNlZWQiOiB7CiAgICAiY29tcGxldGVkIjogdHJ1ZSwKICAgICJuYW1lIjogIlNRRS0xMGIxY2EyYjk2NjE5ZDNkZjdiNTE4NmIiLAogICAgImlkcyI6IHsKICAgICAgIm9yZGVyIjogMTE0MiwKICAgICAgImxpbmUiOiAxMTQyLAogICAgICAic3RvY2siOiAxMTk3LAogICAgICAic2hpcG1lbnQiOiAxMTQyCiAgICB9CiAgfSwKICAic25hcHNob3QiOiB7CiAgICAiY29tcGxldGVkIjogdHJ1ZSwKICAgICJjb3VudHMiOiB7CiAgICAgICJvcmRlcnMiOiAxLAogICAgICAiYWxsb2NhdGlvbnMiOiAwLAogICAgICAic2hpcG1lbnRzIjogMQogICAgfQogIH0sCiAgImFsbG9jYXRlZFNuYXBzaG90IjogewogICAgImFsbG9jYXRpb25Db3VudCI6IDEsCiAgICAiYWxsb2NhdGlvbiI6IFsKICAgICAgewogICAgICAgICJwayI6IDI3OSwKICAgICAgICAiaXRlbV9pZCI6IDExOTcsCiAgICAgICAgImxpbmVfaWQiOiAxMTQyLAogICAgICAgICJzaGlwbWVudF9pZCI6IDExNDIsCiAgICAgICAgInF1YW50aXR5IjogIjQuMDAwMDAiCiAgICAgIH0KICAgIF0KICB9LAogICJhbGxvY2F0aW9uVGFibGUiOiB7CiAgICAidXJsIjogImh0dHA6Ly9sb2NhbGhvc3Q6NTE3My93ZWIvc2FsZXMvc2FsZXMtb3JkZXIvMTE0Mi9hbGxvY2F0aW9ucyIsCiAgICAicm93VmlzaWJsZSI6IHRydWUsCiAgICAicmVuZGVyZWRSb3dzIjogWwogICAgICAiXHRcblBhcnRcblx0XG5JUE5cblx0XG5EZXNjcmlwdGlvblxuXHRcblNlcmlhbCBOdW1iZXJcblx0XG5CYXRjaCBDb2RlXG5cdFxuQXZhaWxhYmxlIFF1YW50aXR5XG5cdFxuQWxsb2NhdGVkIFF1YW50aXR5XG5cdFxuTG9jYXRpb25cblx0XG5TaGlwbWVudFxuXHRcblNoaXBtZW50IERhdGVcblx0IiwKICAgICAgIlx0XG5TUUUtMTBiMWNhMmI5NjYxOWQzZGY3YjUxODZiXG5cdFx0XG5TeW50aGV0aWMgU1FFIHBhcnRcblx0XHRcdDEwXHQ0XHRcblxuU1FFLTEwYjFjYTJiOTY2MTlkM2RmN2I1MTg2YlxuXG5cdFMxXHROb3Qgc2hpcHBlZFx0IgogICAgXSwKICAgICJ0YWJsZVJlc3BvbnNlcyI6IFsKICAgICAgewogICAgICAgICJzdGF0dXMiOiAyMDAsCiAgICAgICAgInBhdGhuYW1lIjogIi9hcGkvb3JkZXIvc28tYWxsb2NhdGlvbi8iLAogICAgICAgICJzZWFyY2giOiAiP3BhcnRfZGV0YWlsPXRydWUmb3JkZXJfZGV0YWlsPWZhbHNlJml0ZW1fZGV0YWlsPXRydWUmbG9jYXRpb25fZGV0YWlsPXRydWUmb3JkZXI9MTE0MiZsaW1pdD0yNSZvZmZzZXQ9MCIsCiAgICAgICAgIm1ldGhvZCI6ICJHRVQiCiAgICAgIH0sCiAgICAgIHsKICAgICAgICAic3RhdHVzIjogMjAwLAogICAgICAgICJwYXRobmFtZSI6ICIvYXBpL29yZGVyL3NvLWFsbG9jYXRpb24vIiwKICAgICAgICAic2VhcmNoIjogIj9wYXJ0X2RldGFpbD10cnVlJm9yZGVyX2RldGFpbD1mYWxzZSZpdGVtX2RldGFpbD10cnVlJmxvY2F0aW9uX2RldGFpbD10cnVlJm9yZGVyPTExNDIiLAogICAgICAgICJtZXRob2QiOiAiT1BUSU9OUyIKICAgICAgfQogICAgXSwKICAgICJyZXNwb25zZVN0YXR1cyI6IDIwMCwKICAgICJyZXNwb25zZUNvdW50IjogMSwKICAgICJyZXNwb25zZVJlY29yZHMiOiBbCiAgICAgIHsKICAgICAgICAicGsiOiAyNzksCiAgICAgICAgImxpbmUiOiAxMTQyLAogICAgICAgICJpdGVtIjogMTE5NywKICAgICAgICAicGFydF9uYW1lIjogIlNRRS0xMGIxY2EyYjk2NjE5ZDNkZjdiNTE4NmIiLAogICAgICAgICJvcmRlciI6IDExNDIsCiAgICAgICAgInF1YW50aXR5IjogNAogICAgICB9CiAgICBdCiAgfSwKICAiY2xlYW51cCI6IHsKICAgICJuYW1lIjogIlNRRS0xMGIxY2EyYjk2NjE5ZDNkZjdiNTE4NmIiLAogICAgInJlbWFpbmluZyI6IDAKICB9Cn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "872fd314b1df1306e7f7-28e5ff306f983307c56b",
+          "file": "member2/setup-diagnostic.spec.ts",
+          "line": 7,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-28T05:49:01.542Z",
+    "duration": 174615.232,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

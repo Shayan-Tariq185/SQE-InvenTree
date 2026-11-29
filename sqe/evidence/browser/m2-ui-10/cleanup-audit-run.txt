@@ -1,0 +1,7 @@
+Existing verifier: python3 sqe/tests/member2/audit_browser.py sqe/evidence/browser/m2-ui-10 sqe/evidence/browser/m2-combined-discovery-04/combined-list.txt
+
+Result: verifier exit 1. The combined discovery parser passed after saving the runner-format list. The report contains one test result and nine cases with zero results because the run was interrupted. The verifier requires one result per case and therefore cannot produce its normal cleanup receipt. The single failed case did not reach scenario seeding; the remaining cases were interrupted during fixture setup. No cleanup actions were run against unowned records.
+
+Existing confirmed cleanup receipts: m2-ui-01 SQE-256f0cc1118769b36344b334 remaining=0; m2-ui-02 SQE-9d4a76ba47176a4cd83a2e0d remaining=0; m2-ui-03 SQE-e6d6b7c415e32dee92e26849 and SQE-9b5eb84b5c1a2ac7483c1033 each remaining=0. They are retained at evidence/member2/m2-browser-final-01/m2-ui-01-cleanup.txt, m2-ui-02-cleanup.txt and m2-ui-03-cleanup-receipts.jsonl.
+
+The Compose inventory command reported nine SQE order records, listed in m2-fixture-inventory.json. Their owning labels were not found in retained public text evidence; they were left untouched.

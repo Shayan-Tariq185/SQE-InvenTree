@@ -1,0 +1,14 @@
+{
+  "label": "m2-ui-final-01",
+  "command": "M2_FORM_OPTIONS_TIMEOUT_MS=90000 SQE_SCENARIO_TIMEOUT_MS=180000 node sqe/scripts/run-browser.mjs m2-ui-final-01 'member2/(reservation-edit|shipment-details).spec.ts'",
+  "baseline": "7933454b8916574c4bda2c1323dfe0b8f6fccb5b",
+  "frontend_origin": "http://localhost:5173",
+  "api_origin": "http://localhost:8000",
+  "compose_file": "sqe/compose.yml",
+  "compose_project": "sqe-member3",
+  "compose_readiness_evidence": "../m2-targeted-setup-03/results.json",
+  "m2_form_options_timeout_ms": 90000,
+  "scenario_timeout_ms": 180000,
+  "workers": 1,
+  "retries": 0
+}

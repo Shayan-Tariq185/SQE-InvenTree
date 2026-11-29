@@ -1,0 +1,24 @@
+  › UC-M2-01-M: reduce an existing reservation to release stock
+  › UC-M2-01-A1: increase the existing reservation within physical stock
+  › UC-M2-01-A2: save a fractional revision
+  › UC-M2-01-E1: reject a zero revision
+  › UC-M2-01-E2: reject a revision exceeding physical stock
+  › UC-M2-02-M: rename a pending shipment before dispatch
+  › UC-M2-02-A1: save a carrier tracking number before dispatch
+  › UC-M2-02-A2: save a logistics link before dispatch
+  › UC-M2-02-E1: reject clearing the required shipment reference
+  › UC-M2-02-E2: reject a disallowed shipment link scheme
+  › AC03: reviewer allocation is denied by the server with no persisted change
+  › AC04: reviewer completion is denied even when all business preconditions hold
+  › AC05 and AC06: reviewer can read the order and shipment through the browser
+  › UC-M3-01-M main: allocate four units to the pending shipment [AC01]
+  › UC-M3-01-A1 alternative: reserve only two of the four required units
+  › UC-M3-01-E1 exception: zero quantity is explained and does not reserve stock
+  › UC-M3-01-E2 exception and correction: eleven is rejected, four succeeds
+  › UC-M3-01-A2 alternative: allocate exactly all ten available units
+  › UC-M3-02-M main: complete the same browser allocation using the keyboard [AC02]
+  › UC-M3-02-A1 alternative: persist tracking and invoice metadata
+  › UC-M3-02-E1 exception: an empty shipment cannot be completed
+  › UC-M3-02-A2 alternative: ship all ten units without creating a remainder
+  › UC-M3-02-E2 exception and correction: check the shipment before sending
+Total: 23 tests

@@ -1,0 +1,20 @@
+--- before.openapi.json
++++ after.simulated.openapi.json
+@@ -302,7 +302,7 @@
+           "quantity": {
+             "type": "string",
+             "format": "decimal",
+-            "pattern": "^(?=[0-9.]*[1-9])[0-9]{0,10}(?:\\.[0-9]{1,5})?$",
++            "pattern": "^(?=[0-9.]*[1-9])[0-9]{0,10}(?:\\.[0-9]{1,4})?$",
+             "description": "Canonical positive decimal string. The upper bound is the current unallocated quantity of the selected item. Serialized stock requires exactly 1.",
+             "x-inventree-quantity-rule": {
+               "maximumSource": "selected StockItem.unallocated_quantity()",
+@@ -336,7 +336,7 @@
+           "tracking_number": {
+             "type": "string",
+             "description": "Shipment tracking information. Omit or send an empty string to retain the current value.",
+-            "maxLength": 100
++            "maxLength": 12
+           },
+           "invoice_number": {
+             "type": "string",

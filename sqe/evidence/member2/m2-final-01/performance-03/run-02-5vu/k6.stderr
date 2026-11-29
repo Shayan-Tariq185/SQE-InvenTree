@@ -1,0 +1,6 @@
+time="2026-11-27T20:07:46+05:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8000/api/order/so/676/allocate/\": request timeout"
+time="2026-11-27T20:07:46+05:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8000/api/order/so/673/allocate/\": request timeout"
+time="2026-11-27T20:07:46+05:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8000/api/order/so/674/allocate/\": request timeout"
+time="2026-11-27T20:07:46+05:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8000/api/order/so/677/allocate/\": request timeout"
+time="2026-11-27T20:07:46+05:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8000/api/order/so/675/allocate/\": request timeout"
+time="2026-11-27T20:08:33+05:00" level=error msg="thresholds on metrics 'http_req_duration, unexpected_failures' have been crossed"

@@ -1,0 +1,492 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "SQE M2 Sales Order workflow JSON contract",
+    "version": "1.0.0",
+    "description": "Scoped companion for test generation. See the OpenAPI audit for provenance, fixture rules and coverage."
+  },
+  "paths": {
+    "/api/order/so/{id}/allocate/": {
+      "post": {
+        "operationId": "order_so_allocate_create",
+        "description": "API endpoint to allocate stock items against a SalesOrder.\n\n- The SalesOrder is specified in the URL\n- See the SalesOrderShipmentAllocationSerializer class",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "integer"
+            },
+            "required": true
+          }
+        ],
+        "tags": [
+          "order"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SalesOrderShipmentAllocation"
+              }
+            }
+          },
+          "required": true
+        },
+        "security": [
+          {
+            "tokenAuth": []
+          },
+          {
+            "basicAuth": []
+          },
+          {
+            "cookieAuth": []
+          },
+          {
+            "oauth2": [
+              "r:add:sales_order"
+            ]
+          }
+        ],
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SalesOrderShipmentAllocation"
+                }
+              }
+            },
+            "description": "Reservation created. The response echoes validated input fields and does not include the allocation PK."
+          },
+          "400": {
+            "description": "Invalid JSON or request validation failure.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/components/schemas/ValidationErrors"
+                    },
+                    {
+                      "$ref": "#/components/schemas/ErrorDetail"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid authentication.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorDetail"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Permission denied.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorDetail"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Timed out acquiring the target action lock.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorDetail"
+                }
+              }
+            }
+          },
+          "415": {
+            "description": "Unsupported content type.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorDetail"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Sales order not found.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorDetail"
+                }
+              }
+            }
+          }
+        },
+        "x-inventree-role": "sales_order.add via model permissions and applicable role/scope checks"
+      }
+    },
+    "/api/order/so/shipment/{id}/ship/": {
+      "post": {
+        "operationId": "order_so_shipment_ship_create",
+        "description": "Complete a checked pending shipment with allocations. An empty JSON object is valid. Poll a nonempty task_id and verify persisted completion.",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "integer"
+            },
+            "required": true
+          }
+        ],
+        "tags": [
+          "order"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SalesOrderShipmentComplete"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "tokenAuth": []
+          },
+          {
+            "basicAuth": []
+          },
+          {
+            "cookieAuth": []
+          },
+          {
+            "oauth2": [
+              "r:add:sales_order"
+            ]
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TaskDetail"
+                }
+              }
+            },
+            "description": "Task state. Flags distinguish queued, running, succeeded or failed, including a synchronous result with empty task_id."
+          },
+          "400": {
+            "description": "Invalid JSON or request validation failure.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/components/schemas/ValidationErrors"
+                    },
+                    {
+                      "$ref": "#/components/schemas/ErrorDetail"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid authentication.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorDetail"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Permission denied.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorDetail"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Timed out acquiring the target action lock.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorDetail"
+                }
+              }
+            }
+          },
+          "415": {
+            "description": "Unsupported content type.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorDetail"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Shipment not found or task status could not find the submitted job.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/components/schemas/ErrorDetail"
+                    },
+                    {
+                      "$ref": "#/components/schemas/TaskDetail"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "x-inventree-role": "sales_order.add via model permissions and applicable role/scope checks"
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "SalesOrderShipmentAllocation": {
+        "type": "object",
+        "description": "DRF serializer for allocation of stock items against a sales order / shipment.",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SalesOrderShipmentAllocationItem"
+            },
+            "minItems": 1
+          },
+          "shipment": {
+            "type": "integer",
+            "nullable": true,
+            "description": "Pending shipment for this order. Omit or send null to create an unlinked reservation."
+          }
+        },
+        "required": [
+          "items"
+        ]
+      },
+      "SalesOrderShipmentAllocationItem": {
+        "type": "object",
+        "description": "A serializer for allocating a single stock-item against a SalesOrder shipment.",
+        "properties": {
+          "line_item": {
+            "type": "integer",
+            "title": "Sales Order Line Item",
+            "description": "Primary key of a line belonging to the sales order in the path."
+          },
+          "stock_item": {
+            "type": "integer",
+            "description": "Primary key of an eligible source StockItem."
+          },
+          "quantity": {
+            "type": "string",
+            "format": "decimal",
+            "pattern": "^(?=[0-9.]*[1-9])[0-9]{0,10}(?:\\.[0-9]{1,4})?$",
+            "description": "Canonical positive decimal string. The upper bound is the current unallocated quantity of the selected item. Serialized stock requires exactly 1.",
+            "x-inventree-quantity-rule": {
+              "maximumSource": "selected StockItem.unallocated_quantity()",
+              "serializedValue": "1",
+              "orderLineQuantityIsMaximum": false
+            }
+          }
+        },
+        "required": [
+          "line_item",
+          "quantity",
+          "stock_item"
+        ]
+      },
+      "SalesOrderShipmentComplete": {
+        "type": "object",
+        "description": "Serializer for completing (shipping) a SalesOrderShipment.",
+        "properties": {
+          "shipment_date": {
+            "type": "string",
+            "format": "date",
+            "nullable": true,
+            "description": "Omit or send null to use the current application date."
+          },
+          "delivery_date": {
+            "type": "string",
+            "format": "date",
+            "nullable": true,
+            "description": "Omit to retain the current delivery date. Supply null to clear it."
+          },
+          "tracking_number": {
+            "type": "string",
+            "description": "Shipment tracking information. Omit or send an empty string to retain the current value.",
+            "maxLength": 12
+          },
+          "invoice_number": {
+            "type": "string",
+            "description": "Reference number for associated invoice. Omit or send an empty string to retain the current value.",
+            "maxLength": 100
+          },
+          "link": {
+            "description": "Link to external page. Omit or send an empty string to retain the current value.",
+            "oneOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "maxLength": 2000,
+                "minLength": 1
+              },
+              {
+                "type": "string",
+                "maxLength": 0
+              }
+            ]
+          }
+        }
+      },
+      "TaskDetail": {
+        "type": "object",
+        "description": "Serializer for a background task detail.",
+        "properties": {
+          "task_id": {
+            "type": "string",
+            "readOnly": true
+          },
+          "exists": {
+            "type": "boolean",
+            "readOnly": true
+          },
+          "pending": {
+            "type": "boolean",
+            "readOnly": true
+          },
+          "complete": {
+            "type": "boolean",
+            "readOnly": true
+          },
+          "success": {
+            "type": "boolean",
+            "readOnly": true
+          },
+          "http_status": {
+            "type": "integer",
+            "readOnly": true,
+            "enum": [
+              200,
+              404
+            ]
+          }
+        },
+        "required": [
+          "complete",
+          "exists",
+          "http_status",
+          "pending",
+          "success",
+          "task_id"
+        ]
+      },
+      "ErrorDetail": {
+        "type": "object",
+        "required": [
+          "detail"
+        ],
+        "properties": {
+          "detail": {
+            "type": "string"
+          }
+        }
+      },
+      "ValidationErrors": {
+        "type": "object",
+        "description": "Serializer errors keyed by field or non_field_errors. Allocation items can contain per-item field errors.",
+        "properties": {
+          "non_field_errors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "items": {
+            "description": "Item errors keyed by stringified zero-based index, or array-level validation messages.",
+            "anyOf": [
+              {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "object"
+                },
+                "properties": {
+                  "non_field_errors": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "securitySchemes": {
+      "basicAuth": {
+        "type": "http",
+        "scheme": "basic"
+      },
+      "cookieAuth": {
+        "type": "apiKey",
+        "in": "cookie",
+        "name": "sessionid"
+      },
+      "oauth2": {
+        "type": "oauth2",
+        "flows": {
+          "authorizationCode": {
+            "authorizationUrl": "/o/authorize/",
+            "tokenUrl": "/o/token/",
+            "refreshUrl": "/o/revoke_token/",
+            "scopes": {
+              "r:add:sales_order": "POST for Role Sales Orders"
+            }
+          },
+          "clientCredentials": {
+            "tokenUrl": "/o/token/",
+            "refreshUrl": "/o/revoke_token/",
+            "scopes": {
+              "r:add:sales_order": "POST for Role Sales Orders"
+            }
+          }
+        }
+      },
+      "tokenAuth": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "Authorization",
+        "description": "Token-based authentication with required prefix \"Token\""
+      }
+    }
+  }
+}

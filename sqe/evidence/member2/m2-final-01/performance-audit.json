@@ -1,0 +1,74 @@
+[
+  {
+    "run": "run-01-1vu",
+    "target_vu_samples": 77,
+    "classifications": {
+      "accepted": 22
+    },
+    "negative_request_durations": 0,
+    "persistence_discrepancies": [],
+    "fixture_cleanups": 40
+  },
+  {
+    "run": "run-02-5vu",
+    "target_vu_samples": 76,
+    "classifications": {
+      "transport_error": 5,
+      "accepted": 15
+    },
+    "negative_request_durations": 0,
+    "persistence_discrepancies": [
+      {
+        "fixture_index": 0,
+        "name": "SQE-a23230434e9a4194ba81e763",
+        "client_outcome": "transport_error",
+        "one_correct_reservation": true
+      },
+      {
+        "fixture_index": 1,
+        "name": "SQE-3009348aee8642d9a68577f2",
+        "client_outcome": "transport_error",
+        "one_correct_reservation": true
+      },
+      {
+        "fixture_index": 2,
+        "name": "SQE-7c185f61fff14fc189423ce8",
+        "client_outcome": "transport_error",
+        "one_correct_reservation": true
+      },
+      {
+        "fixture_index": 3,
+        "name": "SQE-de85b79d37644418997186fc",
+        "client_outcome": "transport_error",
+        "one_correct_reservation": true
+      },
+      {
+        "fixture_index": 4,
+        "name": "SQE-4e9831d23e764fe1809cbd6d",
+        "client_outcome": "transport_error",
+        "one_correct_reservation": true
+      }
+    ],
+    "fixture_cleanups": 200
+  },
+  {
+    "run": "run-03-1vu",
+    "target_vu_samples": 78,
+    "classifications": {
+      "accepted": 17
+    },
+    "negative_request_durations": 0,
+    "persistence_discrepancies": [],
+    "fixture_cleanups": 40
+  },
+  {
+    "run": "run-04-5vu",
+    "target_vu_samples": 75,
+    "classifications": {
+      "accepted": 27
+    },
+    "negative_request_durations": 0,
+    "persistence_discrepancies": [],
+    "fixture_cleanups": 200
+  }
+]

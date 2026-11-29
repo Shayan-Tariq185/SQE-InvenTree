@@ -1,0 +1,221 @@
+{
+  "environment": {
+    "upstream_pin": "7933454b8916574c4bda2c1323dfe0b8f6fccb5b",
+    "container": "6cf205eb505f4869aa2a46c4a0d57fc041e055008306dc5e186a062ed7d21628",
+    "image": "sha256:6d9e69f9d5fbed9b549c162b18fe256c9675548df9eb1292e31f95ca118dd320",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "logical_cpus": 2,
+    "k6": "k6 v1.5.0 (commit/7961cefa12, go1.25.5, linux/amd64)",
+    "script_sha256": "ae5cb771f0fc74ac4590b4d3129cb839b7b799c20255bd698e6c26772eb1c94b"
+  },
+  "runs": [
+    {
+      "run": "run-01-1vu",
+      "target_vus": 1,
+      "k6_elapsed_seconds": 73.685443137,
+      "covered_target_seconds": 71.747853,
+      "target_duration_verified": true,
+      "candidate_clock_discontinuities": [
+        {
+          "from": "2026-11-27T20:00:54.139651166+05:00",
+          "to": "2026-11-27T20:00:53.751476961+05:00",
+          "delta_seconds": -0.388175
+        },
+        {
+          "from": "2026-11-27T20:01:22.757233481+05:00",
+          "to": "2026-11-27T20:01:22.379443923+05:00",
+          "delta_seconds": -0.37779
+        },
+        {
+          "from": "2026-11-27T20:01:51.396586217+05:00",
+          "to": "2026-11-27T20:01:50.953247876+05:00",
+          "delta_seconds": -0.443339
+        }
+      ],
+      "http_statuses": {
+        "201": 22
+      },
+      "attempts": 22,
+      "unexpected": 0,
+      "unexpected_percent": 0.0,
+      "p95_ms": 2152.74573025,
+      "requests_per_second": 0.29856643406617506,
+      "outcomes": {
+        "accepted": 22
+      },
+      "transport_timeouts_with_reservation": 0,
+      "fixture_cleanups": 40,
+      "thresholds": {
+        "http_req_duration": {
+          "p(95)<500": {
+            "ok": false
+          }
+        },
+        "unexpected_failures": {
+          "rate<0.01": {
+            "ok": true
+          }
+        }
+      }
+    },
+    {
+      "run": "run-02-5vu",
+      "target_vus": 5,
+      "k6_elapsed_seconds": 75.309178063,
+      "covered_target_seconds": 70.960278,
+      "target_duration_verified": true,
+      "candidate_clock_discontinuities": [
+        {
+          "from": "2026-11-27T20:07:35.538706891+05:00",
+          "to": "2026-11-27T20:07:35.14227763+05:00",
+          "delta_seconds": -0.396429
+        },
+        {
+          "from": "2026-11-27T20:08:04.020307667+05:00",
+          "to": "2026-11-27T20:08:04.395463929+05:00",
+          "delta_seconds": 0.375156
+        },
+        {
+          "from": "2026-11-27T20:08:04.395463929+05:00",
+          "to": "2026-11-27T20:08:04.689790589+05:00",
+          "delta_seconds": 0.294327
+        }
+      ],
+      "http_statuses": {
+        "0": 5,
+        "201": 15
+      },
+      "attempts": 20,
+      "unexpected": 5,
+      "unexpected_percent": 25.0,
+      "p95_ms": 28516.0776886,
+      "requests_per_second": 0.2655718800073607,
+      "outcomes": {
+        "transport_error": 5,
+        "accepted": 15
+      },
+      "transport_timeouts_with_reservation": 5,
+      "fixture_cleanups": 200,
+      "thresholds": {
+        "http_req_duration": {
+          "p(95)<500": {
+            "ok": false
+          }
+        },
+        "unexpected_failures": {
+          "rate<0.01": {
+            "ok": false
+          }
+        }
+      }
+    },
+    {
+      "run": "run-03-1vu",
+      "target_vus": 1,
+      "k6_elapsed_seconds": 74.346648378,
+      "covered_target_seconds": 72.038388,
+      "target_duration_verified": true,
+      "candidate_clock_discontinuities": [
+        {
+          "from": "2026-11-27T20:13:20.024849445+05:00",
+          "to": "2026-11-27T20:13:19.687190262+05:00",
+          "delta_seconds": -0.337659
+        },
+        {
+          "from": "2026-11-27T20:13:48.69079969+05:00",
+          "to": "2026-11-27T20:13:49.013167565+05:00",
+          "delta_seconds": 0.322368
+        },
+        {
+          "from": "2026-11-27T20:14:03.013354907+05:00",
+          "to": "2026-11-27T20:14:02.589980747+05:00",
+          "delta_seconds": -0.423374
+        },
+        {
+          "from": "2026-11-27T20:14:16.602176142+05:00",
+          "to": "2026-11-27T20:14:16.965330337+05:00",
+          "delta_seconds": 0.363154
+        }
+      ],
+      "http_statuses": {
+        "201": 17
+      },
+      "attempts": 17,
+      "unexpected": 0,
+      "unexpected_percent": 0.0,
+      "p95_ms": 4572.366584999995,
+      "requests_per_second": 0.22865859283349335,
+      "outcomes": {
+        "accepted": 17
+      },
+      "transport_timeouts_with_reservation": 0,
+      "fixture_cleanups": 40,
+      "thresholds": {
+        "http_req_duration": {
+          "p(95)<500": {
+            "ok": false
+          }
+        },
+        "unexpected_failures": {
+          "rate<0.01": {
+            "ok": true
+          }
+        }
+      }
+    },
+    {
+      "run": "run-04-5vu",
+      "target_vus": 5,
+      "k6_elapsed_seconds": 76.499080147,
+      "covered_target_seconds": 69.016087,
+      "target_duration_verified": true,
+      "candidate_clock_discontinuities": [
+        {
+          "from": "2026-11-27T20:19:18.638800211+05:00",
+          "to": "2026-11-27T20:19:18.239889284+05:00",
+          "delta_seconds": -0.398911
+        },
+        {
+          "from": "2026-11-27T20:19:32.332398619+05:00",
+          "to": "2026-11-27T20:19:32.601740713+05:00",
+          "delta_seconds": 0.269342
+        },
+        {
+          "from": "2026-11-27T20:20:00.604724431+05:00",
+          "to": "2026-11-27T20:20:00.932818746+05:00",
+          "delta_seconds": 0.328094
+        },
+        {
+          "from": "2026-11-27T20:20:15.916897583+05:00",
+          "to": "2026-11-27T20:20:15.537657774+05:00",
+          "delta_seconds": -0.37924
+        }
+      ],
+      "http_statuses": {
+        "201": 27
+      },
+      "attempts": 27,
+      "unexpected": 0,
+      "unexpected_percent": 0.0,
+      "p95_ms": 18440.2846848,
+      "requests_per_second": 0.352945420364755,
+      "outcomes": {
+        "accepted": 27
+      },
+      "transport_timeouts_with_reservation": 0,
+      "fixture_cleanups": 200,
+      "thresholds": {
+        "http_req_duration": {
+          "p(95)<500": {
+            "ok": false
+          }
+        },
+        "unexpected_failures": {
+          "rate<0.01": {
+            "ok": true
+          }
+        }
+      }
+    }
+  ]
+}

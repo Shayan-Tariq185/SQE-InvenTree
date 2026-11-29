@@ -17,7 +17,12 @@ export function scenario(action, name, options = []) {
   const stdout = execFileSync('docker', [
     'compose', '-f', 'compose.yml', 'exec', '-T', 'server',
     'python', 'sqe/scripts/scenario.py', action, name, ...options
-  ], { cwd: sqeDir, encoding: 'utf8', timeout: 60000, stdio: ['ignore', 'pipe', 'pipe'] });
+  ], {
+    cwd: sqeDir,
+    encoding: 'utf8',
+    timeout: Number(process.env.SQE_SCENARIO_TIMEOUT_MS ?? 60000),
+    stdio: ['ignore', 'pipe', 'pipe']
+  });
   const line = stdout.split(/\r?\n/).find(line => line.startsWith('SQE_JSON='));
   if (!line) throw new Error(`Scenario command produced no result: ${stdout}`);
   return JSON.parse(line.slice('SQE_JSON='.length));

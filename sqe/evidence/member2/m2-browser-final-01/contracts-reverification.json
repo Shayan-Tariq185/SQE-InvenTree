@@ -1,0 +1,15 @@
+{
+  "step1_write_counts": {
+    "m2-step1-01": 7,
+    "m2-step1-02": 7
+  },
+  "generated": 89,
+  "simulated_changed": 10,
+  "live_latest": {
+    "pass": 90,
+    "fail": 0,
+    "error": 0,
+    "skip": 7
+  },
+  "privacy_files_checked": 81
+}

@@ -1,0 +1,17 @@
+{
+  "generated": "2026-11-28T05:24:00Z",
+  "command": "docker compose -f sqe/compose.yml exec -T server python sqe/scripts/inventory-scenarios.py",
+  "orders": [
+    {"pk": 1124, "reference": "SQE-cf892f83435d57bb93be00bd"},
+    {"pk": 1128, "reference": "SQE-170e85aba726746c8bd980a2"},
+    {"pk": 1122, "reference": "SQE-845885ab512db3201e767c4b"},
+    {"pk": 1125, "reference": "SQE-3d792848fbe71e6221a074b4"},
+    {"pk": 1119, "reference": "SQE-446067760e09f829368b8a65"},
+    {"pk": 1118, "reference": "SQE-4931313d2c333f1fba55bbd6"},
+    {"pk": 1123, "reference": "SQE-8d4443f6bfa58cf0a3eea036"},
+    {"pk": 1120, "reference": "SQE-f52496644d8f392e23bde71a"},
+    {"pk": 1121, "reference": "SQE-51ac1a1ba718381cb150debc"}
+  ],
+  "ownership": "unresolved; retained evidence did not match these exact references to a run label",
+  "cleanup": "not attempted because ownership was unproven"
+}

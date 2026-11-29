@@ -1,0 +1,9 @@
+{
+  "upstream_pin": "7933454b8916574c4bda2c1323dfe0b8f6fccb5b",
+  "container": "6cf205eb505f4869aa2a46c4a0d57fc041e055008306dc5e186a062ed7d21628",
+  "image": "sha256:6d9e69f9d5fbed9b549c162b18fe256c9675548df9eb1292e31f95ca118dd320",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "logical_cpus": 2,
+  "k6": "k6 v1.5.0 (commit/7961cefa12, go1.25.5, linux/amd64)",
+  "script_sha256": "df583e16cdf4f199299d4df08ca1a035e0c6440e12c17cacd506cbfdaee770cf"
+}
