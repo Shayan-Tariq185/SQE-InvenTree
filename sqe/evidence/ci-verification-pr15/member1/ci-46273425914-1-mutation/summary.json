@@ -1,0 +1,22 @@
+{
+  "phase": "final",
+  "labels": [
+    "tests.team.m1.unit"
+  ],
+  "counts": {
+    "survived": 4,
+    "killed": 34,
+    "test-error": 24,
+    "invalid": 0
+  },
+  "total": 62,
+  "assertionKillScore": 54.83870967741935,
+  "equivalentExclusions": [],
+  "threshold": 80,
+  "completeInventory": true,
+  "scopeKind": "complete configured inventory",
+  "requestedIds": null,
+  "completeRequestedSet": true,
+  "restoredBaselinePassed": true,
+  "passed": false
+}

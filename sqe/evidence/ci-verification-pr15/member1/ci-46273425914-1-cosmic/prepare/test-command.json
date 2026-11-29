@@ -1,0 +1,1 @@
+["/usr/local/bin/python", "-m", "pytest", "/sqe-data/ci-46273425914-1-cosmic/work/tests/team/m1/unit", "--ds=sqe_cosmic_settings", "--reuse-db", "-p", "no:cacheprovider", "--rootdir=/sqe-data/ci-46273425914-1-cosmic/work", "-q", "--tb=short"]

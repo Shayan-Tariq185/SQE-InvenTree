@@ -1,0 +1,23 @@
+{
+  "started": "2026-11-29T14:39:29.990Z",
+  "finished": "2026-11-29T15:01:11.414Z",
+  "command": [
+    "docker",
+    "compose",
+    "-f",
+    "sqe/compose.yml",
+    "exec",
+    "-T",
+    "-e",
+    "PYTHONPATH=/sqe-data/team-test-deps:/home/inventree",
+    "-w",
+    "/home/inventree/src/backend/InvenTree",
+    "server",
+    "python",
+    "/home/inventree/sqe/scripts/mutation-integration.py",
+    "final",
+    "/sqe-data/ci-46273425914-1-mutation"
+  ],
+  "exitCode": 1,
+  "sourceFilesUnmodified": true
+}

@@ -163,3 +163,14 @@ the published PR and review/run status. Supplied CI screenshots are transcribed
 with provenance while their original local image files remain pending.
 
 Codex corrected a Sonar export context bug: feature-branch push reads omitted the branch parameter after a successful scan. Four explicit simulated-service regression cases checked 60 request contexts, including a NONE-gate rejection. Fake response data stayed in ignored .runtime; the public receipt is labelled a unit test. Duplicate feature-push workflow triggers were removed while retaining every-main-PR and main-push gates. The corrected remote workflow result remains separate from prior passing CI.
+
+
+### 29 November final evidence and report assistance
+At the owner's explicit request, AI appended technical reproduction, evidence, risk
+and triage details to existing human-created issues #16-18, preserving original
+bodies and disclosing assistance. AI retrieved genuine CI artifacts using existing
+authentication held only in memory, executed the official LGPL SonarPython analyzer
+against exact extracted source, generated source-based fishbone analysis figures,
+and reconciled retrospective human estimates and the final report. These actions
+are not attributed as partners' manual execution. No Git mutation or new issue/PR
+was performed by the assistant. Raw outcomes and failed histories remain intact.

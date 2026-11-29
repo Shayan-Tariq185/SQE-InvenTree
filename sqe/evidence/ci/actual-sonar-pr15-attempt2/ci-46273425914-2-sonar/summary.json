@@ -1,0 +1,170 @@
+{
+  "started": "2026-11-29T15:32:33.194Z",
+  "finished": "2026-11-29T15:32:35.820Z",
+  "host": "https://sonarcloud.io",
+  "project": "mahrukh-m_SQE-InvenTree",
+  "pullRequest": "15",
+  "githubRevision": "dc9d079be1df2809d35965a5c39b4ff14dc22d87",
+  "nodeVersion": "v24.22.3",
+  "availability": {
+    "complexity": {
+      "httpStatus": 200,
+      "returned": {
+        "metric": "complexity",
+        "value": "494"
+      }
+    },
+    "cognitive_complexity": {
+      "httpStatus": 200,
+      "returned": {
+        "metric": "cognitive_complexity",
+        "value": "416",
+        "bestValue": false
+      }
+    },
+    "duplicated_lines_density": {
+      "httpStatus": 200,
+      "returned": {
+        "metric": "duplicated_lines_density",
+        "value": "2.2",
+        "bestValue": false
+      }
+    },
+    "code_smells": {
+      "httpStatus": 200,
+      "returned": {
+        "metric": "code_smells",
+        "value": "0",
+        "bestValue": true
+      }
+    },
+    "bugs": {
+      "httpStatus": 200,
+      "returned": {
+        "metric": "bugs",
+        "value": "0",
+        "bestValue": true
+      }
+    },
+    "vulnerabilities": {
+      "httpStatus": 200,
+      "returned": {
+        "metric": "vulnerabilities",
+        "value": "0",
+        "bestValue": true
+      }
+    },
+    "coverage": {
+      "httpStatus": 200,
+      "returned": {
+        "metric": "coverage",
+        "value": "33.5",
+        "bestValue": false
+      }
+    },
+    "sqale_index": {
+      "httpStatus": 200,
+      "returned": {
+        "metric": "sqale_index",
+        "value": "0",
+        "bestValue": true
+      }
+    },
+    "sqale_rating": {
+      "httpStatus": 200,
+      "returned": {
+        "metric": "sqale_rating",
+        "value": "1.0",
+        "bestValue": true
+      }
+    },
+    "reliability_rating": {
+      "httpStatus": 200,
+      "returned": {
+        "metric": "reliability_rating",
+        "value": "1.0",
+        "bestValue": true
+      }
+    },
+    "security_rating": {
+      "httpStatus": 200,
+      "returned": {
+        "metric": "security_rating",
+        "value": "1.0",
+        "bestValue": true
+      }
+    },
+    "ncloc": {
+      "httpStatus": 200,
+      "returned": {
+        "metric": "ncloc",
+        "value": "2826"
+      }
+    }
+  },
+  "queries": [
+    {
+      "file": "measure-complexity.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-cognitive_complexity.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-duplicated_lines_density.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-code_smells.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-bugs.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-vulnerabilities.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-coverage.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-sqale_index.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-sqale_rating.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-reliability_rating.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-security_rating.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "measure-ncloc.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "quality-gate.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "file-complexity.json",
+      "httpStatus": 200
+    },
+    {
+      "file": "issues-page-1.json",
+      "httpStatus": 200
+    }
+  ],
+  "gateStatus": "OK",
+  "allRequestsSucceeded": true,
+  "limitations": "Missing measures remain null, never zero. File complexity is not function complexity. Issue/file pages have a 500-record limit; inspect paging totals before claiming complete inventory. Project/PR scope is explicit. No function-level Sonar/manual comparison is inferred."
+}

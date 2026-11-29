@@ -1,0 +1,19 @@
+{
+  "label": "ci-46273425914-1-mutation",
+  "counts": {
+    "killed": 34,
+    "killed-by-exception": 24,
+    "survived": 4,
+    "needs-review": 0,
+    "invalid": 0
+  },
+  "valid": 62,
+  "kills": 58,
+  "score": 93.54838709677419,
+  "threshold": 80,
+  "equivalentExclusions": [],
+  "completeInventory": true,
+  "baselinePassed": true,
+  "passed": true,
+  "note": "Raw test-error statuses remain intact. This report distinguishes fault-induced program exceptions from assertion kills and unresolved infrastructure errors."
+}

@@ -1,0 +1,23 @@
+{
+  "command": "docker",
+  "args": [
+    "run",
+    "--rm",
+    "--entrypoint",
+    "java",
+    "-v",
+    "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\.runtime\\sonar-function-tool:/work:ro",
+    "-w",
+    "/work",
+    "ghcr.io/zaproxy/zaproxy:bare",
+    "-cp",
+    "/work/sonar-python-plugin-4.26.2.26738.jar:/work",
+    "MeasureFunction",
+    "/work/exact-function.py"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-29T16:14:02.553Z",
+  "finished": "2026-11-29T16:14:03.424Z",
+  "exitCode": 0,
+  "signal": null
+}

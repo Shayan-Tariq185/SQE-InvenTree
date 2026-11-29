@@ -1,0 +1,82 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /usr/local/bin/python
+django: version: 5.2.19, settings: InvenTree.settings (from option)
+rootdir: /home/inventree
+configfile: pyproject.toml
+plugins: django-4.14.0, platformdirs-4.14.5
+collecting ... collected 51 items
+
+../../../tests/team/m1/unit/test_allocation_rules.py::TestBR1QuantityLimits::test_br1_01_below_limit_accepted PASSED [  1%]
+../../../tests/team/m1/unit/test_allocation_rules.py::TestBR1QuantityLimits::test_br1_02_at_limit_accepted PASSED [  3%]
+../../../tests/team/m1/unit/test_allocation_rules.py::TestBR1QuantityLimits::test_br1_03_above_limit_rejected PASSED [  5%]
+../../../tests/team/m1/unit/test_allocation_rules.py::TestBR1QuantityLimits::test_br1_04_zero_quantity_rejected PASSED [  7%]
+../../../tests/team/m1/unit/test_allocation_rules.py::TestBR1QuantityLimits::test_br1_05_negative_quantity_rejected PASSED [  9%]
+../../../tests/team/m1/unit/test_allocation_rules.py::TestBR1QuantityLimits::test_br1_06_cumulative_exceeds_available_rejected PASSED [ 11%]
+../../../tests/team/m1/unit/test_allocation_rules.py::TestBR1QuantityLimits::test_br1_07_state_unchanged_after_rejection PASSED [ 13%]
+../../../tests/team/m1/unit/test_br2_part_validation.py::TestBR2PartAndShipmentValidation::test_br2_01_correct_part_accepted PASSED [ 15%]
+../../../tests/team/m1/unit/test_br2_part_validation.py::TestBR2PartAndShipmentValidation::test_br2_02_wrong_part_rejected PASSED [ 17%]
+../../../tests/team/m1/unit/test_br2_part_validation.py::TestBR2PartAndShipmentValidation::test_br2_03_wrong_orders_shipment_rejected PASSED [ 19%]
+../../../tests/team/m1/unit/test_br2_part_validation.py::TestBR2PartAndShipmentValidation::test_br2_04_serialized_item_qty_not_one_rejected PASSED [ 21%]
+../../../tests/team/m1/unit/test_br2_part_validation.py::TestBR2PartAndShipmentValidation::test_br2_05_serialized_item_qty_one_accepted PASSED [ 23%]
+../../../tests/team/m1/unit/test_mcc_mcdc_allocation.py::TestMccAllocationDecision::test_decision_0_UT_D1_R1 PASSED [ 25%]
+../../../tests/team/m1/unit/test_mcc_mcdc_allocation.py::TestMccAllocationDecision::test_decision_1_UT_D1_R2 PASSED [ 27%]
+../../../tests/team/m1/unit/test_mcc_mcdc_allocation.py::TestMccAllocationDecision::test_decision_2_UT_D1_R3 PASSED [ 29%]
+../../../tests/team/m1/unit/test_mcc_mcdc_allocation.py::TestMccAllocationDecision::test_decision_3_UT_D1_R5 PASSED [ 31%]
+../../../tests/team/m1/unit/test_mcc_mcdc_allocation.py::TestMccAllocationDecision::test_decision_4_UT_D1_R6 PASSED [ 33%]
+../../../tests/team/m1/unit/test_mcc_mcdc_allocation.py::TestMccAllocationDecision::test_decision_5_UT_D1_R7 PASSED [ 35%]
+../../../tests/team/m1/unit/test_mcc_mcdc_allocation.py::TestMcDcPairs::test_mcdc_A_independence PASSED [ 37%]
+../../../tests/team/m1/unit/test_mcc_mcdc_allocation.py::TestMcDcPairs::test_mcdc_B_independence PASSED [ 39%]
+../../../tests/team/m1/unit/test_mcc_mcdc_allocation.py::TestMcDcPairs::test_mcdc_C_independence PASSED [ 41%]
+../../../tests/team/m1/unit/test_shipment_complete_rules.py::TestBR3ShipmentComplete::test_br3_01_happy_path_shipment_date_set PASSED [ 43%]
+../../../tests/team/m1/unit/test_shipment_complete_rules.py::TestBR3ShipmentComplete::test_br3_02_happy_path_stock_reduced PASSED [ 45%]
+../../../tests/team/m1/unit/test_shipment_complete_rules.py::TestBR3ShipmentComplete::test_br3_03_happy_path_allocation_consumed PASSED [ 47%]
+../../../tests/team/m1/unit/test_shipment_complete_rules.py::TestBR3ShipmentComplete::test_br3_04_with_tracking_number PASSED [ 49%]
+../../../tests/team/m1/unit/test_shipment_complete_rules.py::TestBR3ShipmentComplete::test_br3_05_multiple_allocations_all_completed PASSED [ 50%]
+../../../tests/team/m1/unit/test_shipment_complete_rules.py::TestBR4ShipmentGuards::test_br4_01_cannot_complete_twice PASSED [ 52%]
+../../../tests/team/m1/unit/test_shipment_complete_rules.py::TestBR4ShipmentGuards::test_br4_02_complete_empty_shipment_rejected PASSED [ 54%]
+../../../tests/team/m1/unit/test_shipment_complete_rules.py::TestBR4ShipmentGuards::test_br4_03_no_duplicate_stock_effect_on_double_completion PASSED [ 56%]
+../../../tests/team/m1/unit/test_shipment_complete_rules.py::TestBR4ShipmentGuards::test_br4_04_state_unchanged_after_failed_completion PASSED [ 58%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_bulk_completion_skips_stock_deleted_after_materialization PASSED [ 60%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_check_required_full_truth_table 
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_check_required_full_truth_table PASSED [ 62%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_completion_metadata_full_quantity_and_compatibility_wrapper PASSED [ 64%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_completion_preserves_another_shipment_increment_after_read PASSED [ 66%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_completion_queues_one_low_stock_check_per_touched_part PASSED [ 68%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_completion_refreshes_quantity_changed_after_allocation_read PASSED [ 70%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_edit_excludes_its_own_reserved_quantity PASSED [ 72%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_empty_and_already_sent_guards_return_false_or_raise PASSED [ 74%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_empty_bulk_completion_does_not_change_stock PASSED [ 76%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_line_without_part_rejected PASSED [ 78%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_missing_part_foreign_key_rejected PASSED [ 80%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_missing_stock_reference_rejected PASSED [ 82%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_no_shipment_is_allowed_by_model PASSED [ 84%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_partial_compatibility_wrapper_refreshes_the_shipped_child PASSED [ 86%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_real_completion_preserves_all_metadata PASSED [ 88%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_serial_condition_full_truth_table 
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_serial_condition_full_truth_table PASSED [ 90%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_serial_mcc_with_valid_persisted_inventory 
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_serial_mcc_with_valid_persisted_inventory PASSED [ 92%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_two_allocations_share_stock_and_line PASSED [ 94%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_unallocated_quantity_clamps_legacy_overallocation_to_zero PASSED [ 96%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_variant_stock_is_accepted PASSED [ 98%]
+../../../tests/team/m1/unit/test_source_decisions.py::SourceDecisions::test_wrong_shipment_identifies_both_related_fields PASSED [100%]
+
+=============================== warnings summary ===============================
+../../../../../root/.local/lib/python3.14/site-packages/stdimage/models.py:22
+  /root/.local/lib/python3.14/site-packages/stdimage/models.py:22: DeprecationWarning: The django-stdimage is deprecated in favor of django-pictures.
+  Migration instructions are available in the README:
+  https://github.com/codingjoe/django-stdimage#migration-instructions
+    warnings.warn(
+
+../../../../../root/.local/lib/python3.14/site-packages/weasyprint/text/ffi.py:528
+  /root/.local/lib/python3.14/site-packages/weasyprint/text/ffi.py:528: DeprecationWarning: HarfBuzz-Subset will be required by future versions of WeasyPrint. Please install this library with your package manager.
+    warnings.warn(
+
+../../../../../sqe-data/team-standard-tools/_pytest/config/__init__.py:1636
+  /sqe-data/team-standard-tools/_pytest/config/__init__.py:1636: PytestConfigWarning: Unknown config option: timeout
+  
+    self._warn_or_fail_if_strict(f"Unknown config option: {key}\n")
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+-------- generated xml file: /sqe-data/ci-46273425914-1-unit-junit.xml ---------
+======== 51 passed, 3 warnings, 12 subtests passed in 76.08s (0:01:16) =========

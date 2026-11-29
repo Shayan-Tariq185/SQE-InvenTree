@@ -1,0 +1,21 @@
+{
+  "requestedAt": "2026-11-29T15:32:34.157Z",
+  "url": "https://sonarcloud.io/api/measures/component?component=mahrukh-m_SQE-InvenTree&metricKeys=code_smells&pullRequest=15",
+  "httpStatus": 200,
+  "body": {
+    "component": {
+      "id": "AaIn7X7aMaP53d-gXEqv",
+      "key": "mahrukh-m_SQE-InvenTree",
+      "name": "mahrukh-m_SQE-InvenTree",
+      "qualifier": "TRK",
+      "measures": [
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        }
+      ],
+      "pullRequest": "15"
+    }
+  }
+}

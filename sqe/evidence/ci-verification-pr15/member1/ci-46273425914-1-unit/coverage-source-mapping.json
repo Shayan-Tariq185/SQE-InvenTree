@@ -1,0 +1,5 @@
+{
+  "originalSha256": "2d64cff83387a31d4c9710889cba4dc9e0e7a47996fe41200cf4501435b04b7b",
+  "mappedSha256": "fc41a42858fab69c9185314b9bd0f2f51d91fdac1eeb52d2445b529a38c25976",
+  "change": "Only source-root relocation for Sonar import; execution counts are unchanged."
+}

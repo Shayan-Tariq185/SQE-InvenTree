@@ -1,0 +1,12 @@
+{
+  "recordedDate": "2026-11-29",
+  "source": "Shayan's explicit reply in the project conversation; these are retrospective estimates, not timesheet measurements",
+  "handsOnHours": [
+    {"name":"Muhammad Shayan Tariq","role":"Member 3 and integration","hours":25,"kind":"retrospective estimate"},
+    {"name":"Mahrukh Masroor","role":"Member 1","hours":15,"kind":"retrospective estimate"},
+    {"name":"Ahmad Jamal","role":"Member 2","hours":15,"kind":"retrospective estimate"}
+  ],
+  "totalEstimatedHumanHours":55,
+  "registration":{"confirmedBy":"Shayan","registered":true,"confirmationDate":"2026-11-29","limitation":"Original Sheet row and registration timestamp not independently inspected; confirmation date is not claimed as registration date"},
+  "limitations":"Hours per sub-area and per-week distribution were not supplied. Do not substitute assistant runtime or test elapsed time. Shayan's estimate includes integration work; do not treat it as a pure M3-area measurement."
+}

@@ -1,0 +1,42 @@
+{
+  "requestedAt": "2026-11-29T15:32:35.605Z",
+  "url": "https://sonarcloud.io/api/measures/component_tree?component=mahrukh-m_SQE-InvenTree&qualifiers=FIL&metricKeys=complexity%2Ccognitive_complexity&ps=500&pullRequest=15",
+  "httpStatus": 200,
+  "body": {
+    "paging": {
+      "pageIndex": 1,
+      "pageSize": 500,
+      "total": 1
+    },
+    "baseComponent": {
+      "id": "AaIn7X7aMaP53d-gXEqv",
+      "key": "mahrukh-m_SQE-InvenTree",
+      "name": "mahrukh-m_SQE-InvenTree",
+      "qualifier": "TRK",
+      "measures": [],
+      "pullRequest": "15"
+    },
+    "components": [
+      {
+        "id": "AaIn74sqjdPo4z667vR9",
+        "key": "mahrukh-m_SQE-InvenTree:src/backend/InvenTree/order/models.py",
+        "name": "models.py",
+        "qualifier": "FIL",
+        "path": "src/backend/InvenTree/order/models.py",
+        "language": "py",
+        "measures": [
+          {
+            "metric": "cognitive_complexity",
+            "value": "416",
+            "bestValue": false
+          },
+          {
+            "metric": "complexity",
+            "value": "494"
+          }
+        ],
+        "pullRequest": "15"
+      }
+    ]
+  }
+}

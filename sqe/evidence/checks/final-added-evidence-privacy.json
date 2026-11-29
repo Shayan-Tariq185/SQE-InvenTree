@@ -1,0 +1,7 @@
+{
+  "checked": "2026-11-29T16:41:04.301Z",
+  "files": 300,
+  "matches": [],
+  "passed": true,
+  "limits": "Known local credentials and common GitHub token/private-key patterns; does not certify universal absence of secrets"
+}

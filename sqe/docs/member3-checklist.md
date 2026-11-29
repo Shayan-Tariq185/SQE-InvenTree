@@ -77,3 +77,24 @@ from the interrupted run was removed by exact name; its cleanup evidence is reta
 privacy preflight found credentials in three old failure snapshots: unedited originals are
 private, public derivatives are redacted with a hash/provenance manifest, and results are
 unchanged. Passive-01 and failed export attempts remain explicitly unsuccessful.
+
+
+## Final evidence reconciliation — 29 November 2026
+
+The actual CI artifact from PR #15 records a complete reviewed mutation result of
+58/62 (93.55%; 34 assertion kills, 24 reviewed fault-induced exceptions, four
+survivors), a 33-case browser pass and actual Sonar PR metrics/gate responses.
+The official LGPL SonarPython 4.20.0.16410 function analyzer was executed on
+check_can_complete(): complexity 6, agreeing with the 15-node/19-edge hand CFG.
+See `evidence/member1/sonar-function-lgpl-01/README.md` for exact reproduction.
+These supplement earlier local results rather than rewriting them.
+
+Shayan supplied retrospective hands-on estimates 25/15/15 hours (55 total) and
+confirmed class registration. Per-area actuals and original registration timing
+remain unverified. Three human-created GitHub issues #16-18 now have authorized,
+AI-disclosed reproduction/evidence/risk/triage updates. #16/#17 remain open; #18
+is fixed and verified on the branch, open pending actual merge. Two source-based
+fishbone figures complement the two major findings' five-Whys analyses.
+
+The new PR run 46281149573 at head 06a087aec is distinct from the completed
+passing run 46273425914; never substitute its pending state with an old pass.

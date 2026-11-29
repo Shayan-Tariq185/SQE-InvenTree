@@ -1,0 +1,8 @@
+{
+  "function": "SalesOrderShipment.check_can_complete",
+  "file": "src/backend/InvenTree/order/models.py",
+  "startLine": 2950,
+  "method": "Exact source slice, dedented four spaces only; no business logic rewritten",
+  "originalSliceSha256": "b480c60ab863011d88872edf8ec093f3de1df11829aa007f7f00ebe0415ed334",
+  "extractedSha256": "53c18cb176103855dbe578588ad0f73a09bde4fc6595e3343bdb2df502a1ca4d"
+}

@@ -11,8 +11,9 @@ not evidence that a person has drawn the graph. Shayan's actual hand-drawing pho
 is preserved unchanged in `sqe/evidence/cfg/hand-drawn-01/original.jpeg`.
 The revised photograph in `sqe/evidence/cfg/hand-drawn-02/original.jpeg` corrects
 C to already sent, E to count == 0, and O to unified exit. Its labelled structure
-and calculation were visually reviewed and accepted. The Sonar function measurement
-remains pending. Neither photograph was digitally edited.
+and calculation were visually reviewed and accepted. The official SonarPython 4.20.0.16410 ComplexityVisitor was actually executed
+on the exact extracted function and returned 6, agreeing with the hand count.
+This LGPL analyzer component run is separate from the Cloud dashboard. Neither photograph was digitally edited.
 
 The graph models the three explicit ValidationError raises entering the catch
 handler. It splits the checking-required AND not-checked expression into two
@@ -51,3 +52,11 @@ shipments when checking is required. `raise_error` chooses whether rejection rai
 the caught exception or returns False. Valid readiness returns True. These checks
 already have real unit coverage; generating the diagram does not constitute a new
 test run or a Sonar measurement.
+
+## Executed official tool comparison
+
+See `../evidence/member1/sonar-function-lgpl-01/README.md` for exact commands,
+source extraction, Java harness, tool hashes, license manifest and genuine output.
+Calibration: straight line 1, if with AND 3, catch-only 1. The selected function
+returns complexity 6. Thus explicit raises are not counted twice through the handler.
+No Cloud function metric or Cloud analyzer version is inferred from this offline run.

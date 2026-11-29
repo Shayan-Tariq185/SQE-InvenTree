@@ -1,0 +1,31 @@
+﻿Manifest-Version: 1.0
+Archiver-Version: Plexus Archiver
+Created-By: Apache Maven 3.9.8
+Built-By: sonarsource
+Build-Jdk: 17.0.12
+Implementation-Title: Python :: Sonar Plugin
+Implementation-Version: 4.20.0.16410
+Implementation-Vendor-Id: org.sonarsource.python
+Implementation-Vendor: SonarSource and Waleri Enns
+Build-Time: 2024-08-12T12:25:30+0000
+Implementation-Build: cff3f2c9a4f6b722dfab37bc5c45e69e513e3fc0
+Jre-Min-Version: 11
+Plugin-BuildDate: 2024-08-12T12:28:49+0000
+Plugin-ChildFirstClassLoader: false
+Plugin-Class: org.sonar.plugins.python.PythonPlugin
+Plugin-Description: Code Analyzer for Python
+Plugin-Developers: Waleri Enns,Evgeny Mandrikov,Linda Martin
+Plugin-Display-Version: 4.20 (build 16410)
+Plugin-Homepage: http://redirect.sonarsource.com/plugins/python.html
+Plugin-IssueTrackerUrl: https://jira.sonarsource.com/browse/SONARPY
+Plugin-Key: python
+Plugin-License: GNU LGPL 3
+Plugin-Name: Python Code Quality and Security
+Plugin-Organization: SonarSource and Waleri Enns
+Plugin-RequiredForLanguages: py,ipynb
+Plugin-SourcesUrl: https://github.com/SonarCommunity/sonar-python
+Plugin-Version: 4.20.0.16410
+Sonar-Version: 9.9
+SonarLint-Supported: true
+
+

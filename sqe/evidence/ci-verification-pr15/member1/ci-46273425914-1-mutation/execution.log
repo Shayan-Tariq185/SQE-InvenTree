@@ -1,0 +1,254 @@
+INVE-W1: Current branch could not be detected.
+INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/home/inventree/data'.
+2026-11-29 08:39:30,808 WARNING INVE-W10 - Config for 'INVENTREE_SECRET_KEY_FILE' not in recommended directory '/home/inventree/data'.
+2026-11-29 08:39:30,827 WARNING INVE-W10 - Config for 'INVENTREE_PLUGIN_FILE' not in recommended directory '/home/inventree/data'.
+2026-11-29 08:39:30,872 WARNING INVE-W10 - Config for 'INVENTREE_OIDC_PRIVATE_KEY_FILE' not in recommended directory '/home/inventree/data'.
+[2m2026-11-29T14:39:31.402835Z[0m [[33m[1mwarning  [0m] [1misGeneratingSchema called outside of expected contexts - this may be a sign of a problem with the ready() function[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:39:31.403054Z[0m [[33m[1mwarning  [0m] [1msys.argv: ['/home/inventree/sqe/scripts/mutation-integration.py', 'final', '/sqe-data/ci-46273425914-1-mutation'][0m [[0m[1m[34minventree[0m][0m
+MI-001 SalesOrderAllocation.clean test-error (10.4s)
+MI-002 SalesOrderAllocation.clean survived (11.0s)
+MI-003 SalesOrderAllocation.clean test-error (11.2s)
+MI-004 SalesOrderAllocation.clean killed (11.9s)
+MI-005 SalesOrderAllocation.clean killed (12.2s)
+MI-006 SalesOrderAllocation.clean killed (12.5s)
+MI-007 SalesOrderAllocation.clean test-error (9.7s)
+MI-008 SalesOrderAllocation.clean test-error (13.0s)
+MI-009 SalesOrderAllocation.clean test-error (8.8s)
+MI-010 SalesOrderAllocation.clean killed (12.0s)
+MI-011 SalesOrderAllocation.clean test-error (9.0s)
+MI-012 SalesOrderAllocation.clean test-error (9.7s)
+MI-013 SalesOrderAllocation.clean test-error (13.2s)
+MI-014 SalesOrderAllocation.clean killed (13.0s)
+MI-015 SalesOrderAllocation.clean killed (13.3s)
+MI-016 SalesOrderAllocation.clean test-error (13.6s)
+MI-017 SalesOrderAllocation.clean test-error (10.2s)
+MI-018 SalesOrderAllocation.clean killed (13.8s)
+MI-019 SalesOrderAllocation.clean killed (14.2s)
+MI-020 SalesOrderAllocation.clean test-error (16.1s)
+MI-021 SalesOrderAllocation.clean test-error (12.9s)
+MI-022 SalesOrderAllocation.clean killed (18.2s)
+MI-023 SalesOrderAllocation.clean test-error (18.2s)
+MI-024 SalesOrderAllocation.clean killed (18.9s)
+MI-025 SalesOrderAllocation.complete_allocation killed (17.8s)
+MI-026 SalesOrderAllocation.complete_allocation killed (19.5s)
+[2m2026-11-29T14:45:38.471877Z[0m [[33m[1mwarning  [0m] [1mSalesOrderShipment <1626> has already been completed - skipping[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:45:40.157419Z[0m [[33m[1mwarning  [0m] [1mSalesOrderShipment <1628> has already been completed - skipping[0m [[0m[1m[34minventree[0m][0m
+MI-027 SalesOrderShipment.complete_shipment killed (21.4s)
+MI-028 SalesOrderShipment.complete_shipment killed (21.3s)
+MI-029 SalesOrderShipment.complete_shipment killed (21.6s)
+MI-030 SalesOrderShipment.complete_shipment killed (22.0s)
+MI-031 SalesOrderShipment.complete_shipment killed (22.4s)
+[2m2026-11-29T14:47:22.685824Z[0m [[33m[1mwarning  [0m] [1mSalesOrderShipment <1906> has already been completed - skipping[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:47:22.873184Z[0m [[33m[1mwarning  [0m] [1mSalesOrderShipment <1907> has already been completed - skipping[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:47:23.090870Z[0m [[33m[1mwarning  [0m] [1mSalesOrderShipment <1908> has already been completed - skipping[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:47:23.285621Z[0m [[33m[1mwarning  [0m] [1mSalesOrderShipment <1909> has already been completed - skipping[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:47:23.572975Z[0m [[33m[1mwarning  [0m] [1mSalesOrderShipment <1910> has already been completed - skipping[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:47:23.794177Z[0m [[33m[1mwarning  [0m] [1mSalesOrderShipment <1911> has already been completed - skipping[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:47:23.813163Z[0m [[33m[1mwarning  [0m] [1mSalesOrderShipment <1911> has already been completed - skipping[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:47:24.263470Z[0m [[33m[1mwarning  [0m] [1mSalesOrderShipment <1913> has already been completed - skipping[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:47:24.284679Z[0m [[33m[1mwarning  [0m] [1mSalesOrderShipment <1913> has already been completed - skipping[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:47:31.606588Z[0m [[33m[1mwarning  [0m] [1mSalesOrderShipment <1930> has already been completed - skipping[0m [[0m[1m[34minventree[0m][0m
+MI-032 SalesOrderShipment.is_complete killed (16.3s)
+MI-033 SalesOrderShipment.check_can_complete test-error (17.1s)
+MI-034 SalesOrderShipment.check_can_complete test-error (16.5s)
+MI-035 SalesOrderShipment.check_can_complete killed (23.3s)
+MI-036 SalesOrderShipment.check_can_complete test-error (16.6s)
+MI-037 SalesOrderShipment.complete_allocations killed (23.9s)
+MI-038 SalesOrderShipment.complete_allocations killed (19.6s)
+MI-039 SalesOrderShipment.complete_allocations killed (24.9s)
+MI-040 SalesOrderShipment.complete_allocations killed (25.6s)
+MI-041 SalesOrderShipment.complete_allocations killed (25.5s)
+MI-042 SalesOrderShipment.complete_allocations killed (27.1s)
+MI-043 SalesOrderShipment.complete_allocations killed (28.0s)
+[2m2026-11-29T14:51:47.532641Z[0m [[31m[1merror    [0m] [1m127364453858384               [0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:51:47.645234Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364453858384[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364453858384
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:51:47.928670Z[0m [[31m[1merror    [0m] [1m127364447909712               [0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:51:47.939721Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447909712[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447909712
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:51:48.229797Z[0m [[31m[1merror    [0m] [1m127364447907152               [0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:51:48.241256Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447907152[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447907152
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:51:48.533578Z[0m [[31m[1merror    [0m] [1m127364447901072               [0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:51:48.541817Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447901072[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447901072
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:51:48.859531Z[0m [[31m[1merror    [0m] [1m127364447899472               [0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:51:48.870219Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447899472[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447899472
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:51:49.211185Z[0m [[31m[1merror    [0m] [1m127364447900752               [0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:51:49.224424Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447900752[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447900752
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:51:49.736087Z[0m [[31m[1merror    [0m] [1m127364447904272               [0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:51:49.745459Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447904272[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447904272
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:51:56.224294Z[0m [[31m[1merror    [0m] [1m127364447910672               [0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:51:56.327037Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447910672[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447910672
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+MI-044 SalesOrderShipment.complete_allocations test-error (15.8s)
+MI-045 SalesOrderShipment.complete_allocations survived (28.7s)
+MI-046 SalesOrderShipment.complete_allocations survived (30.0s)
+MI-047 SalesOrderShipment.complete_allocations killed (30.7s)
+[2m2026-11-29T14:53:33.154203Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:33.252676Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'pk'
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:53:33.550891Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:33.563080Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:33.833024Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:33.841234Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:34.077495Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:34.089999Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:34.448435Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:34.461431Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:34.797207Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:34.808351Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:35.366093Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:35.377425Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:39.425995Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:39.439041Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+MI-048 SalesOrderShipment.complete_allocations test-error (13.8s)
+[2m2026-11-29T14:53:46.967557Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:46.979072Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'pk'
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:53:47.301156Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:47.313233Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:47.619303Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:47.627066Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:47.887821Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:47.897765Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:48.193867Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:48.204203Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:48.495849Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:48.508647Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:48.973012Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:48.986156Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:53.529233Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:53:53.542904Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'pk'[0m [[0m[1m[34minventree[0m][0m
+MI-049 SalesOrderShipment.complete_allocations test-error (14.1s)
+MI-050 SalesOrderShipment.complete_allocations killed (31.6s)
+MI-051 SalesOrderShipment.complete_allocations test-error (23.9s)
+MI-052 SalesOrderShipment.complete_allocations killed (32.7s)
+MI-053 SalesOrderShipment.complete_allocations killed (33.3s)
+MI-054 SalesOrderShipment.complete_allocations survived (33.4s)
+[2m2026-11-29T14:56:36.625756Z[0m [[31m[1merror    [0m] [1mduplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4294) already exists.[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:56:36.731012Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to duplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4294) already exists.[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to duplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4294) already exists.
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:56:37.010644Z[0m [[31m[1merror    [0m] [1mduplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4295) already exists.[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:56:37.026301Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to duplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4295) already exists.[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to duplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4295) already exists.
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:56:37.371479Z[0m [[31m[1merror    [0m] [1mduplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4296) already exists.[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:56:37.386172Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to duplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4296) already exists.[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to duplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4296) already exists.
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:56:37.742175Z[0m [[31m[1merror    [0m] [1mduplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4297) already exists.[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:56:37.754895Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to duplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4297) already exists.[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to duplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4297) already exists.
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:56:38.095135Z[0m [[31m[1merror    [0m] [1mduplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4298) already exists.[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:56:38.109651Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to duplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4298) already exists.[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to duplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4298) already exists.
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:56:38.473371Z[0m [[31m[1merror    [0m] [1mduplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4300) already exists.[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:56:38.487574Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to duplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4300) already exists.[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to duplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4300) already exists.
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:56:39.091595Z[0m [[31m[1merror    [0m] [1mduplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4302) already exists.[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:56:39.104981Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to duplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4302) already exists.[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to duplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4302) already exists.
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:56:46.155833Z[0m [[31m[1merror    [0m] [1mduplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4319) already exists.[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:56:46.254686Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to duplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4319) already exists.[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to duplicate key value violates unique constraint "stock_stockitem_pkey"
+DETAIL:  Key (id)=(4319) already exists.
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+MI-055 SalesOrderShipment.complete_allocations test-error (17.9s)
+MI-056 SalesOrderShipment.complete_allocations killed (35.5s)
+MI-057 SalesOrderShipment.complete_allocations killed (34.9s)
+MI-058 SalesOrderShipment.complete_allocations killed (37.0s)
+[2m2026-11-29T14:58:42.294354Z[0m [[31m[1merror    [0m] [1m127364447902992               [0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:58:42.399114Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447902992[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447902992
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:58:42.740925Z[0m [[31m[1merror    [0m] [1m127364450622416               [0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:58:42.755798Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364450622416[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364450622416
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:58:43.123708Z[0m [[31m[1merror    [0m] [1m127364447901392               [0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:58:43.136527Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447901392[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447901392
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:58:43.438952Z[0m [[31m[1merror    [0m] [1m127364447905872               [0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:58:43.452413Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447905872[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447905872
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:58:43.783906Z[0m [[31m[1merror    [0m] [1m127364447901072               [0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:58:43.796957Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447901072[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447901072
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:58:44.150130Z[0m [[31m[1merror    [0m] [1m127364447907152               [0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:58:44.166608Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447907152[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447907152
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:58:44.764782Z[0m [[31m[1merror    [0m] [1m127364447902992               [0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:58:44.777352Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364447902992[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:58:52.050107Z[0m [[31m[1merror    [0m] [1m127364449567760               [0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:58:52.152361Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364449567760[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 127364449567760
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+MI-059 SalesOrderShipment.complete_allocations test-error (18.6s)
+[2m2026-11-29T14:59:00.899750Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'shipped'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:59:00.915607Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'shipped'[0m [[0m[1m[34minventree[0m][0m
+/home/inventree/src/backend/InvenTree/InvenTree/tasks.py:531: UserWarning: WARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'shipped'
+  raise_warning(f"WARNING: '{taskname}' failed due to {exc!s}")
+[2m2026-11-29T14:59:01.233120Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'shipped'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:59:01.245074Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'shipped'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:59:01.546971Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'shipped'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:59:01.557435Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'shipped'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:59:01.910986Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'shipped'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:59:01.924149Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'shipped'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:59:02.333088Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'shipped'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:59:02.347938Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'shipped'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:59:02.711242Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'shipped'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:59:02.724255Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'shipped'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:59:03.296625Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'shipped'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:59:03.309472Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'shipped'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:59:08.326045Z[0m [[31m[1merror    [0m] [1m'NoneType' object has no attribute 'shipped'[0m [[0m[1m[34minventree[0m][0m
+[2m2026-11-29T14:59:08.339693Z[0m [[33m[1mwarning  [0m] [1mWARNING: '<function complete_sales_order_shipment at 0x73d6590ed850>' failed due to 'NoneType' object has no attribute 'shipped'[0m [[0m[1m[34minventree[0m][0m
+MI-060 SalesOrderShipment.complete_allocations test-error (15.9s)
+MI-061 SalesOrderShipment.complete_allocations killed (38.0s)
+MI-062 SalesOrderShipment.complete_allocations test-error (41.8s)
+{"phase": "final", "labels": ["tests.team.m1.unit"], "counts": {"survived": 4, "killed": 34, "test-error": 24, "invalid": 0}, "total": 62, "assertionKillScore": 54.83870967741935, "equivalentExclusions": [], "threshold": 80, "completeInventory": true, "scopeKind": "complete configured inventory", "requestedIds": null, "completeRequestedSet": true, "restoredBaselinePassed": true, "passed": false}

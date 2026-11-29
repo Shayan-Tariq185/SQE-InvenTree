@@ -1,0 +1,13 @@
+{
+  "generated": "2026-11-29T16:32:15.871Z",
+  "kind": "AI-assisted RCA figures, not execution screenshots",
+  "sources": [
+    "sqe/docs/findings.md: M3 A02 / A03 Five Whys",
+    "src/frontend/src/components/panels/PanelGroup.tsx",
+    "retained before/after full axe reports"
+  ],
+  "diagrams": [
+    "M3-A02",
+    "M3-A03"
+  ]
+}

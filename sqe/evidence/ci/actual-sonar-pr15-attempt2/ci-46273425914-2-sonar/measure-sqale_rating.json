@@ -1,0 +1,21 @@
+{
+  "requestedAt": "2026-11-29T15:32:34.871Z",
+  "url": "https://sonarcloud.io/api/measures/component?component=mahrukh-m_SQE-InvenTree&metricKeys=sqale_rating&pullRequest=15",
+  "httpStatus": 200,
+  "body": {
+    "component": {
+      "id": "AaIn7X7aMaP53d-gXEqv",
+      "key": "mahrukh-m_SQE-InvenTree",
+      "name": "mahrukh-m_SQE-InvenTree",
+      "qualifier": "TRK",
+      "measures": [
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ],
+      "pullRequest": "15"
+    }
+  }
+}

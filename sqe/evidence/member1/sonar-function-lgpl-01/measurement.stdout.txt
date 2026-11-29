@@ -1,0 +1,1 @@
+{"tool":"Official SonarPython ComplexityVisitor","version":"4.20.0.16410","function":"SalesOrderShipment.check_can_complete","complexity":6,"calibration":{"straightLine":1,"ifAnd":3,"catchOnly":1}}

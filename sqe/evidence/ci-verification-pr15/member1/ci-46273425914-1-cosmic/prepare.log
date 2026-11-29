@@ -1,0 +1,2 @@
+init: exit 0, 6.5s
+{"prepared": true, "initialized": 3786, "selected": 13, "versions": {"cosmic-ray": "8.9.0", "pytest": "9.2.0", "pytest-django": "4.14.0"}}

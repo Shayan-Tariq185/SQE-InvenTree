@@ -1,0 +1,15 @@
+{
+  "license": "SonarPython GNU LGPL 3 as declared by original plugin manifest; compiler Eclipse Public License",
+  "binaryVersions": [
+    {
+      "file": "sonar-python-plugin-4.20.0.16410.jar",
+      "sha256": "46fa9343f3cd214b228f3692fc7000b8280c07db9d5e4e1662754d05c66cd5e4"
+    },
+    {
+      "file": "ecj-3.38.0.jar",
+      "sha256": "97c566b120009c203a2fc8b291f4a9adbc171cf1ccb70f06f6b4e1828c00ce8e"
+    }
+  ],
+  "javaRuntime": "Temurin OpenJDK 17.0.20.1+1",
+  "method": "Official analyzer classes executed; no reimplementation of the complexity counter. This is a standalone analyzer component comparison, not a Cloud UI function metric."
+}

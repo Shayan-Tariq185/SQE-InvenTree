@@ -1,0 +1,8 @@
+[cosmic-ray]
+module-path = ["/sqe-data/ci-46273425914-1-cosmic/work/order/models.py", "/sqe-data/ci-46273425914-1-cosmic/work/stock/models.py"]
+timeout = 300.0
+excluded-modules = []
+test-command = "/usr/local/bin/python -m pytest /sqe-data/ci-46273425914-1-cosmic/work/tests/team/m1/unit --ds=sqe_cosmic_settings --reuse-db -p no:cacheprovider --rootdir=/sqe-data/ci-46273425914-1-cosmic/work -q --tb=short"
+
+[cosmic-ray.distributor]
+name = "local"

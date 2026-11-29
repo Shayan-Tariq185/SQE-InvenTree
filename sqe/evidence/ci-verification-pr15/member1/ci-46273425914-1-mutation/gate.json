@@ -1,0 +1,5 @@
+{
+  "rawHarnessExitCode": 1,
+  "reviewExitCode": 0,
+  "explanation": "Gate uses complete reviewed results, passing pre/post baselines and the 80% threshold; raw exception statuses remain preserved."
+}

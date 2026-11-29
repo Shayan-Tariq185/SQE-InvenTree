@@ -7,7 +7,7 @@ const sqe = fileURLToPath(new URL('../', import.meta.url));
 const root = path.resolve(sqe, '..');
 const latest = JSON.parse(fs.readFileSync(path.join(sqe, '.runtime/latest-team-report.json'), 'utf8'));
 if (!/^[a-zA-Z0-9_-]+$/.test(latest.stem)) throw new Error('Unsafe draft identifier');
-const directory = path.join(sqe, '.runtime/report-render', latest.stem);
+const directory = path.join(sqe, '.runtime/report-render', latest.stem + '-evidence-final');
 fs.mkdirSync(directory, { recursive: true });
 const input = '/repo/' + path.relative(root, latest.pdf).replaceAll('\\', '/');
 const mounts = ['-v', `${root}:/repo:ro`, '-v', `${directory}:/render`];
