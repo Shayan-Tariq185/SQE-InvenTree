@@ -1,0 +1,29 @@
+{
+  "requestedAt": "2026-11-29T15:10:34.387Z",
+  "url": "https://sonarcloud.io/api/project_analyses/search?project=mahrukh-m_SQE-InvenTree&ps=10",
+  "httpStatus": 200,
+  "authentication": "none; public project read",
+  "body": {
+    "paging": {
+      "pageIndex": 1,
+      "pageSize": 10,
+      "total": 1
+    },
+    "analyses": [
+      {
+        "key": "408b34ec-3d73-4c80-b27e-c061910b6661",
+        "date": "2026-11-27T18:40:29+0000",
+        "events": [
+          {
+            "key": "AaIeUUpIsEIsEcCbvkpi",
+            "category": "VERSION",
+            "name": "not provided"
+          }
+        ],
+        "projectVersion": "not provided",
+        "manualNewCodePeriodBaseline": false,
+        "revision": "7f6680caf787f1e1a0e65a9a5b4497aec132ab62"
+      }
+    ]
+  }
+}

@@ -35,17 +35,3 @@ Concurrent completion, load/recovery, cross-object tampering and teammate goals 
 their own tests. Full axe scans preserve incomplete/manual checks; they do not certify
 screen-reader usability or WCAG conformance. Human defect triage determines confirmed
 defect counts before the team calculates density/Pareto or release acceptance.
-
-## Member 2 requirement evidence
-
-The [M2 checklist](member2/m2-checklist.md) and [final review packet](member2/m2-final-review.md)
-link the endpoint and schema audit, generation and changed-constraint demos,
-final API regression, k6 and controlled recovery. The [M2 browser flow map](member2/browser-use-cases.md)
-links FR02–FR05, FR09, BR01–BR02, QR05 and QR06 to the existing-reservation and
-pending-shipment edit paths. The fresh combined list discovers all ten M2 and
-thirteen M3 tests. The fresh `m2-ui-final-01` run collected and passed all ten
-M2 flows with zero skips or failures and per-case role/cleanup verification.
-One separate M3 regression passed after the shared snapshot was extended;
-discovery of the other M3 cases is not execution. M1 overlap remains provisional
-because its case inventory was unavailable. Unowned inventory rows are retained
-and listed in the M2 fixture ownership audit.

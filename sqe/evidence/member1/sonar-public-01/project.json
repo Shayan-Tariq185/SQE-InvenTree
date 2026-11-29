@@ -1,0 +1,19 @@
+{
+  "requestedAt": "2026-11-29T15:10:34.212Z",
+  "url": "https://sonarcloud.io/api/components/show?component=mahrukh-m_SQE-InvenTree",
+  "httpStatus": 200,
+  "authentication": "none; public project read",
+  "body": {
+    "component": {
+      "organization": "mahrukh-m",
+      "key": "mahrukh-m_SQE-InvenTree",
+      "name": "SQE-InvenTree",
+      "qualifier": "TRK",
+      "analysisDate": "2026-11-27T18:40:29+0000",
+      "tags": [],
+      "visibility": "public",
+      "version": "not provided"
+    },
+    "ancestors": []
+  }
+}

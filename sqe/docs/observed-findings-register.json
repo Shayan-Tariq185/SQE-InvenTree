@@ -1,0 +1,24 @@
+{
+  "reviewDate": "2026-11-29",
+  "scope": "Seventeen documented local finding themes. One row per existing finding ID, aggregated across screens. These are proposed analytical categories, not human-confirmed GitHub tickets, per-node axe counts or weekly defect lifecycle totals.",
+  "humanTriageVerified": false,
+  "findings": [
+    {"id":"M3-A01","category":"Component semantic contract","source":"sqe/docs/findings.md","requirement":"FR10","risk":"P05"},
+    {"id":"M3-A02","category":"Component semantic contract","source":"sqe/docs/findings.md","requirement":"FR10","risk":"P05"},
+    {"id":"M3-A03","category":"Component semantic contract","source":"sqe/docs/findings.md","requirement":"FR10","risk":"P05"},
+    {"id":"M3-A04","category":"Visual styling","source":"sqe/docs/findings.md","requirement":"FR10","risk":"P05"},
+    {"id":"M3-A05","category":"Component semantic contract","source":"sqe/docs/findings.md","requirement":"FR10","risk":"P05"},
+    {"id":"M3-A06","category":"Component semantic contract","source":"sqe/docs/findings.md","requirement":"FR10","risk":"P05"},
+    {"id":"M3-A07","category":"Component semantic contract","source":"sqe/docs/findings.md","requirement":"FR10","risk":"P05"},
+    {"id":"M3-A08","category":"Component semantic contract","source":"sqe/docs/findings.md","requirement":"FR10","risk":"P05"},
+    {"id":"M3-A09","category":"Component semantic contract","source":"sqe/docs/findings.md","requirement":"FR10","risk":"P05"},
+    {"id":"M3-A10","category":"Component semantic contract","source":"sqe/docs/findings.md","requirement":"FR10","risk":"P05"},
+    {"id":"M3-A11","category":"Component semantic contract","source":"sqe/docs/findings.md","requirement":"FR10","risk":"P05"},
+    {"id":"M3-U01","category":"Deployment metadata/routing","source":"sqe/docs/findings.md","requirement":"Accessibility/BP/SEO assessment","risk":"P05"},
+    {"id":"M3-U02","category":"Deployment metadata/routing","source":"sqe/docs/findings.md","requirement":"Accessibility/BP/SEO assessment","risk":"P05"},
+    {"id":"INT-M1-01","category":"Nullable data validation","source":"sqe/docs/member1-integration-findings.md","requirement":"FR02","risk":"P01"},
+    {"id":"INT-M1-02","category":"Asynchronous test assertions","source":"sqe/docs/member1-integration-findings.md","requirement":"FR06–FR08","risk":"P02"},
+    {"id":"INT-M1-03","category":"Permission-consistent presentation","source":"sqe/docs/member1-integration-findings.md","requirement":"FR09/FR12","risk":"P04"},
+    {"id":"INT-M3-01","category":"Stock-selection defaulting","source":"sqe/docs/integration-allocation-finding.md","requirement":"FR02/FR05","risk":"P01"}
+  ]
+}

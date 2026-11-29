@@ -1,0 +1,233 @@
+{
+  "label": "m1-corrected-03",
+  "scope": "Actual baseline business logic, including bulk completion and readiness guards",
+  "rawCoverageVersion": "7.13.4",
+  "functions": [
+    {
+      "file": "order/models.py",
+      "name": "SalesOrderAllocation.clean",
+      "startLine": 3292,
+      "covered_lines": 29,
+      "num_statements": 31,
+      "percent_covered": 93.87755102040816,
+      "percent_covered_display": "94",
+      "missing_lines": 2,
+      "excluded_lines": 0,
+      "percent_statements_covered": 93.54838709677419,
+      "percent_statements_covered_display": "94",
+      "num_branches": 18,
+      "num_partial_branches": 1,
+      "covered_branches": 17,
+      "missing_branches": 1,
+      "percent_branches_covered": 94.44444444444444,
+      "percent_branches_covered_display": "94",
+      "missingLines": [
+        3308,
+        3320
+      ],
+      "missingBranches": [
+        [
+          3307,
+          3308
+        ]
+      ]
+    },
+    {
+      "file": "order/models.py",
+      "name": "SalesOrderAllocation.complete_allocation",
+      "startLine": 3403,
+      "covered_lines": 0,
+      "num_statements": 2,
+      "percent_covered": 0,
+      "percent_covered_display": "0",
+      "missing_lines": 2,
+      "excluded_lines": 0,
+      "percent_statements_covered": 0,
+      "percent_statements_covered_display": "0",
+      "num_branches": 0,
+      "num_partial_branches": 0,
+      "covered_branches": 0,
+      "missing_branches": 0,
+      "percent_branches_covered": 100,
+      "percent_branches_covered_display": "100",
+      "missingLines": [
+        3410,
+        3414
+      ],
+      "missingBranches": []
+    },
+    {
+      "file": "order/models.py",
+      "name": "SalesOrderShipment.complete_shipment",
+      "startLine": 3198,
+      "covered_lines": 11,
+      "num_statements": 13,
+      "percent_covered": 78.94736842105263,
+      "percent_covered_display": "79",
+      "missing_lines": 2,
+      "excluded_lines": 0,
+      "percent_statements_covered": 84.61538461538461,
+      "percent_statements_covered_display": "85",
+      "num_branches": 6,
+      "num_partial_branches": 2,
+      "covered_branches": 4,
+      "missing_branches": 2,
+      "percent_branches_covered": 66.66666666666667,
+      "percent_branches_covered_display": "67",
+      "missingLines": [
+        3221,
+        3224
+      ],
+      "missingBranches": [
+        [
+          3220,
+          3221
+        ],
+        [
+          3223,
+          3224
+        ]
+      ]
+    },
+    {
+      "file": "order/models.py",
+      "name": "SalesOrderShipment.is_complete",
+      "startLine": 2942,
+      "covered_lines": 1,
+      "num_statements": 1,
+      "percent_covered": 100,
+      "percent_covered_display": "100",
+      "missing_lines": 0,
+      "excluded_lines": 0,
+      "percent_statements_covered": 100,
+      "percent_statements_covered_display": "100",
+      "num_branches": 0,
+      "num_partial_branches": 0,
+      "covered_branches": 0,
+      "missing_branches": 0,
+      "percent_branches_covered": 100,
+      "percent_branches_covered_display": "100",
+      "missingLines": [],
+      "missingBranches": []
+    },
+    {
+      "file": "order/models.py",
+      "name": "SalesOrderShipment.check_can_complete",
+      "startLine": 2950,
+      "covered_lines": 12,
+      "num_statements": 12,
+      "percent_covered": 100,
+      "percent_covered_display": "100",
+      "missing_lines": 0,
+      "excluded_lines": 0,
+      "percent_statements_covered": 100,
+      "percent_statements_covered_display": "100",
+      "num_branches": 8,
+      "num_partial_branches": 0,
+      "covered_branches": 8,
+      "missing_branches": 0,
+      "percent_branches_covered": 100,
+      "percent_branches_covered_display": "100",
+      "missingLines": [],
+      "missingBranches": []
+    },
+    {
+      "file": "order/models.py",
+      "name": "SalesOrderShipment.complete_allocations",
+      "startLine": 2981,
+      "covered_lines": 68,
+      "num_statements": 71,
+      "percent_covered": 92.47311827956989,
+      "percent_covered_display": "92",
+      "missing_lines": 3,
+      "excluded_lines": 0,
+      "percent_statements_covered": 95.77464788732394,
+      "percent_statements_covered_display": "96",
+      "num_branches": 22,
+      "num_partial_branches": 2,
+      "covered_branches": 18,
+      "missing_branches": 4,
+      "percent_branches_covered": 81.81818181818181,
+      "percent_branches_covered_display": "82",
+      "missingLines": [
+        3046,
+        3048,
+        3091
+      ],
+      "missingBranches": [
+        [
+          3043,
+          3046
+        ],
+        [
+          3046,
+          3048
+        ],
+        [
+          3046,
+          3050
+        ],
+        [
+          3090,
+          3091
+        ]
+      ]
+    },
+    {
+      "file": "stock/models.py",
+      "name": "StockItem.unallocated_quantity",
+      "startLine": 1810,
+      "covered_lines": 1,
+      "num_statements": 1,
+      "percent_covered": 100,
+      "percent_covered_display": "100",
+      "missing_lines": 0,
+      "excluded_lines": 0,
+      "percent_statements_covered": 100,
+      "percent_statements_covered_display": "100",
+      "num_branches": 0,
+      "num_partial_branches": 0,
+      "covered_branches": 0,
+      "missing_branches": 0,
+      "percent_branches_covered": 100,
+      "percent_branches_covered_display": "100",
+      "missingLines": [],
+      "missingBranches": []
+    },
+    {
+      "file": "stock/models.py",
+      "name": "StockItem.allocation_count",
+      "startLine": 1802,
+      "covered_lines": 4,
+      "num_statements": 4,
+      "percent_covered": 100,
+      "percent_covered_display": "100",
+      "missing_lines": 0,
+      "excluded_lines": 0,
+      "percent_statements_covered": 100,
+      "percent_statements_covered_display": "100",
+      "num_branches": 0,
+      "num_partial_branches": 0,
+      "covered_branches": 0,
+      "missing_branches": 0,
+      "percent_branches_covered": 100,
+      "percent_branches_covered_display": "100",
+      "missingLines": [],
+      "missingBranches": []
+    }
+  ],
+  "totals": {
+    "lines": 135,
+    "coveredLines": 126,
+    "branches": 54,
+    "coveredBranches": 47,
+    "statementsPercent": 93.33333333333333,
+    "branchesPercent": 87.03703703703704
+  },
+  "threshold": {
+    "statements": 100,
+    "branches": 100
+  },
+  "passed": false,
+  "excludedByThisSummary": []
+}

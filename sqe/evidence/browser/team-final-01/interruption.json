@@ -1,0 +1,10 @@
+{
+  "status": "INTERRUPTED / INCOMPLETE",
+  "observedAt": "2026-11-29T09:02:47Z",
+  "finalResultsWritten": false,
+  "executionStatusWritten": false,
+  "acceptedAsCompleteEvidence": false,
+  "observation": "The process was no longer present when polled. The terminal had reported six passes; there is no complete machine-readable result or complete cleanup audit. Cause is unconfirmed. Partial artifacts and run-basis are retained unchanged.",
+  "replacementRun": "team-final-02",
+  "dataPolicy": "Do not delete residual synthetic scenarios without an exact ownership record. The replacement uses fresh independently named data."
+}

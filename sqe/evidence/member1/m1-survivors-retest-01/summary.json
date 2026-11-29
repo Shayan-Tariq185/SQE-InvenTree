@@ -1,0 +1,26 @@
+{
+  "phase": "final",
+  "labels": [
+    "tests.team.m1.unit"
+  ],
+  "counts": {
+    "survived": 0,
+    "killed": 3,
+    "test-error": 0,
+    "invalid": 0
+  },
+  "total": 3,
+  "assertionKillScore": 100.0,
+  "equivalentExclusions": [],
+  "threshold": 80,
+  "completeInventory": false,
+  "scopeKind": "targeted survivor retest",
+  "requestedIds": [
+    "MI-037",
+    "MI-052",
+    "MI-061"
+  ],
+  "completeRequestedSet": true,
+  "restoredBaselinePassed": true,
+  "passed": true
+}

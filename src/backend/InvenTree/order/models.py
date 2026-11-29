@@ -3310,7 +3310,9 @@ class SalesOrderAllocation(models.Model):
             raise ValidationError({'item': _('Stock item has not been assigned')})
 
         try:
-            if self.line.part != self.item.part:
+            if self.line.part is None:
+                errors['line'] = _('Cannot allocate stock to a line without a part')
+            elif self.line.part != self.item.part:
                 variants = self.line.part.get_descendants(include_self=True)
                 if self.item.part not in variants:
                     errors['item'] = _(

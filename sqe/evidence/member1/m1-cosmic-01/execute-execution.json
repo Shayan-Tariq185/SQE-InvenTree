@@ -1,0 +1,20 @@
+{
+  "started": "2026-11-29T08:22:49.264Z",
+  "finished": "2026-11-29T08:34:21.124Z",
+  "command": [
+    "docker",
+    "compose",
+    "-f",
+    "sqe/compose.yml",
+    "exec",
+    "-T",
+    "-e",
+    "PYTHONPATH=/sqe-data/team-standard-tools",
+    "server",
+    "python",
+    "sqe/scripts/cosmic-member1.py",
+    "execute",
+    "m1-cosmic-01"
+  ],
+  "exitCode": 0
+}

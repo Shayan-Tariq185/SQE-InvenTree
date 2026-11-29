@@ -1,0 +1,1351 @@
+unformatted: File would be reformatted
+  --> sqe/scripts/analyze-member1-source.py:1:1
+1  | """Record actual source decisions; these are AST counts, not invented Sonar measures."""
+2  +
+3  | import ast
+4  | import hashlib
+5  | import json
+--------------------------------------------------------------------------------
+10 | source_path = root / 'src/backend/InvenTree/order/models.py'
+11 | source = source_path.read_text()
+12 | tree = ast.parse(source)
+   - allocation = next(n for n in tree.body if isinstance(n, ast.ClassDef) and n.name == 'SalesOrderAllocation')
+   - method = next(n for n in allocation.body if isinstance(n, ast.FunctionDef) and n.name == 'clean')
+13 + allocation = next(
+14 +     n
+15 +     for n in tree.body
+16 +     if isinstance(n, ast.ClassDef) and n.name == 'SalesOrderAllocation'
+17 + )
+18 + method = next(
+19 +     n for n in allocation.body if isinstance(n, ast.FunctionDef) and n.name == 'clean'
+20 + )
+21 | conditions = []
+22 | for node in ast.walk(method):
+23 |     if isinstance(node, ast.If):
+   -         conditions.append({'line':node.lineno, 'kind':'if/elif', 'predicate':ast.unparse(node.test), 'weight':1})
+24 +         conditions.append({
+25 +             'line': node.lineno,
+26 +             'kind': 'if/elif',
+27 +             'predicate': ast.unparse(node.test),
+28 +             'weight': 1,
+29 +         })
+30 |     elif isinstance(node, ast.BoolOp):
+   -         conditions.append({'line':node.lineno, 'kind':'short-circuit', 'predicate':ast.unparse(node), 'weight':len(node.values)-1})
+31 +         conditions.append({
+32 +             'line': node.lineno,
+33 +             'kind': 'short-circuit',
+34 +             'predicate': ast.unparse(node),
+35 +             'weight': len(node.values) - 1,
+36 +         })
+37 |     elif isinstance(node, ast.ExceptHandler):
+   -         conditions.append({'line':node.lineno, 'kind':'exception handler', 'predicate':ast.unparse(node.type), 'weight':1})
+   - report = {'source':'src/backend/InvenTree/order/models.py', 'sha256':hashlib.sha256(source.encode()).hexdigest(),
+   -           'function':'SalesOrderAllocation.clean', 'start':method.lineno, 'end':method.end_lineno,
+   -           'convention':'1 + if/elif + extra short-circuit operands + exception handlers',
+   -           'complexity':1+sum(n['weight'] for n in conditions),
+   -           'conditions':sorted(conditions,key=lambda n:n['line']), 'sonarFunctionMeasurement':None}
+   - print(json.dumps(report,indent=2))
+38 +         conditions.append({
+39 +             'line': node.lineno,
+40 +             'kind': 'exception handler',
+41 +             'predicate': ast.unparse(node.type),
+42 +             'weight': 1,
+43 +         })
+44 + report = {
+45 +     'source': 'src/backend/InvenTree/order/models.py',
+46 +     'sha256': hashlib.sha256(source.encode()).hexdigest(),
+47 +     'function': 'SalesOrderAllocation.clean',
+48 +     'start': method.lineno,
+49 +     'end': method.end_lineno,
+50 +     'convention': '1 + if/elif + extra short-circuit operands + exception handlers',
+51 +     'complexity': 1 + sum(n['weight'] for n in conditions),
+52 +     'conditions': sorted(conditions, key=lambda n: n['line']),
+53 +     'sonarFunctionMeasurement': None,
+54 + }
+55 + print(json.dumps(report, indent=2))
+
+unformatted: File would be reformatted
+  --> sqe/scripts/bootstrap.py:1:1
+18 | from users.models import RuleSet, TipResult
+19 | from django.conf import settings
+20 |
+   - if settings.DATABASES['default']['NAME'] != 'sqe' or settings.DATABASES['default']['HOST'] != 'db':
+21 + if (
+22 +     settings.DATABASES['default']['NAME'] != 'sqe'
+23 +     or settings.DATABASES['default']['HOST'] != 'db'
+24 + ):
+25 |     raise SystemExit('Bootstrap is restricted to the isolated SQE database')
+26 |
+27 | accounts = json.loads((root / 'sqe/.runtime/accounts.json').read_text())
+--------------------------------------------------------------------------------
+34 |     if not user.check_password(account['password']):
+35 |         user.set_password(account['password'])
+36 |     user.save()
+   -     EmailAddress.objects.update_or_create(user=user, email=user.email,
+   -                                          defaults={'verified': True, 'primary': True})
+37 +     EmailAddress.objects.update_or_create(
+38 +         user=user, email=user.email, defaults={'verified': True, 'primary': True}
+39 +     )
+40 |     if role != 'seed':
+41 |         group, _ = Group.objects.get_or_create(name=f'SQE {role}')
+42 |         for name in ('sales_order', 'part', 'part_category', 'stock', 'stock_location'):
+43 |             editable = role == 'operator' and name == 'sales_order'
+   -             RuleSet.objects.update_or_create(group=group, name=name, defaults={
+   -                 'can_view': True, 'can_add': editable,
+   -                 'can_change': editable, 'can_delete': False,
+   -             })
+44 +             RuleSet.objects.update_or_create(
+45 +                 group=group,
+46 +                 name=name,
+47 +                 defaults={
+48 +                     'can_view': True,
+49 +                     'can_add': editable,
+50 +                     'can_change': editable,
+51 +                     'can_delete': False,
+52 +                 },
+53 +             )
+54 |         user.groups.set([group])
+   -     TipResult.objects.update_or_create(user=user, tip_id='org.inventree.i.tip.ftug',
+   -                                        defaults={'finished': True})
+55 +     TipResult.objects.update_or_create(
+56 +         user=user, tip_id='org.inventree.i.tip.ftug', defaults={'finished': True}
+57 +     )
+58 |
+59 | InvenTreeSetting.set_setting('SALESORDER_SHIPMENT_REQUIRES_CHECK', True)
+60 | InvenTreeSetting.set_setting('SALESORDER_DEFAULT_SHIPMENT', False)
+   - print('SQE accounts ready: two non-staff roles and a separate seed account; check-before-send enabled.')
+61 + print(
+62 +     'SQE accounts ready: two non-staff roles and a separate seed account; check-before-send enabled.'
+63 + )
+
+unformatted: File would be reformatted
+  --> sqe/scripts/check-team-workflow.py:1:1
+1  | """Local configuration audit; this does not claim GitHub executed or enforced anything."""
+2  +
+3  | import hashlib
+4  | import json
+5  | from pathlib import Path
+--------------------------------------------------------------------------------
+16 |     'no_failure_suppression': '|| true' not in text and 'continue-on-error' not in text,
+17 |     'unit_execution': 'node sqe/scripts/run-member1-unit.mjs' in text,
+18 |     'scoped_coverage_gate': 'node sqe/scripts/summarize-member1-coverage.mjs' in text,
+   -     'mutation_execution_and_gate': 'node sqe/scripts/run-member1-mutation.mjs final' in text and '--review' in text,
+19 +     'mutation_execution_and_gate': 'node sqe/scripts/run-member1-mutation.mjs final'
+20 +     in text
+21 +     and '--review' in text,
+22 |     'api_execution': 'node sqe/scripts/run-member2-api.mjs' in text,
+23 |     'browser_execution': 'node scripts/run-browser.mjs' in text,
+24 |     'browser_completeness_audit': 'node scripts/verify-team-browser.mjs' in text,
+25 |     'sonar_waits_for_real_gate': '-Dsonar.qualitygate.wait=true' in text,
+26 |     'sonar_token_required': 'test -n "$SONAR_TOKEN"' in text,
+   -     'aggregate_requires_sonar_and_verification': set(jobs['gate']['needs']) == {'verification','sonar'},
+27 +     'aggregate_requires_sonar_and_verification': set(jobs['gate']['needs'])
+28 +     == {'verification', 'sonar'},
+29 |     'aggregate_runs_on_failure': jobs['gate']['if'] == 'always()',
+   -     'aggregate_checks_success': 'test "$SONAR_RESULT" = success' in text and 'test "$VERIFICATION_RESULT" = success' in text,
+   -     'failure_artifacts_preserved': any(step.get('if') == 'always()' and step.get('uses','').startswith('actions/upload-artifact@') for step in jobs['verification']['steps']),
+30 +     'aggregate_checks_success': 'test "$SONAR_RESULT" = success' in text
+31 +     and 'test "$VERIFICATION_RESULT" = success' in text,
+32 +     'failure_artifacts_preserved': any(
+33 +         step.get('if') == 'always()'
+34 +         and step.get('uses', '').startswith('actions/upload-artifact@')
+35 +         for step in jobs['verification']['steps']
+36 +     ),
+37 | }
+   - report = {'kind':'Local YAML/configuration audit only', 'checks':checks,
+   -           'passed':all(checks.values()), 'sourceSha256':hashlib.sha256(text.encode()).hexdigest(),
+   -           'githubExecutionVerified':False, 'branchProtectionVerified':False}
+   - print(json.dumps(report,indent=2))
+38 + report = {
+39 +     'kind': 'Local YAML/configuration audit only',
+40 +     'checks': checks,
+41 +     'passed': all(checks.values()),
+42 +     'sourceSha256': hashlib.sha256(text.encode()).hexdigest(),
+43 +     'githubExecutionVerified': False,
+44 +     'branchProtectionVerified': False,
+45 + }
+46 + print(json.dumps(report, indent=2))
+47 | raise SystemExit(0 if report['passed'] else 1)
+
+unformatted: File would be reformatted
+  --> sqe/scripts/inventory-scenarios.py:1:1
+1  | """Read-only inventory of the isolated database's exact synthetic scenario names."""
+2  +
+3  | import json
+4  | import os
+5  | import sys
+--------------------------------------------------------------------------------
+7  | sys.path.insert(0, '/home/inventree/src/backend/InvenTree')
+8  | os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'InvenTree.settings')
+9  | import django
+10 +
+11 | django.setup()
+12 | from django.conf import settings
+13 | from order.models import SalesOrder
+14 | from part.models import Part
+15 |
+   - if settings.DATABASES['default']['NAME'] != 'sqe' or settings.DATABASES['default']['HOST'] != 'db':
+16 + if (
+17 +     settings.DATABASES['default']['NAME'] != 'sqe'
+18 +     or settings.DATABASES['default']['HOST'] != 'db'
+19 + ):
+20 |     raise SystemExit('Inventory is restricted to the isolated SQE database')
+21 | pattern = r'^SQE-[a-f0-9]{24}$'
+22 | result = {
+   -     'orders': list(SalesOrder.objects.filter(reference__regex=pattern).values('pk', 'reference')),
+23 +     'orders': list(
+24 +         SalesOrder.objects.filter(reference__regex=pattern).values('pk', 'reference')
+25 +     ),
+26 |     'parts': list(Part.objects.filter(name__regex=pattern).values('pk', 'name')),
+27 | }
+28 | print('SQE_JSON=' + json.dumps(result, sort_keys=True))
+
+unformatted: File would be reformatted
+   --> sqe/scripts/mutation-integration.py:1:1
+3   | Source files are never overwritten. Baseline must pass. Syntax/setup failures and test
+4   | errors are retained separately from assertion kills. No equivalent mutants are waived.
+5   | """
+6   +
+7   | import argparse
+8   | import ast
+9   | import copy
+--------------------------------------------------------------------------------
+23  | os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'InvenTree.settings')
+24  | os.environ['TESTING'] = '1'
+25  | import django
+26  +
+27  | django.setup()
+28  | from django.core.cache import cache
+29  | from django.db import transaction
+--------------------------------------------------------------------------------
+39  | destination = Path(args.output)
+40  | destination.mkdir(parents=True, exist_ok=False)
+41  |
+    - targets = [(SalesOrderAllocation, 'clean'), (SalesOrderAllocation, 'complete_allocation'),
+    -            (SalesOrderShipment, 'complete_shipment'), (SalesOrderShipment, 'is_complete'),
+    -            (SalesOrderShipment, 'check_can_complete'), (SalesOrderShipment, 'complete_allocations'),
+    -            (StockItem, 'allocation_count'), (StockItem, 'unallocated_quantity')]
+42  + targets = [
+43  +     (SalesOrderAllocation, 'clean'),
+44  +     (SalesOrderAllocation, 'complete_allocation'),
+45  +     (SalesOrderShipment, 'complete_shipment'),
+46  +     (SalesOrderShipment, 'is_complete'),
+47  +     (SalesOrderShipment, 'check_can_complete'),
+48  +     (SalesOrderShipment, 'complete_allocations'),
+49  +     (StockItem, 'allocation_count'),
+50  +     (StockItem, 'unallocated_quantity'),
+51  + ]
+52  |
+53  |
+54  | def candidates(tree):
+55  |     """Four custom fault models, including quantity boundaries and Boolean guards."""
+56  |     for index, node in enumerate(ast.walk(tree)):
+57  |         if isinstance(node, ast.Compare) and len(node.ops) == 1:
+    -             swaps = {ast.Gt: ast.GtE, ast.GtE: ast.Gt, ast.Lt: ast.LtE,
+    -                      ast.LtE: ast.Lt, ast.Eq: ast.NotEq, ast.NotEq: ast.Eq,
+    -                      ast.Is: ast.IsNot, ast.IsNot: ast.Is,
+    -                      ast.In: ast.NotIn, ast.NotIn: ast.In}
+58  +             swaps = {
+59  +                 ast.Gt: ast.GtE,
+60  +                 ast.GtE: ast.Gt,
+61  +                 ast.Lt: ast.LtE,
+62  +                 ast.LtE: ast.Lt,
+63  +                 ast.Eq: ast.NotEq,
+64  +                 ast.NotEq: ast.Eq,
+65  +                 ast.Is: ast.IsNot,
+66  +                 ast.IsNot: ast.Is,
+67  +                 ast.In: ast.NotIn,
+68  +                 ast.NotIn: ast.In,
+69  +             }
+70  |             if type(node.ops[0]) in swaps:
+71  |                 replacement = copy.deepcopy(node)
+72  |                 replacement.ops = [swaps[type(node.ops[0])]()]
+--------------------------------------------------------------------------------
+80  |                 yield index, f'CO2-guard-drop-{side}', copy.deepcopy(operand)
+81  |         if isinstance(node, (ast.Assign, ast.AugAssign, ast.AnnAssign)):
+82  |             written = node.targets if isinstance(node, ast.Assign) else [node.target]
+    -             if any(isinstance(target, (ast.Attribute, ast.Subscript)) for target in written):
+    -                 yield index, 'CO3-state-write-deletion', ast.copy_location(ast.Pass(), node)
+83  +             if any(
+84  +                 isinstance(target, (ast.Attribute, ast.Subscript)) for target in written
+85  +             ):
+86  +                 yield (
+87  +                     index,
+88  +                     'CO3-state-write-deletion',
+89  +                     ast.copy_location(ast.Pass(), node),
+90  +                 )
+91  |         if isinstance(node, ast.Expr) and isinstance(node.value, ast.Call):
+92  |             called = node.value.func
+93  |             if isinstance(called, ast.Attribute) and called.attr in {
+    -                 'save', 'bulk_update', 'complete_allocations', 'check_can_complete',
+    -                 'refresh_from_db', 'bulk_offload_task'}:
+    -                 yield index, 'CO4-side-effect-deletion', ast.copy_location(ast.Pass(), node)
+94  +                 'save',
+95  +                 'bulk_update',
+96  +                 'complete_allocations',
+97  +                 'check_can_complete',
+98  +                 'refresh_from_db',
+99  +                 'bulk_offload_task',
+100 +             }:
+101 +                 yield (
+102 +                     index,
+103 +                     'CO4-side-effect-deletion',
+104 +                     ast.copy_location(ast.Pass(), node),
+105 +                 )
+106 |
+107 |
+108 | def transform(tree, index, replacement):
+109 |     target = list(ast.walk(tree))[index]
+110 +
+111 |     class Replace(ast.NodeTransformer):
+112 |         def visit(self, node):
+113 |             if node is target:
+114 |                 return ast.copy_location(copy.deepcopy(replacement), node)
+115 |             return super().visit(node)
+116 +
+117 |     return ast.fix_missing_locations(Replace().visit(tree))
+118 |
+119 |
+120 | def compile_method(raw, tree):
+121 |     tree.decorator_list = []
+    -     wrapper = ast.ClassDef(name='_SqeMutation', bases=[], type_params=[],
+    -                           keywords=[], body=[tree], decorator_list=[])
+122 +     wrapper = ast.ClassDef(
+123 +         name='_SqeMutation',
+124 +         bases=[],
+125 +         type_params=[],
+126 +         keywords=[],
+127 +         body=[tree],
+128 +         decorator_list=[],
+129 +     )
+130 |     module = ast.fix_missing_locations(ast.Module(body=[wrapper], type_ignores=[]))
+131 |     namespace = dict(raw.__globals__)
+132 |     exec(compile(module, inspect.getsourcefile(raw), 'exec'), namespace)
+133 |     compiled = namespace[wrapper.name].__dict__[raw.__name__]
+134 |     if compiled.__code__.co_freevars != raw.__code__.co_freevars:
+135 |         raise ValueError('Mutation changed closure requirements')
+    -     result = types.FunctionType(compiled.__code__, raw.__globals__, raw.__name__,
+    -                                 raw.__defaults__, raw.__closure__)
+136 +     result = types.FunctionType(
+137 +         compiled.__code__,
+138 +         raw.__globals__,
+139 +         raw.__name__,
+140 +         raw.__defaults__,
+141 +         raw.__closure__,
+142 +     )
+143 |     result.__kwdefaults__ = raw.__kwdefaults__
+144 |     return result
+145 |
+--------------------------------------------------------------------------------
+154 |     base_line = inspect.getsourcelines(raw)[1] - 1
+155 |     for index, operator, replacement in candidates(tree):
+156 |         mutant_tree = transform(copy.deepcopy(tree), index, replacement)
+    -         identifier = f'MI-{len(inventory)+1:03d}'
+157 +         identifier = f'MI-{len(inventory) + 1:03d}'
+158 |         candidate = list(ast.walk(tree))[index]
+    -         record = {'id': identifier, 'target': f'{model.__name__}.{name}',
+    -                   'operator': operator, 'sourceFile': inspect.getsourcefile(raw),
+    -                   'sourceLine': base_line + candidate.lineno,
+    -                   'before': ast.unparse(candidate), 'after': ast.unparse(replacement),
+    -                   'sourceSha256': hashlib.sha256(source.encode()).hexdigest()}
+159 +         record = {
+160 +             'id': identifier,
+161 +             'target': f'{model.__name__}.{name}',
+162 +             'operator': operator,
+163 +             'sourceFile': inspect.getsourcefile(raw),
+164 +             'sourceLine': base_line + candidate.lineno,
+165 +             'before': ast.unparse(candidate),
+166 +             'after': ast.unparse(replacement),
+167 +             'sourceSha256': hashlib.sha256(source.encode()).hexdigest(),
+168 +         }
+169 |         try:
+170 |             mutated = compile_method(raw, mutant_tree)
+171 |             # Preserve the actual transaction decorator of the bulk completion method.
+--------------------------------------------------------------------------------
+180 |
+181 | (destination / 'inventory.json').write_text(json.dumps(inventory, indent=2))
+182 | if args.phase == 'list':
+    -     print(json.dumps({'sites':len(inventory), 'valid':len(objects)}), flush=True)
+183 +     print(json.dumps({'sites': len(inventory), 'valid': len(objects)}), flush=True)
+184 |     sys.exit(0)
+185 |
+    - labels = ['tests.team.m1.unit'] if args.phase == 'final' else [
+    -     'tests.team.m1.unit.test_allocation_rules',
+    -     'tests.team.m1.unit.test_br2_part_validation',
+    -     'tests.team.m1.unit.test_mcc_mcdc_allocation',
+    -     'tests.team.m1.unit.test_shipment_complete_rules']
+186 + labels = (
+187 +     ['tests.team.m1.unit']
+188 +     if args.phase == 'final'
+189 +     else [
+190 +         'tests.team.m1.unit.test_allocation_rules',
+191 +         'tests.team.m1.unit.test_br2_part_validation',
+192 +         'tests.team.m1.unit.test_mcc_mcdc_allocation',
+193 +         'tests.team.m1.unit.test_shipment_complete_rules',
+194 +     ]
+195 + )
+196 | runner = DiscoverRunner(verbosity=0, interactive=False, keepdb=True)
+197 | runner.setup_test_environment()
+198 | database = runner.setup_databases()
+--------------------------------------------------------------------------------
+204 |     stream = io.StringIO()
+205 |     suite = runner.build_suite(labels)
+206 |     started = time.monotonic()
+    -     result = unittest.TextTestRunner(stream=stream, verbosity=1, failfast=False).run(suite)
+    -     return {'tests':result.testsRun, 'failures':len(result.failures), 'errors':len(result.errors),
+    -             'skipped':len(result.skipped), 'passed':result.wasSuccessful(),
+    -             'seconds':time.monotonic()-started,
+    -             'failedTests':[test.id() for test, _ in result.failures],
+    -             'errorTests':[test.id() for test, _ in result.errors], 'output':stream.getvalue()}
+207 +     result = unittest.TextTestRunner(stream=stream, verbosity=1, failfast=False).run(
+208 +         suite
+209 +     )
+210 +     return {
+211 +         'tests': result.testsRun,
+212 +         'failures': len(result.failures),
+213 +         'errors': len(result.errors),
+214 +         'skipped': len(result.skipped),
+215 +         'passed': result.wasSuccessful(),
+216 +         'seconds': time.monotonic() - started,
+217 +         'failedTests': [test.id() for test, _ in result.failures],
+218 +         'errorTests': [test.id() for test, _ in result.errors],
+219 +         'output': stream.getvalue(),
+220 +     }
+221 |
+222 |
+223 | try:
+224 |     baseline = execute()
+225 |     (destination / 'baseline.json').write_text(json.dumps(baseline, indent=2))
+226 |     if not baseline['passed'] or baseline['skipped']:
+    -         raise RuntimeError('Baseline must pass without skips before any mutant execution')
+    -     for record in inventory[:args.limit]:
+227 +         raise RuntimeError(
+228 +             'Baseline must pass without skips before any mutant execution'
+229 +         )
+230 +     for record in inventory[: args.limit]:
+231 |         if record['compileStatus'] != 'valid':
+    -             results.append({**record, 'status':'invalid'})
+232 +             results.append({**record, 'status': 'invalid'})
+233 |             continue
+234 |         model, name, original, mutant = objects[record['id']]
+235 |         try:
+--------------------------------------------------------------------------------
+237 |             execution = execute()
+238 |             # Unexpected exceptions are distinguished for review, never silently used
+239 |             # as an assertion kill or equivalent-mutant exclusion.
+    -             status = 'survived' if execution['passed'] else (
+    -                 'test-error' if execution['errors'] else 'killed')
+    -             results.append({**record, 'status':status, 'execution':execution})
+240 +             status = (
+241 +                 'survived'
+242 +                 if execution['passed']
+243 +                 else ('test-error' if execution['errors'] else 'killed')
+244 +             )
+245 +             results.append({**record, 'status': status, 'execution': execution})
+246 |         finally:
+247 |             setattr(model, name, original)
+248 |         (destination / 'results.json').write_text(json.dumps(results, indent=2))
+    -         print(f"{record['id']} {record['target']} {status} ({execution['seconds']:.1f}s)", flush=True)
+249 +         print(
+250 +             f'{record["id"]} {record["target"]} {status} ({execution["seconds"]:.1f}s)',
+251 +             flush=True,
+252 +         )
+253 |     verification = execute()
+    -     (destination / 'restored-baseline.json').write_text(json.dumps(verification, indent=2))
+    -     counts = {status:sum(r['status']==status for r in results)
+    -               for status in ['survived','killed','test-error','invalid']}
+254 +     (destination / 'restored-baseline.json').write_text(
+255 +         json.dumps(verification, indent=2)
+256 +     )
+257 +     counts = {
+258 +         status: sum(r['status'] == status for r in results)
+259 +         for status in ['survived', 'killed', 'test-error', 'invalid']
+260 +     }
+261 |     denominator = counts['survived'] + counts['killed'] + counts['test-error']
+    -     summary = {'phase':args.phase, 'labels':labels, 'counts':counts, 'total':len(results),
+    -                'assertionKillScore':100*counts['killed']/denominator if denominator else 0,
+    -                'equivalentExclusions':[], 'threshold':80,
+    -                'completeInventory':len(results)==len(inventory),
+    -                'restoredBaselinePassed':verification['passed'],
+    -                'passed':bool(denominator and 100*counts['killed']/denominator>=80
+    -                              and not counts['test-error'] and verification['passed'])}
+262 +     summary = {
+263 +         'phase': args.phase,
+264 +         'labels': labels,
+265 +         'counts': counts,
+266 +         'total': len(results),
+267 +         'assertionKillScore': 100 * counts['killed'] / denominator
+268 +         if denominator
+269 +         else 0,
+270 +         'equivalentExclusions': [],
+271 +         'threshold': 80,
+272 +         'completeInventory': len(results) == len(inventory),
+273 +         'restoredBaselinePassed': verification['passed'],
+274 +         'passed': bool(
+275 +             denominator
+276 +             and 100 * counts['killed'] / denominator >= 80
+277 +             and not counts['test-error']
+278 +             and verification['passed']
+279 +         ),
+280 +     }
+281 |     (destination / 'summary.json').write_text(json.dumps(summary, indent=2))
+282 |     print(json.dumps(summary), flush=True)
+283 | finally:
+
+unformatted: File would be reformatted
+   --> sqe/scripts/scenario.py:1:1
+17  | from django.contrib.auth.models import User
+18  | from django.db import transaction
+19  | from company.models import Company
+    - from order.models import SalesOrder, SalesOrderLineItem, SalesOrderShipment, SalesOrderAllocation
+20  + from order.models import (
+21  +     SalesOrder,
+22  +     SalesOrderLineItem,
+23  +     SalesOrderShipment,
+24  +     SalesOrderAllocation,
+25  + )
+26  | from part.models import Part
+27  | from stock.models import StockItem, StockLocation
+28  |
+--------------------------------------------------------------------------------
+35  | args = parser.parse_args()
+36  | if not re.fullmatch(r'SQE-[a-f0-9]{24}', args.name):
+37  |     raise SystemExit('A complete SQE scenario identifier is required')
+    - if settings.DATABASES['default']['NAME'] != 'sqe' or settings.DATABASES['default']['HOST'] != 'db':
+    -     raise SystemExit('Refusing to modify a database outside the isolated SQE Compose environment')
+38  + if (
+39  +     settings.DATABASES['default']['NAME'] != 'sqe'
+40  +     or settings.DATABASES['default']['HOST'] != 'db'
+41  + ):
+42  +     raise SystemExit(
+43  +         'Refusing to modify a database outside the isolated SQE Compose environment'
+44  +     )
+45  |
+46  | name = args.name
+47  | with transaction.atomic():
+--------------------------------------------------------------------------------
+51  |         if not 0 < args.required <= 100 or not 0 < args.stock <= 100:
+52  |             raise SystemExit('Synthetic quantities must be between 1 and 100')
+53  |         customer = Company.objects.create(name=name, is_customer=True)
+    -         part = Part.objects.create(name=name, description='Synthetic SQE part',
+    -                                    salable=True, active=True, virtual=False)
+54  +         part = Part.objects.create(
+55  +             name=name,
+56  +             description='Synthetic SQE part',
+57  +             salable=True,
+58  +             active=True,
+59  +             virtual=False,
+60  +         )
+61  |         location = StockLocation.objects.create(name=name)
+    -         stock = StockItem.objects.create(part=part, location=location, quantity=args.stock, status=10)
+    -         order = SalesOrder.objects.create(reference=name, customer=customer, status=10,
+    -                                           description='Synthetic SQE order')
+    -         line = SalesOrderLineItem.objects.create(order=order, part=part, quantity=args.required)
+    -         shipment = SalesOrderShipment.objects.create(order=order, reference='S1',
+    -             checked_by=None if args.unchecked else User.objects.get(username='sqe_operator'))
+    -         result = dict(name=name, customer=customer.pk, part=part.pk, location=location.pk,
+    -                       stock=stock.pk, order=order.pk, line=line.pk, shipment=shipment.pk,
+    -                       required=args.required, initial_stock=args.stock)
+62  +         stock = StockItem.objects.create(
+63  +             part=part, location=location, quantity=args.stock, status=10
+64  +         )
+65  +         order = SalesOrder.objects.create(
+66  +             reference=name,
+67  +             customer=customer,
+68  +             status=10,
+69  +             description='Synthetic SQE order',
+70  +         )
+71  +         line = SalesOrderLineItem.objects.create(
+72  +             order=order, part=part, quantity=args.required
+73  +         )
+74  +         shipment = SalesOrderShipment.objects.create(
+75  +             order=order,
+76  +             reference='S1',
+77  +             checked_by=None
+78  +             if args.unchecked
+79  +             else User.objects.get(username='sqe_operator'),
+80  +         )
+81  +         result = dict(
+82  +             name=name,
+83  +             customer=customer.pk,
+84  +             part=part.pk,
+85  +             location=location.pk,
+86  +             stock=stock.pk,
+87  +             order=order.pk,
+88  +             line=line.pk,
+89  +             shipment=shipment.pk,
+90  +             required=args.required,
+91  +             initial_stock=args.stock,
+92  +         )
+93  |     elif args.action == 'snapshot':
+94  |         orders = SalesOrder.objects.filter(reference=name)
+95  |         result = {
+96  |             'orders': list(orders.values('pk', 'reference', 'status')),
+    -             'lines': list(SalesOrderLineItem.objects.filter(order__in=orders).values('pk', 'quantity', 'shipped')),
+    -             'shipments': list(SalesOrderShipment.objects.filter(order__in=orders).values(
+    -                 'pk', 'reference', 'shipment_date', 'checked_by_id', 'tracking_number', 'invoice_number', 'link')),
+    -             'allocations': list(SalesOrderAllocation.objects.filter(line__order__in=orders).values(
+    -                 'pk', 'line_id', 'item_id', 'shipment_id', 'quantity')),
+    -             'stock': list(StockItem.objects.filter(part__name=name).values(
+    -                 'pk', 'quantity', 'location_id', 'customer_id', 'sales_order_id', 'parent_id')),
+97  +             'lines': list(
+98  +                 SalesOrderLineItem.objects.filter(order__in=orders).values(
+99  +                     'pk', 'quantity', 'shipped'
+100 +                 )
+101 +             ),
+102 +             'shipments': list(
+103 +                 SalesOrderShipment.objects.filter(order__in=orders).values(
+104 +                     'pk',
+105 +                     'reference',
+106 +                     'shipment_date',
+107 +                     'checked_by_id',
+108 +                     'tracking_number',
+109 +                     'invoice_number',
+110 +                     'link',
+111 +                 )
+112 +             ),
+113 +             'allocations': list(
+114 +                 SalesOrderAllocation.objects.filter(line__order__in=orders).values(
+115 +                     'pk', 'line_id', 'item_id', 'shipment_id', 'quantity'
+116 +                 )
+117 +             ),
+118 +             'stock': list(
+119 +                 StockItem.objects.filter(part__name=name).values(
+120 +                     'pk',
+121 +                     'quantity',
+122 +                     'location_id',
+123 +                     'customer_id',
+124 +                     'sales_order_id',
+125 +                     'parent_id',
+126 +                 )
+127 +             ),
+128 |         }
+129 |     else:
+130 |         orders = SalesOrder.objects.filter(reference=name)
+--------------------------------------------------------------------------------
+134 |         Part.objects.filter(name=name).delete()
+135 |         Company.objects.filter(name=name).delete()
+136 |         StockLocation.objects.filter(name=name).delete()
+    -         remaining = sum(q.count() for q in (
+    -             SalesOrder.objects.filter(reference=name), Part.objects.filter(name=name),
+    -             Company.objects.filter(name=name), StockLocation.objects.filter(name=name)))
+137 +         remaining = sum(
+138 +             q.count()
+139 +             for q in (
+140 +                 SalesOrder.objects.filter(reference=name),
+141 +                 Part.objects.filter(name=name),
+142 +                 Company.objects.filter(name=name),
+143 +                 StockLocation.objects.filter(name=name),
+144 +             )
+145 +         )
+146 |         if remaining:
+147 |             raise RuntimeError(f'Cleanup incomplete: {remaining} owned records remain')
+148 |         result = {'name': name, 'remaining': remaining}
+
+unformatted: File would be reformatted
+  --> sqe/scripts/security-config.py:1:1
+1  | """Print only the deployment settings relevant to this defensive assessment."""
+2  +
+3  | import json
+4  | import os
+5  | import sys
+--------------------------------------------------------------------------------
+7  | sys.path.insert(0, '/home/inventree/src/backend/InvenTree')
+8  | os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'InvenTree.settings')
+9  | import django
+10 +
+11 | django.setup()
+12 | from django.conf import settings
+13 |
+   - names = ('DEBUG', 'SESSION_COOKIE_HTTPONLY', 'SESSION_COOKIE_SECURE', 'SESSION_COOKIE_SAMESITE',
+   -          'CSRF_COOKIE_HTTPONLY', 'CSRF_COOKIE_SECURE', 'CSRF_COOKIE_SAMESITE',
+   -          'ALLOWED_HOSTS', 'CORS_ALLOWED_ORIGINS', 'CORS_ALLOW_ALL_ORIGINS',
+   -          'CSRF_TRUSTED_ORIGINS', 'BASIC_AUTH_ENABLED', 'X_FRAME_OPTIONS', 'SECURE_CONTENT_TYPE_NOSNIFF')
+14 + names = (
+15 +     'DEBUG',
+16 +     'SESSION_COOKIE_HTTPONLY',
+17 +     'SESSION_COOKIE_SECURE',
+18 +     'SESSION_COOKIE_SAMESITE',
+19 +     'CSRF_COOKIE_HTTPONLY',
+20 +     'CSRF_COOKIE_SECURE',
+21 +     'CSRF_COOKIE_SAMESITE',
+22 +     'ALLOWED_HOSTS',
+23 +     'CORS_ALLOWED_ORIGINS',
+24 +     'CORS_ALLOW_ALL_ORIGINS',
+25 +     'CSRF_TRUSTED_ORIGINS',
+26 +     'BASIC_AUTH_ENABLED',
+27 +     'X_FRAME_OPTIONS',
+28 +     'SECURE_CONTENT_TYPE_NOSNIFF',
+29 + )
+30 | result = {name: getattr(settings, name, None) for name in names}
+31 | result['database_engine'] = settings.DATABASES['default']['ENGINE']
+32 | result['middleware'] = settings.MIDDLEWARE
+   - result['authentication_classes'] = settings.REST_FRAMEWORK['DEFAULT_AUTHENTICATION_CLASSES']
+33 + result['authentication_classes'] = settings.REST_FRAMEWORK[
+34 +     'DEFAULT_AUTHENTICATION_CLASSES'
+35 + ]
+36 | result['permission_classes'] = settings.REST_FRAMEWORK['DEFAULT_PERMISSION_CLASSES']
+37 | print('SQE_JSON=' + json.dumps(result, sort_keys=True))
+
+unformatted: File would be reformatted
+  --> sqe/scripts/server.py:1:1
+18 | if not config.exists():
+19 |     shutil.copyfile(root / 'src/backend/InvenTree/config_template.yaml', config)
+20 | backend = root / 'src/backend/InvenTree'
+   - subprocess.run([sys.executable, str(backend / 'manage.py'), 'migrate', '--noinput'], check=True)
+21 + subprocess.run(
+22 +     [sys.executable, str(backend / 'manage.py'), 'migrate', '--noinput'], check=True
+23 + )
+24 | subprocess.run([sys.executable, str(root / 'sqe/scripts/bootstrap.py')], check=True)
+25 | os.chdir(backend)
+   - source_files = ['src/backend/InvenTree/order/models.py', 'src/backend/InvenTree/stock/models.py']
+   - (data / 'source-start.json').write_text(json.dumps({
+   -     'recordedAt': datetime.now(timezone.utc).isoformat(),
+   -     'purpose': 'Backend source read immediately before starting the no-reload Django process',
+   -     'sha256': {file: hashlib.sha256((root / file).read_bytes()).hexdigest() for file in source_files},
+   - }, indent=2))
+   - os.execv(sys.executable, [sys.executable, 'manage.py', 'runserver', '0.0.0.0:8000', '--noreload'])
+26 + source_files = [
+27 +     'src/backend/InvenTree/order/models.py',
+28 +     'src/backend/InvenTree/stock/models.py',
+29 + ]
+30 + (data / 'source-start.json').write_text(
+31 +     json.dumps(
+32 +         {
+33 +             'recordedAt': datetime.now(timezone.utc).isoformat(),
+34 +             'purpose': 'Backend source read immediately before starting the no-reload Django process',
+35 +             'sha256': {
+36 +                 file: hashlib.sha256((root / file).read_bytes()).hexdigest()
+37 +                 for file in source_files
+38 +             },
+39 +         },
+40 +         indent=2,
+41 +     )
+42 + )
+43 + os.execv(
+44 +     sys.executable,
+45 +     [sys.executable, 'manage.py', 'runserver', '0.0.0.0:8000', '--noreload'],
+46 + )
+
+unformatted: File would be reformatted
+   --> tools/func_coverage.py:1:1
+30  | try:
+31  |     import yaml
+32  | except ImportError:
+    -     print("ERROR: PyYAML not installed. Run: pip install pyyaml", file=sys.stderr)
+33  +     print('ERROR: PyYAML not installed. Run: pip install pyyaml', file=sys.stderr)
+34  |     sys.exit(2)
+35  |
+36  |
+    - def find_function_ranges(source_path: str, wanted: set[str]) -> dict[str, tuple[int, int]]:
+37  + def find_function_ranges(
+38  +     source_path: str, wanted: set[str]
+39  + ) -> dict[str, tuple[int, int]]:
+40  |     """
+41  |     Parse the source file and return {qualified_name: (start_line, end_line)}
+42  |     for each function name in `wanted`.
+--------------------------------------------------------------------------------
+45  |       - top-level functions:  "func_name"
+46  |       - class methods:        "ClassName.method_name"
+47  |     """
+    -     source = Path(source_path).read_text(encoding="utf-8")
+48  +     source = Path(source_path).read_text(encoding='utf-8')
+49  |     tree = ast.parse(source)
+50  |     out: dict[str, tuple[int, int]] = {}
+51  |
+    -     def visit(node: ast.AST, prefix: str = "") -> None:
+52  +     def visit(node: ast.AST, prefix: str = '') -> None:
+53  |         for child in ast.iter_child_nodes(node):
+54  |             if isinstance(child, ast.ClassDef):
+    -                 visit(child, prefix + child.name + ".")
+55  +                 visit(child, prefix + child.name + '.')
+56  |             elif isinstance(child, (ast.FunctionDef, ast.AsyncFunctionDef)):
+57  |                 name = prefix + child.name
+58  |                 if name in wanted:
+--------------------------------------------------------------------------------
+64  |     return out
+65  |
+66  |
+    - def check_coverage(cov_data: dict, file_key: str, functions: list[str],
+    -                    justified: set[str]) -> list[dict]:
+67  + def check_coverage(
+68  +     cov_data: dict, file_key: str, functions: list[str], justified: set[str]
+69  + ) -> list[dict]:
+70  |     """
+71  |     For each function, compute statement and branch coverage.
+72  |     Returns a list of result dicts.
+73  |     """
+    -     if file_key not in cov_data.get("files", {}):
+    -         print(f"WARNING: '{file_key}' not found in coverage data. Available keys:",
+    -               file=sys.stderr)
+    -         for k in list(cov_data["files"].keys())[:10]:
+    -             print(f"  {k}", file=sys.stderr)
+    -         return [{"fn": fn, "error": "file not found in coverage"} for fn in functions]
+74  +     if file_key not in cov_data.get('files', {}):
+75  +         print(
+76  +             f"WARNING: '{file_key}' not found in coverage data. Available keys:",
+77  +             file=sys.stderr,
+78  +         )
+79  +         for k in list(cov_data['files'].keys())[:10]:
+80  +             print(f'  {k}', file=sys.stderr)
+81  +         return [{'fn': fn, 'error': 'file not found in coverage'} for fn in functions]
+82  |
+    -     file_data = cov_data["files"][file_key]
+    -     executed = set(file_data.get("executed_lines", []))
+    -     missing_lines = set(file_data.get("missing_lines", []))
+    -     missing_branches = file_data.get("missing_branches", [])  # list of [from, to] pairs
+83  +     file_data = cov_data['files'][file_key]
+84  +     executed = set(file_data.get('executed_lines', []))
+85  +     missing_lines = set(file_data.get('missing_lines', []))
+86  +     missing_branches = file_data.get('missing_branches', [])  # list of [from, to] pairs
+87  |
+88  |     rng = find_function_ranges(file_key, set(functions))
+89  |     results = []
+90  |
+91  |     for fn in functions:
+92  |         if fn not in rng:
+    -             results.append({"fn": fn, "error": "not found in AST"})
+93  +             results.append({'fn': fn, 'error': 'not found in AST'})
+94  |             continue
+95  |
+96  |         start, end = rng[fn]
+97  |
+98  |         fn_executed = [l for l in executed if start <= l <= end]
+99  |         fn_missing = [
+    -             l for l in missing_lines
+    -             if start <= l <= end
+    -             and f"{file_key}:{l}" not in justified
+100 +             l
+101 +             for l in missing_lines
+102 +             if start <= l <= end and f'{file_key}:{l}' not in justified
+103 |         ]
+104 |         fn_missing_br = [
+    -             br for br in missing_branches
+    -             if start <= br[0] <= end
+    -             and f"{file_key}:{br[0]}" not in justified
+105 +             br
+106 +             for br in missing_branches
+107 +             if start <= br[0] <= end and f'{file_key}:{br[0]}' not in justified
+108 |         ]
+109 |
+110 |         total_stmts = len(fn_executed) + len(fn_missing)
+111 |         stmt_pct = 100.0 * len(fn_executed) / total_stmts if total_stmts else 100.0
+112 |
+113 |         results.append({
+    -             "fn": fn,
+    -             "file": file_key,
+    -             "lines": (start, end),
+    -             "stmt_pct": stmt_pct,
+    -             "missing_lines": fn_missing,
+    -             "missing_branches": fn_missing_br,
+    -             "ok": len(fn_missing) == 0 and len(fn_missing_br) == 0,
+114 +             'fn': fn,
+115 +             'file': file_key,
+116 +             'lines': (start, end),
+117 +             'stmt_pct': stmt_pct,
+118 +             'missing_lines': fn_missing,
+119 +             'missing_branches': fn_missing_br,
+120 +             'ok': len(fn_missing) == 0 and len(fn_missing_br) == 0,
+121 |         })
+122 |
+123 |     return results
+--------------------------------------------------------------------------------
+125 |
+126 | def main() -> int:
+127 |     if len(sys.argv) != 3:
+    -         print("Usage: func_coverage.py coverage.json scope.yml", file=sys.stderr)
+128 +         print('Usage: func_coverage.py coverage.json scope.yml', file=sys.stderr)
+129 |         return 2
+130 |
+131 |     cov_path, scope_path = sys.argv[1], sys.argv[2]
+132 |
+133 |     try:
+    -         cov_data = json.loads(Path(cov_path).read_text(encoding="utf-8"))
+134 +         cov_data = json.loads(Path(cov_path).read_text(encoding='utf-8'))
+135 |     except FileNotFoundError:
+    -         print(f"ERROR: coverage file not found: {cov_path}", file=sys.stderr)
+136 +         print(f'ERROR: coverage file not found: {cov_path}', file=sys.stderr)
+137 |         return 2
+138 |
+139 |     try:
+    -         scope = yaml.safe_load(Path(scope_path).read_text(encoding="utf-8"))
+140 +         scope = yaml.safe_load(Path(scope_path).read_text(encoding='utf-8'))
+141 |     except FileNotFoundError:
+    -         print(f"ERROR: scope file not found: {scope_path}", file=sys.stderr)
+142 +         print(f'ERROR: scope file not found: {scope_path}', file=sys.stderr)
+143 |         return 2
+144 |
+    -     justified: set[str] = set(scope.get("justified_uncovered", {}).keys())
+145 +     justified: set[str] = set(scope.get('justified_uncovered', {}).keys())
+146 |
+147 |     all_ok = True
+    -     print(f"\n{'File / Function':<55} {'Stmt%':>6}  {'Missing lines':<20}  Missing branches")
+    -     print("-" * 110)
+148 +     print(
+149 +         f'\n{"File / Function":<55} {"Stmt%":>6}  {"Missing lines":<20}  Missing branches'
+150 +     )
+151 +     print('-' * 110)
+152 |
+    -     for target in scope.get("targets", []):
+    -         file_key = target["file"]
+    -         functions = target["functions"]
+153 +     for target in scope.get('targets', []):
+154 +         file_key = target['file']
+155 +         functions = target['functions']
+156 |         results = check_coverage(cov_data, file_key, functions, justified)
+157 |
+158 |         for r in results:
+    -             if "error" in r:
+    -                 print(f"  {file_key}::{r['fn']:<48}  ERROR: {r['error']}")
+159 +             if 'error' in r:
+160 +                 print(f'  {file_key}::{r["fn"]:<48}  ERROR: {r["error"]}')
+161 |                 all_ok = False
+162 |                 continue
+163 |
+    -             status = "✓" if r["ok"] else "✗"
+    -             ml = str(r["missing_lines"]) if r["missing_lines"] else "-"
+    -             mb = str(r["missing_branches"]) if r["missing_branches"] else "-"
+    -             print(f"  {status} {file_key}::{r['fn']:<48}  {r['stmt_pct']:>5.1f}%  {ml:<20}  {mb}")
+    -             if not r["ok"]:
+164 +             status = '✓' if r['ok'] else '✗'
+165 +             ml = str(r['missing_lines']) if r['missing_lines'] else '-'
+166 +             mb = str(r['missing_branches']) if r['missing_branches'] else '-'
+167 +             print(
+168 +                 f'  {status} {file_key}::{r["fn"]:<48}  {r["stmt_pct"]:>5.1f}%  {ml:<20}  {mb}'
+169 +             )
+170 +             if not r['ok']:
+171 |                 all_ok = False
+172 |
+    -     print("-" * 110)
+173 +     print('-' * 110)
+174 |
+175 |     # List missing functions
+    -     for target in scope.get("targets", []):
+    -         for r in check_coverage(cov_data, target["file"], target["functions"], justified):
+    -             if r.get("error") == "not found in AST":
+    -                 print(f"NOT FOUND IN SOURCE: {target['file']}::{r['fn']}", file=sys.stderr)
+176 +     for target in scope.get('targets', []):
+177 +         for r in check_coverage(
+178 +             cov_data, target['file'], target['functions'], justified
+179 +         ):
+180 +             if r.get('error') == 'not found in AST':
+181 +                 print(
+182 +                     f'NOT FOUND IN SOURCE: {target["file"]}::{r["fn"]}', file=sys.stderr
+183 +                 )
+184 |                 all_ok = False
+185 |
+186 |     if all_ok:
+    -         print("\n✓ All scoped functions reach 100% statement + branch coverage.")
+187 +         print('\n✓ All scoped functions reach 100% statement + branch coverage.')
+188 |         return 0
+189 |     else:
+    -         print("\n✗ Coverage gaps found (see table above). Fix tests or add justified_uncovered entries.",
+    -               file=sys.stderr)
+190 +         print(
+191 +             '\n✗ Coverage gaps found (see table above). Fix tests or add justified_uncovered entries.',
+192 +             file=sys.stderr,
+193 +         )
+194 |         return 1
+195 |
+196 |
+    - if __name__ == "__main__":
+197 + if __name__ == '__main__':
+198 |     sys.exit(main())
+
+unformatted: File would be reformatted
+   --> tools/mutation/analyse_survivors.py:1:1
+18  | def load_cosmic_ray(session_path: str) -> list[dict]:
+19  |     """Load results from Cosmic Ray SQLite session via cr-report JSON output."""
+20  |     import subprocess
+21  +
+22  |     result = subprocess.run(
+    -         ["cr-report", "--json", session_path],
+    -         capture_output=True, text=True
+23  +         ['cr-report', '--json', session_path], capture_output=True, text=True
+24  |     )
+25  |     if result.returncode != 0:
+26  |         # Fallback: try cr-report without --json flag and parse text
+--------------------------------------------------------------------------------
+33  |
+34  | def load_custom(custom_path: str) -> list[dict]:
+35  |     try:
+    -         return json.loads(Path(custom_path).read_text(encoding="utf-8"))
+36  +         return json.loads(Path(custom_path).read_text(encoding='utf-8'))
+37  |     except (FileNotFoundError, json.JSONDecodeError):
+38  |         return []
+39  |
+40  |
+41  | def compute_score(results: list[dict]) -> tuple[int, int, float]:
+42  |     total = len(results)
+    -     killed = sum(1 for r in results if r.get("killed", False))
+43  +     killed = sum(1 for r in results if r.get('killed', False))
+44  |     # Exclude equivalents from denominator
+    -     equivalents = sum(1 for r in results if r.get("class") == "equivalent")
+45  +     equivalents = sum(1 for r in results if r.get('class') == 'equivalent')
+46  |     effective_total = total - equivalents
+47  |     score = 100.0 * killed / effective_total if effective_total > 0 else 0.0
+48  |     return killed, total, score
+--------------------------------------------------------------------------------
+53  |     Heuristic classification – fill manually after inspection.
+54  |     Returns: 'equivalent' | 'missing_test' | 'weak_assertion' | 'unknown'
+55  |     """
+    -     op = mutant.get("operator", "")
+56  +     op = mutant.get('operator', '')
+57  |     # Logging/string mutations are often equivalent
+    -     if "log" in str(mutant.get("stdout", "")).lower():
+    -         return "equivalent"
+    -     if op in ("CO-3",) and not mutant.get("killed"):
+    -         return "missing_test"
+    -     if op in ("CO-1",) and not mutant.get("killed"):
+    -         return "missing_test"   # boundary test missing
+    -     if op in ("CO-2",) and not mutant.get("killed"):
+    -         return "weak_assertion"
+    -     return "unknown"
+58  +     if 'log' in str(mutant.get('stdout', '')).lower():
+59  +         return 'equivalent'
+60  +     if op in ('CO-3',) and not mutant.get('killed'):
+61  +         return 'missing_test'
+62  +     if op in ('CO-1',) and not mutant.get('killed'):
+63  +         return 'missing_test'  # boundary test missing
+64  +     if op in ('CO-2',) and not mutant.get('killed'):
+65  +         return 'weak_assertion'
+66  +     return 'unknown'
+67  |
+68  |
+69  | def main():
+70  |     parser = argparse.ArgumentParser()
+    -     parser.add_argument("session", help="Cosmic Ray session .sqlite file")
+    -     parser.add_argument("custom_json", help="Custom operator results JSON")
+    -     parser.add_argument("output", help="Output summary text file")
+    -     parser.add_argument("--min-score", type=float, default=80.0)
+71  +     parser.add_argument('session', help='Cosmic Ray session .sqlite file')
+72  +     parser.add_argument('custom_json', help='Custom operator results JSON')
+73  +     parser.add_argument('output', help='Output summary text file')
+74  +     parser.add_argument('--min-score', type=float, default=80.0)
+75  |     args = parser.parse_args()
+76  |
+77  |     cr_results = load_cosmic_ray(args.session)
+78  |     custom_results = load_custom(args.custom_json)
+79  |
+80  |     # Classify survivors
+    -     survivors = [r for r in custom_results if not r.get("killed", False)]
+81  +     survivors = [r for r in custom_results if not r.get('killed', False)]
+82  |     for s in survivors:
+    -         s["class"] = classify(s)
+83  +         s['class'] = classify(s)
+84  |
+85  |     all_results = cr_results + custom_results
+86  |     killed, total, score = compute_score(all_results)
+87  |
+88  |     lines = [
+    -         "=" * 70,
+    -         "MUTATION TESTING SUMMARY",
+    -         "=" * 70,
+    -         f"Total mutants:    {total}",
+    -         f"Killed:           {killed}",
+    -         f"Survived:         {total - killed}",
+    -         f"Mutation score:   {score:.1f}%  (killed / (total - equivalent))",
+    -         f"Threshold:        {args.min_score}%",
+    -         "",
+    -         "SURVIVING MUTANTS (classified):",
+    -         f"{'ID':<15} {'Operator':<10} {'Class':<18} {'File/Site'}",
+    -         "-" * 70,
+89  +         '=' * 70,
+90  +         'MUTATION TESTING SUMMARY',
+91  +         '=' * 70,
+92  +         f'Total mutants:    {total}',
+93  +         f'Killed:           {killed}',
+94  +         f'Survived:         {total - killed}',
+95  +         f'Mutation score:   {score:.1f}%  (killed / (total - equivalent))',
+96  +         f'Threshold:        {args.min_score}%',
+97  +         '',
+98  +         'SURVIVING MUTANTS (classified):',
+99  +         f'{"ID":<15} {"Operator":<10} {"Class":<18} {"File/Site"}',
+100 +         '-' * 70,
+101 |     ]
+    -     for s in survivors[:30]:   # show up to 30
+102 +     for s in survivors[:30]:  # show up to 30
+103 |         lines.append(
+    -             f"{s.get('id','?'):<15} {s.get('operator','?'):<10} "
+    -             f"{s.get('class','?'):<18} {s.get('file','?')}:{s.get('site','?')}"
+104 +             f'{s.get("id", "?"):<15} {s.get("operator", "?"):<10} '
+105 +             f'{s.get("class", "?"):<18} {s.get("file", "?")}:{s.get("site", "?")}'
+106 |         )
+    -     lines += [
+    -         "",
+    -         f"MUTATION_SCORE={score:.1f}",
+    -     ]
+107 +     lines += ['', f'MUTATION_SCORE={score:.1f}']
+108 |
+    -     summary = "\n".join(lines)
+109 +     summary = '\n'.join(lines)
+110 |     print(summary)
+    -     Path(args.output).write_text(summary + "\n", encoding="utf-8")
+111 +     Path(args.output).write_text(summary + '\n', encoding='utf-8')
+112 |
+113 |     if score < args.min_score:
+    -         print(f"\nFAIL: Mutation score {score:.1f}% is below threshold {args.min_score}%",
+    -               file=sys.stderr)
+114 +         print(
+115 +             f'\nFAIL: Mutation score {score:.1f}% is below threshold {args.min_score}%',
+116 +             file=sys.stderr,
+117 +         )
+118 |         sys.exit(1)
+119 |     else:
+    -         print(f"\nPASS: Mutation score {score:.1f}% meets threshold {args.min_score}%")
+120 +         print(f'\nPASS: Mutation score {score:.1f}% meets threshold {args.min_score}%')
+121 |         sys.exit(0)
+122 |
+123 |
+    - if __name__ == "__main__":
+124 + if __name__ == '__main__':
+125 |     main()
+
+unformatted: File would be reformatted
+   --> tools/mutation/custom_ops.py:1:1
+30  |
+31  | # ─── Helpers ─────────────────────────────────────────────────────────────────
+32  |
+    - QTY_NAMES = {"quantity", "available", "unallocated", "qty", "outstanding"}
+33  + QTY_NAMES = {'quantity', 'available', 'unallocated', 'qty', 'outstanding'}
+34  |
+35  |
+36  | def _mentions_qty(node: ast.AST) -> bool:
+--------------------------------------------------------------------------------
+45  |
+46  | # ─── CO-1: BoundaryShift ─────────────────────────────────────────────────────
+47  |
+48  +
+49  | class BoundaryShift(ast.NodeTransformer):
+50  |     """
+51  |     CO-1: Swap comparison operators (>/>=, </<=) in quantity-related comparisons.
+--------------------------------------------------------------------------------
+58  |     Expected killer: BVA tests UT-BR1-02 (at limit) and UT-BR1-03 (above limit).
+59  |     """
+60  |
+    -     SWAP = {
+    -         ast.Gt:  ast.GtE,
+    -         ast.GtE: ast.Gt,
+    -         ast.Lt:  ast.LtE,
+    -         ast.LtE: ast.Lt,
+    -     }
+61  +     SWAP = {ast.Gt: ast.GtE, ast.GtE: ast.Gt, ast.Lt: ast.LtE, ast.LtE: ast.Lt}
+62  |
+63  |     def __init__(self, target_index: int = 0):
+64  |         self._site_count = 0
+--------------------------------------------------------------------------------
+81  |
+82  | # ─── CO-2: GuardWeaken ───────────────────────────────────────────────────────
+83  |
+84  +
+85  | class GuardWeaken(ast.NodeTransformer):
+86  |     """
+87  |     CO-2: Weaken validation guard conditions.
+--------------------------------------------------------------------------------
+95  |     Expected killer: MC/DC tests (UT-D1-R5 for A, UT-D1-R3 for B, etc.)
+96  |     """
+97  |
+    -     def __init__(self, target_index: int = 0, mode: str = "flip"):
+98  +     def __init__(self, target_index: int = 0, mode: str = 'flip'):
+99  |         self._site_count = 0
+100 |         self._target = target_index
+101 |         self.mode = mode
+--------------------------------------------------------------------------------
+106 |         # Only operate on `or` nodes used as validation guards
+107 |         if isinstance(node.op, ast.Or):
+108 |             if self._site_count == self._target:
+    -                 if self.mode == "flip":
+109 +                 if self.mode == 'flip':
+110 |                     node.op = ast.And()
+111 |                     self.applied = True
+    -                 elif self.mode == "drop_left" and len(node.values) >= 2:
+112 +                 elif self.mode == 'drop_left' and len(node.values) >= 2:
+113 |                     result = ast.BoolOp(op=node.op, values=node.values[1:])
+114 |                     ast.copy_location(result, node)
+115 |                     self.applied = True
+116 |                     self._site_count += 1
+117 |                     return result
+    -                 elif self.mode == "drop_right" and len(node.values) >= 2:
+118 +                 elif self.mode == 'drop_right' and len(node.values) >= 2:
+119 |                     result = ast.BoolOp(op=node.op, values=node.values[:-1])
+120 |                     ast.copy_location(result, node)
+121 |                     self.applied = True
+--------------------------------------------------------------------------------
+131 |
+132 | # ─── CO-3: StateUpdateDel ────────────────────────────────────────────────────
+133 |
+134 +
+135 | class StateUpdateDel(ast.NodeTransformer):
+136 |     """
+137 |     CO-3: Delete state-updating assignments in complete_shipment.
+--------------------------------------------------------------------------------
+144 |     """
+145 |
+146 |     STATE_FIELDS = {
+    -         "shipment_date", "shipped_date", "status", "tracking_number",
+    -         "completed", "complete", "shipment_date",
+147 +         'shipment_date',
+148 +         'shipped_date',
+149 +         'status',
+150 +         'tracking_number',
+151 +         'completed',
+152 +         'complete',
+153 +         'shipment_date',
+154 |     }
+155 |
+156 |     def __init__(self, target_index: int = 0):
+--------------------------------------------------------------------------------
+177 |
+178 | # ─── Harness ──────────────────────────────────────────────────────────────────
+179 |
+    - OPERATORS = {
+    -     "CO-1": BoundaryShift,
+    -     "CO-2": GuardWeaken,
+    -     "CO-3": StateUpdateDel,
+    - }
+180 + OPERATORS = {'CO-1': BoundaryShift, 'CO-2': GuardWeaken, 'CO-3': StateUpdateDel}
+181 |
+182 |
+183 | def count_sites(source_path: str, op_class, **kwargs) -> int:
+184 |     """Parse source and count mutation sites (dry run, target_index=-999)."""
+    -     tree = ast.parse(Path(source_path).read_text(encoding="utf-8"))
+185 +     tree = ast.parse(Path(source_path).read_text(encoding='utf-8'))
+186 |     op = op_class(target_index=-999, **kwargs)
+187 |     op.visit(tree)
+188 |     return op.site_count
+--------------------------------------------------------------------------------
+193 |     Apply mutation at site `index`.
+194 |     Returns the mutated source as a string, or raises ValueError if not applied.
+195 |     """
+    -     source = Path(source_path).read_text(encoding="utf-8")
+196 +     source = Path(source_path).read_text(encoding='utf-8')
+197 |     tree = ast.parse(source)
+198 |     op = op_class(target_index=index, **kwargs)
+199 |     new_tree = op.visit(tree)
+200 |     ast.fix_missing_locations(new_tree)
+201 |     if not op.applied:
+    -         raise ValueError(f"No site {index} found for {op_class.__name__}")
+202 +         raise ValueError(f'No site {index} found for {op_class.__name__}')
+203 |     return ast.unparse(new_tree)
+204 |
+205 |
+--------------------------------------------------------------------------------
+213 |
+214 |     for op_name, op_class in OPERATORS.items():
+215 |         kwargs = {}
+    -         modes = ["flip", "drop_left", "drop_right"] if op_name == "CO-2" else [None]
+216 +         modes = ['flip', 'drop_left', 'drop_right'] if op_name == 'CO-2' else [None]
+217 |
+218 |         for mode in modes:
+219 |             if mode:
+    -                 kwargs = {"mode": mode}
+220 +                 kwargs = {'mode': mode}
+221 |             n_sites = count_sites(source_path, op_class, **kwargs)
+    -             print(f"{op_name} mode={mode}: {n_sites} sites", flush=True)
+222 +             print(f'{op_name} mode={mode}: {n_sites} sites', flush=True)
+223 |
+224 |             for idx in range(n_sites):
+225 |                 mutant_id += 1
+    -                 mid = f"M-CO-{mutant_id:03d}"
+226 +                 mid = f'M-CO-{mutant_id:03d}'
+227 |                 try:
+228 |                     mutated = apply_mutation(source_path, op_class, idx, **kwargs)
+229 |                 except ValueError as e:
+    -                     print(f"  {mid}: SKIP ({e})")
+230 +                     print(f'  {mid}: SKIP ({e})')
+231 |                     continue
+232 |
+233 |                 # Write mutated file to a temp file, then overwrite source temporarily
+    -                 orig_source = Path(source_path).read_text(encoding="utf-8")
+234 +                 orig_source = Path(source_path).read_text(encoding='utf-8')
+235 |                 try:
+    -                     Path(source_path).write_text(mutated, encoding="utf-8")
+236 +                     Path(source_path).write_text(mutated, encoding='utf-8')
+237 |                     result = subprocess.run(
+238 |                         test_command,
+239 |                         shell=True,
+--------------------------------------------------------------------------------
+242 |                         timeout=90,
+243 |                     )
+244 |                     killed = result.returncode != 0
+    -                     status = "killed" if killed else "survived"
+    -                     print(f"  {mid} ({op_name} site={idx}): {status}")
+245 +                     status = 'killed' if killed else 'survived'
+246 +                     print(f'  {mid} ({op_name} site={idx}): {status}')
+247 |                     results.append({
+    -                         "id": mid,
+    -                         "operator": op_name,
+    -                         "mode": mode,
+    -                         "file": source_path,
+    -                         "site": idx,
+    -                         "killed": killed,
+    -                         "returncode": result.returncode,
+    -                         "stdout": result.stdout[-500:],
+    -                         "stderr": result.stderr[-500:],
+248 +                         'id': mid,
+249 +                         'operator': op_name,
+250 +                         'mode': mode,
+251 +                         'file': source_path,
+252 +                         'site': idx,
+253 +                         'killed': killed,
+254 +                         'returncode': result.returncode,
+255 +                         'stdout': result.stdout[-500:],
+256 +                         'stderr': result.stderr[-500:],
+257 |                     })
+258 |                 except subprocess.TimeoutExpired:
+    -                     print(f"  {mid}: TIMEOUT")
+259 +                     print(f'  {mid}: TIMEOUT')
+260 |                     results.append({
+    -                         "id": mid,
+    -                         "operator": op_name,
+    -                         "mode": mode,
+    -                         "file": source_path,
+    -                         "site": idx,
+    -                         "killed": False,
+    -                         "status": "timeout",
+261 +                         'id': mid,
+262 +                         'operator': op_name,
+263 +                         'mode': mode,
+264 +                         'file': source_path,
+265 +                         'site': idx,
+266 +                         'killed': False,
+267 +                         'status': 'timeout',
+268 |                     })
+269 |                 finally:
+    -                     Path(source_path).write_text(orig_source, encoding="utf-8")
+270 +                     Path(source_path).write_text(orig_source, encoding='utf-8')
+271 |
+    -     Path(results_path).write_text(json.dumps(results, indent=2), encoding="utf-8")
+272 +     Path(results_path).write_text(json.dumps(results, indent=2), encoding='utf-8')
+273 |     total = len(results)
+    -     killed = sum(1 for r in results if r.get("killed"))
+274 +     killed = sum(1 for r in results if r.get('killed'))
+275 |     score = 100.0 * killed / total if total else 0.0
+    -     print(f"\nCustom operator results: {killed}/{total} killed  score={score:.1f}%")
+    -     print(f"Results saved to: {results_path}")
+276 +     print(f'\nCustom operator results: {killed}/{total} killed  score={score:.1f}%')
+277 +     print(f'Results saved to: {results_path}')
+278 |     return score
+279 |
+280 |
+    - if __name__ == "__main__":
+    -     parser = argparse.ArgumentParser(description="Custom mutation operators for InvenTree SQE")
+    -     parser.add_argument("source", help="Source file to mutate")
+    -     parser.add_argument("--operator", choices=list(OPERATORS) + ["ALL"], default="ALL")
+    -     parser.add_argument("--test-command", default="bash tools/mutation/run_tests.sh")
+    -     parser.add_argument("--results", default="docs/m1/evidence/mutation/custom_results.json")
+281 + if __name__ == '__main__':
+282 +     parser = argparse.ArgumentParser(
+283 +         description='Custom mutation operators for InvenTree SQE'
+284 +     )
+285 +     parser.add_argument('source', help='Source file to mutate')
+286 +     parser.add_argument('--operator', choices=list(OPERATORS) + ['ALL'], default='ALL')
+287 +     parser.add_argument('--test-command', default='bash tools/mutation/run_tests.sh')
+288 +     parser.add_argument(
+289 +         '--results', default='docs/m1/evidence/mutation/custom_results.json'
+290 +     )
+291 |     args = parser.parse_args()
+292 |
+293 |     run_harness(args.source, args.test_command, args.results)
+
+11 files would be reformatted, 1 file already formatted

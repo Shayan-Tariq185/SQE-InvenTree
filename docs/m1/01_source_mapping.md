@@ -1,5 +1,12 @@
 # Source Mapping: M1 Business Rules
 
+> INTEGRATION REVIEW: historical proposed mapping. VERIFY placeholders, simplified
+> guards and example routes below are superseded by
+> [the actual source and identifier crosswalk](../../sqe/docs/team-traceability-crosswalk.md).
+> Accepted unit scope is eight explicitly named functions. The tested allocation
+> route is /api/order/so/{id}/allocate/; completion is
+> /api/order/so/shipment/{id}/ship/. Completion uses the real asynchronous bulk path.
+
 **Commit SHA:** `<fill in from docs/BASELINE_COMMIT.txt>`
 **File paths are relative to `src/backend/InvenTree/`**
 

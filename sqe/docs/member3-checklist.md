@@ -1,5 +1,14 @@
 # Member 3 progress checklist
 
+Team integration update, 29 November: historical Member 3 results below remain
+valid for their recorded sources. Fresh `team-final-02` passed 32/33, exposing an
+intermittent partial-quantity overwrite. Atomic input replacement alone still saved
+four instead of two. The actual stock-notification defaulting guard is now corrected;
+targeted `quantity-fix-02` passes with two saved. Fresh full `team-final-03` passes
+33/33 with no retries, all 30 flow IDs, non-staff roles, zero owned scenario records
+and unchanged source/runtime proof. See `integration-allocation-finding.md` and the
+actual `team-final-03/team-audit.json`; older failed results remain unchanged.
+
 The latest checklist is maintained here. A written test and a passing execution are different
 states. Reports from failed development runs remain in `sqe/evidence/`.
 

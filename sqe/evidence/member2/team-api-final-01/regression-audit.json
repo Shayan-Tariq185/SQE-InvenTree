@@ -1,0 +1,18 @@
+{
+  "checked": "2026-11-29T08:59:52.820Z",
+  "label": "team-api-final-01",
+  "rawReportSha256": "0d2b3a1bd2b8ee6ef6849fe2c473e9d398f4ced4c9ed26eb8f1bafff389f0368",
+  "collected": 97,
+  "counts": {
+    "pass": 90,
+    "fail": 0,
+    "error": 0,
+    "skip": 7
+  },
+  "recordedTests": 97,
+  "cleanupReceipts": 92,
+  "allRecordedCleanupsZero": true,
+  "uniqueCaseIds": 97,
+  "scope": "Checks recorded outcomes/cleanup receipts; historical generator/contract and performance evidence remain separate.",
+  "passed": true
+}

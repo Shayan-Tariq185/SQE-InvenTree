@@ -1,0 +1,588 @@
+{
+  "label": "passive-02",
+  "member": "all",
+  "expectedCount": 33,
+  "total": 13,
+  "missingOrDuplicate": [
+    "UC-M1-01-M",
+    "UC-M1-01-A1",
+    "UC-M1-01-A2",
+    "UC-M1-01-E1",
+    "UC-M1-01-E2",
+    "UC-M1-02-M",
+    "UC-M1-02-A1",
+    "UC-M1-02-A2",
+    "UC-M1-02-E1",
+    "UC-M1-02-E2",
+    "UC-M2-01-M",
+    "UC-M2-01-A1",
+    "UC-M2-01-A2",
+    "UC-M2-01-E1",
+    "UC-M2-01-E2",
+    "UC-M2-02-M",
+    "UC-M2-02-A1",
+    "UC-M2-02-A2",
+    "UC-M2-02-E1",
+    "UC-M2-02-E2"
+  ],
+  "passedCases": 11,
+  "allActorsNonStaff": true,
+  "allCleanupVerified": true,
+  "exitCode": 1,
+  "cases": [
+    {
+      "title": "AC03: reviewer allocation is denied by the server with no persisted change",
+      "file": "member3/access.spec.ts",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "role": {
+        "role": "reviewer",
+        "username": "sqe_reviewer",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-566293e8835e77e3e2ce9aca",
+        "remaining": 0
+      }
+    },
+    {
+      "title": "AC04: reviewer completion is denied even when all business preconditions hold",
+      "file": "member3/access.spec.ts",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "role": {
+        "role": "reviewer",
+        "username": "sqe_reviewer",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-b6ee86cba9096fc1d6c4317b",
+        "remaining": 0
+      }
+    },
+    {
+      "title": "AC05 and AC06: reviewer can read the order and shipment through the browser",
+      "file": "member3/access.spec.ts",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "role": {
+        "role": "reviewer",
+        "username": "sqe_reviewer",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-1b892c31977f6e3d58d9a68a",
+        "remaining": 0
+      }
+    },
+    {
+      "title": "UC-M3-01-M main: allocate four units to the pending shipment [AC01]",
+      "file": "member3/allocation.spec.ts",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "failed",
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-e408d9540c96617f5ddccea8",
+        "remaining": 0
+      }
+    },
+    {
+      "title": "UC-M3-01-A1 alternative: reserve only two of the four required units",
+      "file": "member3/allocation.spec.ts",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "failed",
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-3858036d3f94f4fa640e2bf8",
+        "remaining": 0
+      }
+    },
+    {
+      "title": "UC-M3-01-E1 exception: zero quantity is explained and does not reserve stock",
+      "file": "member3/allocation.spec.ts",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-2fd600787bf4fce7a2e52f94",
+        "remaining": 0
+      }
+    },
+    {
+      "title": "UC-M3-01-E2 exception and correction: eleven is rejected, four succeeds",
+      "file": "member3/allocation.spec.ts",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-ac95ba177df48b059e8be387",
+        "remaining": 0
+      }
+    },
+    {
+      "title": "UC-M3-01-A2 alternative: allocate exactly all ten available units",
+      "file": "member3/allocation.spec.ts",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-c2f5b83087b44997ae466992",
+        "remaining": 0
+      }
+    },
+    {
+      "title": "UC-M3-02-M main: complete the same browser allocation using the keyboard [AC02]",
+      "file": "member3/completion.spec.ts",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-163a629a0b0828ce6f15bbd2",
+        "remaining": 0
+      }
+    },
+    {
+      "title": "UC-M3-02-A1 alternative: persist tracking and invoice metadata",
+      "file": "member3/completion.spec.ts",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-014f40351503803c006f6082",
+        "remaining": 0
+      }
+    },
+    {
+      "title": "UC-M3-02-E1 exception: an empty shipment cannot be completed",
+      "file": "member3/completion.spec.ts",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-286dc5221c3506a2b43998ce",
+        "remaining": 0
+      }
+    },
+    {
+      "title": "UC-M3-02-A2 alternative: ship all ten units without creating a remainder",
+      "file": "member3/completion.spec.ts",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-401f3316e3e7ca407bfde7ed",
+        "remaining": 0
+      }
+    },
+    {
+      "title": "UC-M3-02-E2 exception and correction: check the shipment before sending",
+      "file": "member3/completion.spec.ts",
+      "project": "chromium",
+      "attempts": 1,
+      "status": "passed",
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-52a3be5acb72dd513d92f707",
+        "remaining": 0
+      }
+    }
+  ],
+  "passed": false
+}

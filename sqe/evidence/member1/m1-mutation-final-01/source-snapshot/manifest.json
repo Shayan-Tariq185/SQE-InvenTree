@@ -1,0 +1,66 @@
+{
+  "label": "m1-mutation-final-01",
+  "note": "Byte-for-byte source snapshots. Core source hashes match the phase receipt; test hashes match the passing stronger baseline. Initial phase excludes the added source-decision module.",
+  "archived": [
+    {
+      "file": "sqe/scripts/mutation-integration.py",
+      "sha256": "d6a71c2809d264239e78c16010a442fd495da05eff33be05ab5dbadf090f5e21",
+      "snapshot": "sqe/scripts/mutation-integration.py.txt"
+    },
+    {
+      "file": "src/backend/InvenTree/order/models.py",
+      "sha256": "29f27650397a41428a92f7ff0b9e8651600cda3b6a14f57c5a5666fce960455d",
+      "snapshot": "src/backend/InvenTree/order/models.py.txt"
+    },
+    {
+      "file": "src/backend/InvenTree/stock/models.py",
+      "sha256": "9e170700c5f5397033a9dc72af43e05ea23ce1a398f0f5edbf505bce0888e869",
+      "snapshot": "src/backend/InvenTree/stock/models.py.txt"
+    },
+    {
+      "file": "tests/team/m1/helpers/factories.py",
+      "sha256": "6d42e208b8a369586c0f096749e40d47c0f3931ed86c3d93f06179713f9462b3",
+      "snapshot": "tests/team/m1/helpers/factories.py.txt"
+    },
+    {
+      "file": "tests/team/m1/helpers/__init__.py",
+      "sha256": "982475d8468d5eb580815deda45753a5d15043bca694050c802ede7cef2abb6b",
+      "snapshot": "tests/team/m1/helpers/__init__.py.txt"
+    },
+    {
+      "file": "tests/team/m1/unit/test_allocation_rules.py",
+      "sha256": "051895e7576312c93d4d2e3ca230d3020e41dd271c3e2068b451f0fc231002d7",
+      "snapshot": "tests/team/m1/unit/test_allocation_rules.py.txt"
+    },
+    {
+      "file": "tests/team/m1/unit/test_br2_part_validation.py",
+      "sha256": "ee5986944f00b096545a8bd0dd3557e94ee41742d730ba84eaa3d7735e6e6cbd",
+      "snapshot": "tests/team/m1/unit/test_br2_part_validation.py.txt"
+    },
+    {
+      "file": "tests/team/m1/unit/test_mcc_mcdc_allocation.py",
+      "sha256": "8471f0952c662529adcd6eaced068ca9d079b60a9f8d46513158479cc3db3c33",
+      "snapshot": "tests/team/m1/unit/test_mcc_mcdc_allocation.py.txt"
+    },
+    {
+      "file": "tests/team/m1/unit/test_shipment_complete_rules.py",
+      "sha256": "726f421e37bad27e4f9f30c35f65cb71779e71f0b88ebd2f1e44027bf79c2d94",
+      "snapshot": "tests/team/m1/unit/test_shipment_complete_rules.py.txt"
+    },
+    {
+      "file": "tests/team/m1/unit/test_source_decisions.py",
+      "sha256": "0b378dd4581460da4a16e23f4ac9d4a15b561ffd00186c840b8179c98ca2d4ba",
+      "snapshot": "tests/team/m1/unit/test_source_decisions.py.txt"
+    },
+    {
+      "file": "tests/team/m1/unit/__init__.py",
+      "sha256": "9bd528fa4274083cf65b496d10ce8530ba6cde04a93b5600c612ed31146b36bc",
+      "snapshot": "tests/team/m1/unit/__init__.py.txt"
+    },
+    {
+      "file": "tests/team/m1/__init__.py",
+      "sha256": "e1a8c397ae4f92599dc9124693dccf61798c08807a357026714c14d904780f27",
+      "snapshot": "tests/team/m1/__init__.py.txt"
+    }
+  ]
+}

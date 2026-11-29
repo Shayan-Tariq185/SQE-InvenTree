@@ -113,7 +113,7 @@ class TestBR2PartAndShipmentValidation(TestCase):
 
         count_before = _alloc_count(ctx_serial.line)
 
-        with self.assertRaises((ValidationError, Exception)):
+        with self.assertRaises(ValidationError):
             _make_allocation(
                 ctx_serial.line, ctx_serial.stock_item, ctx_serial.shipment, quantity=2
             )

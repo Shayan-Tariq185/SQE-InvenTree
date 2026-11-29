@@ -1,0 +1,77 @@
+[
+  {
+    "id": "MI-037",
+    "target": "SalesOrderShipment.complete_allocations",
+    "operator": "CO4-side-effect-deletion",
+    "sourceFile": "/home/inventree/src/backend/InvenTree/order/models.py",
+    "sourceLine": 3190,
+    "before": "InvenTree.tasks.bulk_offload_task(part.tasks.notify_low_stock_if_required, [((part_id,), {}) for part_id in touched_part_ids], group='notification', force_async=True)",
+    "after": "pass",
+    "sourceSha256": "7fc7d6b358757d8f53f40cc9ae5d1ea64cb84884e55dad6714c6d656178f3a69",
+    "compileStatus": "valid",
+    "status": "killed",
+    "execution": {
+      "tests": 51,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "passed": false,
+      "seconds": 40.26566188200013,
+      "failedTests": [
+        "test_source_decisions.SourceDecisions.test_completion_queues_one_low_stock_check_per_touched_part"
+      ],
+      "errorTests": [],
+      "output": "..................................F................\n======================================================================\nFAIL: test_completion_queues_one_low_stock_check_per_touched_part (test_source_decisions.SourceDecisions.test_completion_queues_one_low_stock_check_per_touched_part)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/home/inventree/tests/team/m1/unit/test_source_decisions.py\", line 257, in test_completion_queues_one_low_stock_check_per_touched_part\n    self.assertEqual(len(checks), 1)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\nAssertionError: 0 != 1\n\n----------------------------------------------------------------------\nRan 51 tests in 40.265s\n\nFAILED (failures=1)\n"
+    }
+  },
+  {
+    "id": "MI-052",
+    "target": "SalesOrderShipment.complete_allocations",
+    "operator": "CO3-state-write-deletion",
+    "sourceFile": "/home/inventree/src/backend/InvenTree/order/models.py",
+    "sourceLine": 3045,
+    "before": "stock_item.quantity = locked_qty",
+    "after": "pass",
+    "sourceSha256": "7fc7d6b358757d8f53f40cc9ae5d1ea64cb84884e55dad6714c6d656178f3a69",
+    "compileStatus": "valid",
+    "status": "killed",
+    "execution": {
+      "tests": 51,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "passed": false,
+      "seconds": 39.51247502200022,
+      "failedTests": [
+        "test_source_decisions.SourceDecisions.test_completion_refreshes_quantity_changed_after_allocation_read"
+      ],
+      "errorTests": [],
+      "output": "...................................F...............\n======================================================================\nFAIL: test_completion_refreshes_quantity_changed_after_allocation_read (test_source_decisions.SourceDecisions.test_completion_refreshes_quantity_changed_after_allocation_read)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/home/inventree/tests/team/m1/unit/test_source_decisions.py\", line 276, in test_completion_refreshes_quantity_changed_after_allocation_read\n    self.assertEqual(self.ctx.stock_item.quantity, 4)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Decimal('6.00000') != 4\n\n----------------------------------------------------------------------\nRan 51 tests in 39.512s\n\nFAILED (failures=1)\n"
+    }
+  },
+  {
+    "id": "MI-061",
+    "target": "SalesOrderShipment.complete_allocations",
+    "operator": "CO3-state-write-deletion",
+    "sourceFile": "/home/inventree/src/backend/InvenTree/order/models.py",
+    "sourceLine": 3084,
+    "before": "line.shipped = locked_shipped.get(line.pk, line.shipped)",
+    "after": "pass",
+    "sourceSha256": "7fc7d6b358757d8f53f40cc9ae5d1ea64cb84884e55dad6714c6d656178f3a69",
+    "compileStatus": "valid",
+    "status": "killed",
+    "execution": {
+      "tests": 51,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "passed": false,
+      "seconds": 35.52867594300005,
+      "failedTests": [
+        "test_source_decisions.SourceDecisions.test_completion_preserves_another_shipment_increment_after_read"
+      ],
+      "errorTests": [],
+      "output": ".................................F.................\n======================================================================\nFAIL: test_completion_preserves_another_shipment_increment_after_read (test_source_decisions.SourceDecisions.test_completion_preserves_another_shipment_increment_after_read)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/home/inventree/tests/team/m1/unit/test_source_decisions.py\", line 302, in test_completion_preserves_another_shipment_increment_after_read\n    self.assertEqual(self.ctx.line.shipped, 5)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Decimal('4.00000') != 5\n\n----------------------------------------------------------------------\nRan 51 tests in 35.528s\n\nFAILED (failures=1)\n"
+    }
+  }
+]

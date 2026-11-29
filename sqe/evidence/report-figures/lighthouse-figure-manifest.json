@@ -1,0 +1,33 @@
+{
+  "prepared": "2026-11-29T14:37:06.349Z",
+  "figures": [
+    {
+      "source": "sqe/evidence/accessibility/before-steady/allocation-lighthouse.html",
+      "sourceSha256": "f71fe04f1c2f844b15e1f82c9be79c7f214cf785e6f4013ea2945626039f444b",
+      "screenshot": "sqe/evidence/report-figures/before-steady-allocation-lighthouse.png",
+      "sha256": "79cd78d0a374b878ea1ef078eb00e3c301840a30be5e52c3592f3dc2d5f39365",
+      "method": "Unaltered 1400x1000 viewport screenshot of retained HTML report, no new scan"
+    },
+    {
+      "source": "sqe/evidence/accessibility/before-steady/completion-lighthouse.html",
+      "sourceSha256": "94c74db496487e9e4195b42a370f8a666ae31fbedcf27b918b56f513f9aa50bc",
+      "screenshot": "sqe/evidence/report-figures/before-steady-completion-lighthouse.png",
+      "sha256": "ac95934b18512b7403a5c71c055e07fa0e05fc70aaea4550c598ec84b4350ed4",
+      "method": "Unaltered 1400x1000 viewport screenshot of retained HTML report, no new scan"
+    },
+    {
+      "source": "sqe/evidence/accessibility/after/allocation-lighthouse.html",
+      "sourceSha256": "7565d10d53f77ad2df88c98ca9c961163c8b2f06a875e753a4ff593fb0e10f08",
+      "screenshot": "sqe/evidence/report-figures/after-allocation-lighthouse.png",
+      "sha256": "79cd78d0a374b878ea1ef078eb00e3c301840a30be5e52c3592f3dc2d5f39365",
+      "method": "Unaltered 1400x1000 viewport screenshot of retained HTML report, no new scan"
+    },
+    {
+      "source": "sqe/evidence/accessibility/after/completion-lighthouse.html",
+      "sourceSha256": "9ce7dfc639746473ff4051c26fb6fe9be53d04972ae4bfb25c55b4fa67ef1105",
+      "screenshot": "sqe/evidence/report-figures/after-completion-lighthouse.png",
+      "sha256": "4a0acc15d3e9ed09c80595b815fffa0ee8f0e04706f2859a94c42fa58a05be9c",
+      "method": "Unaltered 1400x1000 viewport screenshot of retained HTML report, no new scan"
+    }
+  ]
+}

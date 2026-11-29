@@ -1,0 +1,13 @@
+{
+  "requestedAt": "2026-11-29T15:35:14.242Z",
+  "url": "https://sonarcloud.io/api/qualitygates/project_status?projectKey=mahrukh-m_SQE-InvenTree&pullRequest=15",
+  "httpStatus": 404,
+  "authentication": "none; public project read",
+  "body": {
+    "errors": [
+      {
+        "msg": "Project doesn't exist"
+      }
+    ]
+  }
+}

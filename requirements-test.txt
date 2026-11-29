@@ -1,10 +1,9 @@
-# Test dependencies for SQE project M1
-coverage>=7.3
-pytest>=7.4
-pytest-django>=4.7
-parameterized>=0.9
-cosmic-ray>=8.3
-mutmut>=2.4
-pyyaml>=6.0
-playwright>=1.40
-pytest-playwright>=0.4
+# Executed SQE integration tools. Install into isolated test directories as documented
+# in sqe/docs/run-instructions.md; keep production requirements unchanged.
+coverage==7.13.4
+pytest==9.2.0
+pytest-django==4.14.0
+parameterized==0.9.0
+cosmic-ray==8.9.0
+# Browser tools are locked separately in sqe/package-lock.json (Node Playwright).
+# mutmut and Python Playwright were not used by the accepted execution.

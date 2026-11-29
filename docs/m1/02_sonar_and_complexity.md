@@ -1,7 +1,10 @@
+> INTEGRATION REVIEW: historical submitted narrative; numerical results and example IDs below are not accepted execution evidence.
+> Actual-source decisions and manual calculation: ../../sqe/docs/member1-source-decisions.md. Dashboard screenshots are separately scoped; a function-level Sonar comparison is unavailable.
+
 # SonarQube Analysis, Control-Flow Graph, and Cyclomatic Complexity
 
-**Role:** Member 1 (M1)  
-**Target Module:** InvenTree Sales Orders Module (`order/models.py`)  
+**Role:** Member 1 (M1)
+**Target Module:** InvenTree Sales Orders Module (`order/models.py`)
 **Target Function for CFG:** `SalesOrderAllocation.clean()`
 
 ---

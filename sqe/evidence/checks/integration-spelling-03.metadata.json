@@ -1,0 +1,33 @@
+{
+  "command": "docker",
+  "args": [
+    "compose",
+    "-f",
+    "compose.yml",
+    "exec",
+    "-T",
+    "-e",
+    "PYTHONPATH=/sqe-data/team-lint-deps",
+    "server",
+    "python",
+    "-m",
+    "codespell_lib",
+    "sqe/docs",
+    "sqe/shared",
+    "sqe/scripts",
+    "sqe/tests",
+    "tests/team/m1",
+    "tools",
+    "docs/m1",
+    "docs/defects",
+    "docs/test-plan.md",
+    "requirements-test.txt",
+    "sonar-project.properties",
+    ".github/workflows/quality-gate.yml"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-29T09:27:21.918Z",
+  "finished": "2026-11-29T09:27:24.084Z",
+  "exitCode": 0,
+  "signal": null
+}

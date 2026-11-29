@@ -1,0 +1,5 @@
+{
+  "sqe/scripts/mutation-integration.py": "bc7fa05cf47e88150cf9195fdc776cb881f2dbdac3dbc911c78e56619b7fd46f",
+  "src/backend/InvenTree/order/models.py": "29f27650397a41428a92f7ff0b9e8651600cda3b6a14f57c5a5666fce960455d",
+  "src/backend/InvenTree/stock/models.py": "9e170700c5f5397033a9dc72af43e05ea23ce1a398f0f5edbf505bce0888e869"
+}

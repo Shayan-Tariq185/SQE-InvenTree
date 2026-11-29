@@ -1,0 +1,102 @@
+error[D205]: 1 blank line required between summary line and description
+  --> tools/func_coverage.py:2:1
+   |
+ 1 |   #!/usr/bin/env python3
+ 2 | / """tools/func_coverage.py
+ 3 | | Per-function coverage checker.
+ 4 | |
+ 5 | | Usage:
+ 6 | |     python tools/func_coverage.py coverage.json docs/m1/coverage_scope.yml
+ 7 | |
+ 8 | | scope.yml format:
+ 9 | |   targets:
+10 | |     - file: order/models.py
+11 | |       functions:
+12 | |         - SalesOrderAllocation.clean
+13 | |         - SalesOrderShipment.complete_shipment
+14 | |   justified_uncovered:
+15 | |     "order/models.py:123": "defensive branch unreachable via public API"
+16 | |
+17 | | Exits 0 if all scoped functions hit 100% stmt+branch; exits 1 otherwise.
+18 | | Prints a summary table to stdout.
+19 | |
+20 | | VERIFY: JSON keys (executed_lines, missing_lines, missing_branches) in
+21 | |         your coverage.py version (7.x with branch=True).
+22 | | """
+   | |___^
+23 |
+24 |   import ast
+   |
+help: Insert single blank line
+
+error[D205]: 1 blank line required between summary line and description
+  --> tools/func_coverage.py:37:5
+   |
+36 |   def find_function_ranges(source_path: str, wanted: set[str]) -> dict[str, tuple[int, int]]:
+37 | /     """Parse the source file and return {qualified_name: (start_line, end_line)}
+38 | |     for each function name in `wanted`.
+39 | |
+40 | |     Supports:
+41 | |       - top-level functions:  "func_name"
+42 | |       - class methods:        "ClassName.method_name"
+43 | |     """
+   | |_______^
+44 |       source = Path(source_path).read_text(encoding="utf-8")
+45 |       tree = ast.parse(source)
+   |
+help: Insert single blank line
+
+error[D205]: 1 blank line required between summary line and description
+  --> tools/func_coverage.py:65:5
+   |
+63 |   def check_coverage(cov_data: dict, file_key: str, functions: list[str],
+64 |                      justified: set[str]) -> list[dict]:
+65 | /     """For each function, compute statement and branch coverage.
+66 | |     Returns a list of result dicts.
+67 | |     """
+   | |_______^
+68 |       if file_key not in cov_data.get("files", {}):
+69 |           print(f"WARNING: '{file_key}' not found in coverage data. Available keys:",
+   |
+help: Insert single blank line
+
+error[D205]: 1 blank line required between summary line and description
+  --> tools/mutation/analyse_survivors.py:51:5
+   |
+50 |   def classify(mutant: dict) -> str:
+51 | /     """Heuristic classification – fill manually after inspection.
+52 | |     Returns: 'equivalent' | 'missing_test' | 'weak_assertion' | 'unknown'.
+53 | |     """
+   | |_______^
+54 |       op = mutant.get("operator", "")
+55 |       # Logging/string mutations are often equivalent
+   |
+help: Insert single blank line
+
+error[D205]: 1 blank line required between summary line and description
+   --> tools/mutation/custom_ops.py:185:5
+    |
+184 |   def apply_mutation(source_path: str, op_class, index: int, **kwargs) -> str:
+185 | /     """Apply mutation at site `index`.
+186 | |     Returns the mutated source as a string, or raises ValueError if not applied.
+187 | |     """
+    | |_______^
+188 |       source = Path(source_path).read_text(encoding="utf-8")
+189 |       tree = ast.parse(source)
+    |
+help: Insert single blank line
+
+error[D205]: 1 blank line required between summary line and description
+   --> tools/mutation/custom_ops.py:199:5
+    |
+198 |   def run_harness(source_path: str, test_command: str, results_path: str):
+199 | /     """Run all custom operators over all sites.
+200 | |     Records results as JSON: list of {id, operator, file, site, killed, test_output}.
+201 | |     """
+    | |_______^
+202 |       results = []
+203 |       mutant_id = 0
+    |
+help: Insert single blank line
+
+Found 8 errors (2 fixed, 6 remaining).

@@ -218,14 +218,14 @@ export default function SalesOrderShipmentDetail() {
             tooltip: t`Edit Shipment`
           }),
           {
-            hidden: !isPending || isChecked,
+            hidden: !canEdit || !isPending || isChecked,
             name: t`Check`,
             tooltip: t`Mark shipment as checked`,
             icon: <IconCircleCheck color='green' />,
             onClick: checkShipment.open
           },
           {
-            hidden: !isPending || !isChecked,
+            hidden: !canEdit || !isPending || !isChecked,
             name: t`Uncheck`,
             tooltip: t`Mark shipment as unchecked`,
             icon: <IconCircleX color='red' />,

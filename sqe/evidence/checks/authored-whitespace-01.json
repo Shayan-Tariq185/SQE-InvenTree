@@ -1,0 +1,58 @@
+{
+  "checked": "2026-11-29T13:00:40.955Z",
+  "scope": "Legacy narrative Markdown and inactive M1 browser scaffold only; TypeScript emitted-code equality checked",
+  "activeAcceptanceSourceModified": false,
+  "rawReportsModified": false,
+  "files": [
+    {
+      "file": "docs/m1/02_sonar_and_complexity.md",
+      "beforeSha256": "a6c204ed5e75acd313aaf08033e5ef60ffa6da16468e2a4bd6ab3c5f468d31a9",
+      "afterSha256": "7190f069f193e876291041e46bbaa85a57ff31389bbc424e8fb2fb3316680337"
+    },
+    {
+      "file": "docs/m1/03_unit_tests_mcc_mcdc.md",
+      "beforeSha256": "502e2483e5f137bd9cfaaac0df1176211f496ec066b8f8d96aab3ccdd4075503",
+      "afterSha256": "b2967e37a4ab089c84b9265ea9eb6b97d18f36e50d4da2658c39bc57c889e0e4"
+    },
+    {
+      "file": "docs/m1/04_mutation.md",
+      "beforeSha256": "af4afd8cc468648a9d4fb675fa6c10e7c4ae04bdc956bf712080032901d8c8a0",
+      "afterSha256": "b7f61d0b0b6999be2d10208b6bfe7e73d5494af0f22a0bb91f10a19bfa763f6e"
+    },
+    {
+      "file": "docs/m1/05_ci_quality_gates.md",
+      "beforeSha256": "bdf97352348e2adbc12e00f02e348ad8e01d02cbb6aab442f4a00aa6abc1ddca",
+      "afterSha256": "7562d8536dfb71089bb7960249d2d3af512b2bae611a4d75a145e532ba4c7b31"
+    },
+    {
+      "file": "docs/m1/06_browser_use_cases.md",
+      "beforeSha256": "6e39b1b3e830eac9ba29413e4aceb1db1ae23d020c6f9720a9a7057d98d086ff",
+      "afterSha256": "62d0e955c6ec62137a197edfc89c353a234d3f84076d2f1e4c354e9636d03dc2"
+    },
+    {
+      "file": "docs/m1/ai_use.md",
+      "beforeSha256": "0bb98f3cc9fae595e9eae3e5080662f83ce83091f64230ce2302935d8cc4f66d",
+      "afterSha256": "d1c958567c3d5124b39e74939a1e51caeafb9f3e267b8ffd475e576899909fbc"
+    },
+    {
+      "file": "docs/test-plan.md",
+      "beforeSha256": "9d9cb1ba2c19d6ebf7d46c0ff6e455d489145aff1eca750ab6dd99b05d8cda18",
+      "afterSha256": "f5ab6eb12e769f8fa967d6eef6ef646fb1fb536c93757276399c2c29ede2ebac"
+    },
+    {
+      "file": "tests/team/m1/browser/fixtures.ts",
+      "beforeSha256": "e0a5f0f236e1ab8c8e88b80e6991982395ac9150b4e02f8bf025576f5cdaeaf0",
+      "afterSha256": "c80c4635395a3f8c340b479927da7b413657599fdd432fbed1b6956a514a2a6e"
+    },
+    {
+      "file": "tests/team/m1/browser/test_uc_m1_1_allocate.spec.ts",
+      "beforeSha256": "d4ee5edd1db576c3d2980fc039657f2ac7a99c7ac66b54aa4670a14a497dfc43",
+      "afterSha256": "0c3af937459702f7077c0d0083e2b793bc723878504a1e753e43653fb68c9522"
+    },
+    {
+      "file": "tests/team/m1/browser/test_uc_m1_2_complete_shipment.spec.ts",
+      "beforeSha256": "527ba7e26682be41400d3e2fd4dbb841e3cb6287d8a4ed5584e12ce33a8d08e2",
+      "afterSha256": "f6c46d30d277e4a6bd453c10a8ce477089a403cd5f101aacdf64fa452ae6e479"
+    }
+  ]
+}

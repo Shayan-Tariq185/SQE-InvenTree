@@ -1,0 +1,25 @@
+{
+  "kind": "Local YAML/configuration audit only",
+  "checks": {
+    "pull_request_main": true,
+    "all_real_jobs_present": true,
+    "no_failure_suppression": true,
+    "unit_execution": true,
+    "scoped_coverage_gate": true,
+    "mutation_execution_and_gate": true,
+    "api_execution": true,
+    "browser_execution": true,
+    "browser_completeness_audit": true,
+    "sonar_waits_for_real_gate": true,
+    "sonar_token_required": true,
+    "aggregate_requires_sonar_and_verification": true,
+    "aggregate_runs_on_failure": true,
+    "aggregate_checks_success": true,
+    "actual_deployment_requires_gate": true,
+    "failure_artifacts_preserved": true
+  },
+  "passed": true,
+  "sourceSha256": "79462c156af88296923f55bd05d72ffadfdaaee108e13a14673ab8922e9d4e37",
+  "githubExecutionVerified": false,
+  "branchProtectionVerified": false
+}

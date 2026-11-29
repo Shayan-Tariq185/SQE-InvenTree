@@ -219,3 +219,51 @@ git push origin member3/browser-accessibility-security
 Review before executing. AGENTS.md requires human review before a PR and forbids AI-generated
 issues. No commit, push, issue or PR is performed by the assistant. Members 1 and 2's missing
 tests, CI/PR evidence and the final combined PDF/ZIP remain team integration work.
+
+## Team integration verification, 29 November
+
+The previous Git example describes the historical Member 3 contribution. Do not
+repeat it blindly: both partner trees and additional integration fixes are now
+materialized locally. Wait until browser execution finishes before switching,
+stashing, pulling or merging this checkout. The user performs all Git actions.
+
+The accepted Member 1 runs use separate container tool directories. To recreate
+them after starting the application, from the repository root:
+
+```powershell
+docker compose -f sqe/compose.yml exec -T server python -m pip install --target /sqe-data/team-test-deps coverage==7.13.4 parameterized==0.9.0
+docker compose -f sqe/compose.yml exec -T server python -m pip install --target /sqe-data/team-standard-tools cosmic-ray==8.9.0 pytest==9.2.0 pytest-django==4.14.0
+node sqe/scripts/run-member1-unit.mjs local-unit-01 --pytest
+node sqe/scripts/export-member1-coverage.mjs local-unit-01
+node sqe/scripts/summarize-member1-coverage.mjs local-unit-01 --allow-documented-defense
+node sqe/scripts/run-member1-mutation.mjs final local-mutation-01 --review
+node sqe/scripts/run-cosmic-member1.mjs prepare local-cosmic-01
+node sqe/scripts/run-cosmic-member1.mjs execute local-cosmic-01
+node sqe/scripts/run-member2-api.mjs local-api-01
+node sqe/scripts/audit-final-api.mjs local-api-01
+```
+
+Always select fresh labels. Mutation execution takes longer than a unit run.
+The named-tool comparison inventory and custom fault models have separate scopes
+and denominators. Raw coverage remains below 100%; the sole unreachable path has
+a narrow source-bound defense, which needs human review.
+
+With Vite running, from `sqe`:
+
+```powershell
+$env:SQE_SCENARIO_TIMEOUT_MS='180000'
+$env:M2_FORM_OPTIONS_TIMEOUT_MS='90000'
+node scripts/run-browser.mjs local-team-01 --require-runtime-source
+node scripts/verify-team-browser.mjs local-team-01
+node node_modules/@playwright/test/cli.js show-report evidence/browser/local-team-01/html
+```
+
+The team audit requires 33 cases, all 30 unique specified flows, verified non-staff
+roles and zero owned records after cleanup. The optional M2 timeout changes the
+real form-metadata request wait only; it does not mock business responses.
+Restart the server/worker after backend edits so the strict runtime-source proof
+matches the source under test. Do not close test processes or end VmmemWSL during
+execution. `team-final-01` was interrupted and is not accepted as a complete run.
+
+See `team-ci-integration.md` for Sonar and required-check owner setup. A local
+passing run or YAML audit does not prove a GitHub merge is blocked.

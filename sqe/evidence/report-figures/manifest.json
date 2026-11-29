@@ -1,0 +1,21 @@
+{
+  "prepared": "2026-11-29T14:36:30.387Z",
+  "figures": [
+    {
+      "file": "sqe\\evidence\\report-figures\\allocation-screen.png",
+      "source": "sqe/evidence/browser/team-final-03/results.json",
+      "case": "UC-M3-01-M main: allocate four units to the pending shipment [AC01]",
+      "attachment": "allocation-screen",
+      "sha256": "eaf8991413726e5ec27c3d6367d5df1ba6880dd853fafde9eb4fa165343ffc1c",
+      "transformation": "Base64 decoding only; original screenshot pixels unchanged"
+    },
+    {
+      "file": "sqe\\evidence\\report-figures\\completion-screen.png",
+      "source": "sqe/evidence/browser/team-final-03/results.json",
+      "case": "UC-M3-02-M main: complete the same browser allocation using the keyboard [AC02]",
+      "attachment": "completion-screen",
+      "sha256": "9f1763016e1d9d9d049530bbdb5b3b2e4d190576fcc7b9013f43c8f0f35c22e4",
+      "transformation": "Base64 decoding only; original screenshot pixels unchanged"
+    }
+  ]
+}

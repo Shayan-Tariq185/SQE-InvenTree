@@ -1,0 +1,21 @@
+{
+  "requestedAt": "2026-11-29T15:10:36.044Z",
+  "url": "https://sonarcloud.io/api/measures/component?component=mahrukh-m_SQE-InvenTree&metricKeys=bugs",
+  "httpStatus": 200,
+  "authentication": "none; public project read",
+  "body": {
+    "component": {
+      "id": "AaIeRosZwnWyEqGvF_uL",
+      "key": "mahrukh-m_SQE-InvenTree",
+      "name": "SQE-InvenTree",
+      "qualifier": "TRK",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "154",
+          "bestValue": false
+        }
+      ]
+    }
+  }
+}

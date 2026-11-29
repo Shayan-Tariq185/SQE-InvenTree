@@ -9,7 +9,7 @@ import {
   IconUser,
   IconUsers
 } from '@tabler/icons-react';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 
 import { ApiEndpoints } from '@lib/enums/ApiEndpoints';
 import { ModelType } from '@lib/enums/ModelType';
@@ -315,6 +315,8 @@ function SalesOrderAllocateLineRow({
   record: any;
   sourceLocation?: number | null;
 }>) {
+  const selectedStockItem = useRef(props.item.stock_item);
+
   // Statically defined field for selecting the stock item
   const stockItemField: ApiFormFieldType = useMemo(() => {
     return {
@@ -333,6 +335,12 @@ function SalesOrderAllocateLineRow({
       value: props.item.stock_item,
       name: 'stock_item',
       onValueChange: (value: any, instance: any) => {
+        // Related-field autofill/fetch can notify more than once for the same item.
+        // Only a new selection should replace a user-entered allocation quantity.
+        if (String(value ?? '') === String(selectedStockItem.current ?? '')) {
+          return;
+        }
+        selectedStockItem.current = value;
         props.changeFn(props.rowId, 'stock_item', value);
 
         // Update the allocated quantity based on the selected stock item

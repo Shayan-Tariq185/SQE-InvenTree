@@ -20,7 +20,7 @@ test.describe('UC-M1-2: Complete a shipment and verify stock deduction', () => {
 
     // 1. Navigate to shipment page
     await page.goto(`/order/sales-order/${order.pk}/shipments/`);
-    
+
     // 2. Click Complete / Ship button
     const shipBtn = page.getByRole('button', { name: /complete|send shipment|ship/i }).first();
     await expect(shipBtn).toBeVisible();
@@ -100,7 +100,7 @@ test.describe('UC-M1-2: Complete a shipment and verify stock deduction', () => {
     const shipRes = await api.get(`/api/order/so/shipment/${shipment.pk}/`);
     const shipJson = await shipRes.json();
     expect(shipJson.shipment_date || shipJson.shipped_date).toBeNull();
-    
+
     // Stock remains untouched at 10
     const stockRes = await api.get(`/api/stock/${stock.pk}/`);
     expect(Number((await stockRes.json()).quantity)).toBe(10);

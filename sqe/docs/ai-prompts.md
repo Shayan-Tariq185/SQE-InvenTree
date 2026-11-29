@@ -4,6 +4,24 @@ These are transcriptions of the substantive user requests with line breaks norma
 readability. The original conversation is the authoritative exact transcript, including
 tool calls, approvals and the supplied environment context.
 
+## Team integration continuation, 29 November 2026
+
+Additional retained user instructions:
+
+> she is outside, so can i do all of her work? Like can you do all of this?
+
+> okay, we'll draw that later, you continue
+
+> okayy, continue
+
+These authorize local completion/verification of missing Member 1 work and final
+team report preparation. The user retained responsibility for the hand-drawn CFG
+and all Git mutations. The assistant did not perform commits, merges, pushes,
+external issue creation or publication. Actual outcomes, interrupted runs, raw
+coverage gaps, residual mutation survivors and owner-dependent CI/Sonar evidence
+must remain explicit. The AI-use record distinguishes original partner work from
+new AI-assisted integration implementation and execution.
+
 ## Initial request
 
 ```text

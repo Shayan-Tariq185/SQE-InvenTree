@@ -14,16 +14,21 @@ repos:
     rev: v6.0.0
     hooks:
     -   id: trailing-whitespace
+        exclude: ^(sqe/evidence/|evidence/)
     -   id: end-of-file-fixer
+        exclude: ^(sqe/evidence/|evidence/)
     -   id: check-yaml
         exclude: mkdocs.yml
     -   id: mixed-line-ending
+        exclude: ^(sqe/evidence/|evidence/)
 -   repo: https://github.com/astral-sh/ruff-pre-commit
     rev: v0.15.12
     hooks:
     - id: ruff-format
+      exclude: ^(sqe/evidence/|evidence/)
       args: [--preview]
     - id: ruff-check
+      exclude: ^(sqe/evidence/|evidence/)
       args: [
         --fix,
         # --unsafe-fixes,
@@ -64,6 +69,7 @@ repos:
     rev: v1.36.4
     hooks:
       - id: djlint-django
+        exclude: ^(sqe/evidence/|evidence/)
 - repo: local
   hooks:
   - id: import-linter
@@ -80,6 +86,8 @@ repos:
       - tomli
     exclude: >
       (?x)^(
+          sqe/evidence/.* |
+          evidence/.* |
           docs/docs/stylesheets/.*|
           docs/docs/javascripts/.*|
           docs/docs/webfonts/.* |

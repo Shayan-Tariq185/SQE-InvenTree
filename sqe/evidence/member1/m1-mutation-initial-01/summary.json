@@ -1,0 +1,22 @@
+{
+  "phase": "initial",
+  "labels": [
+    "tests.team.m1.unit.test_allocation_rules",
+    "tests.team.m1.unit.test_br2_part_validation",
+    "tests.team.m1.unit.test_mcc_mcdc_allocation",
+    "tests.team.m1.unit.test_shipment_complete_rules"
+  ],
+  "counts": {
+    "survived": 25,
+    "killed": 18,
+    "test-error": 19,
+    "invalid": 0
+  },
+  "total": 62,
+  "assertionKillScore": 29.032258064516128,
+  "equivalentExclusions": [],
+  "threshold": 80,
+  "completeInventory": true,
+  "restoredBaselinePassed": true,
+  "passed": false
+}

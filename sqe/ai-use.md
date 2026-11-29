@@ -107,3 +107,59 @@ independent rerun remain open.
 
 The latest targeted setup diagnosis and final browser-run request is preserved
 in the [retained prompt](docs/ai-prompts.md#member-2-targeted-setup-diagnosis-and-final-browser-run).
+
+## Team integration assistance, 29 November 2026
+
+Shayan authorized completion of missing Member 1 verification while Mahrukh was away,
+then instructed the assistant to continue. AI inspected M1's fetched source, preserved
+owner-supplied Sonar screenshots, ran the submitted tests, corrected asynchronous unit
+assumptions and loose assertions, added actual-source Boolean/coverage tests, and fixed
+the confirmed null-part validator crash. Raw failed and passing runs are retained.
+AI also prepared an in-memory AST mutation harness, two distinct supporting browser
+use cases using shared fixtures, source-decision documentation and report integration.
+Execution/CI status must be read from the integration checklist and actual artifacts.
+These new runs and fixes are not attributed to Mahrukh's personal execution. Students
+must review the source, confirm actual effort/authorship, rerun relevant checks and be
+able to explain the source behavior. No Git mutations or external messages were sent.
+
+Further verification ran Cosmic Ray 8.9.0 in an isolated copied source tree, exported
+its real session/results and verified source restoration. Final pytest passed 51
+tests plus 12 subtests; a fresh API run passed 90 with seven disclosed offline skips.
+AI replaced unsupported example defect IDs with explicit unverified-status wording,
+prepared a semantic identifier crosswalk and assembled the full use-case appendix.
+The current-period Pareto view classifies existing local finding themes; it does not
+invent human GitHub triage, weekly history or closed/reopened issue statistics.
+An interrupted combined browser run is preserved as incomplete, and a fresh run is
+recorded separately. A read-only Git-object-based integration overlay preserves
+partner provenance without executing Git mutations. Final acceptance and report
+status must be checked in the actual latest receipts, not inferred from this record.
+
+Later integration found a real partial-allocation quantity overwrite: a full run
+passed 32/33; an atomic-input-only reproduction still saved four after entering two.
+The assistant added a component-local selected-stock ref so repeated same-ID loading
+notifications do not reapply defaults, and the targeted regression saved two. Full
+`team-final-03` remains a separate execution. No failed result was overwritten.
+Further work prepared authenticated Sonar API exports and reviewable baseline/fix
+patches for the user to demonstrate real CI blocking. These preparations are not
+claimed as executed GitHub evidence. A defined eight-function source denominator
+supports a narrowly scoped discovered-defect density; GitHub lifecycle and human
+effort remain unverified. Original raw reports were excluded from automatic formatting;
+only legacy narrative/inactive scaffold whitespace was normalized, with emitted-code
+equality checked for the inactive TypeScript files. Active acceptance source was not
+changed by that formatting step. The user retains all Git and external PR actions.
+# Report integration update, 29 November 2026
+
+Shayan used Codex to help select the smaller shipment-readiness business-rule CFG,
+generate a labelled reference, and review his hand drawing. Shayan supplied the
+original photograph and a revised photograph correcting three labels. Both original
+JPEGs are retained without digital editing. The selected explicit-raise graph has
+15 nodes, 19 edges and complexity 6; no Sonar agreement is invented.
+
+Codex also extracted two original screenshots from accepted Playwright attachment
+data and captured four retained Lighthouse HTML reports for the report appendix.
+These are formatting/presentation derivatives, not new test executions. Original
+JSON/HTML outputs and hashes are retained. Public GitHub API snapshots corroborate
+the published PR and review/run status. Supplied CI screenshots are transcribed
+with provenance while their original local image files remain pending.
+
+Codex corrected a Sonar export context bug: feature-branch push reads omitted the branch parameter after a successful scan. Four explicit simulated-service regression cases checked 60 request contexts, including a NONE-gate rejection. Fake response data stayed in ignored .runtime; the public receipt is labelled a unit test. Duplicate feature-push workflow triggers were removed while retaining every-main-PR and main-push gates. The corrected remote workflow result remains separate from prior passing CI.

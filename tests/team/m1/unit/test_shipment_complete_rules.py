@@ -19,6 +19,7 @@ in your pinned commit.
 from django.test import TestCase
 from django.core.exceptions import ValidationError
 from django.utils import timezone
+from unittest.mock import patch
 
 from tests.team.m1.helpers.factories import SalesOrderFactory
 
@@ -39,6 +40,9 @@ class TestBR3ShipmentComplete(TestCase):
     """
 
     def setUp(self):
+        worker = patch('InvenTree.status.is_worker_running', return_value=False)
+        worker.start()
+        self.addCleanup(worker.stop)
         self.ctx = SalesOrderFactory().build(stock_quantity=10)
         # Pre-create an allocation of 4 units
         self.alloc = _make_allocation(
@@ -68,8 +72,7 @@ class TestBR3ShipmentComplete(TestCase):
         # After completion the customer holds 4; physical balance = 6
         # (or unallocated stays at 6 and 4 are marked shipped – verify exact behaviour)
         remaining = self.ctx.stock_item.quantity
-        self.assertLessEqual(remaining, 10)
-        self.assertGreaterEqual(remaining, 0)
+        self.assertEqual(remaining, 6)
 
     def test_br3_03_happy_path_allocation_consumed(self):
         """
@@ -85,9 +88,13 @@ class TestBR3ShipmentComplete(TestCase):
         # to 6 (meaning 4 were consumed). Accept either: count==0 or stock reflects it.
         self.ctx.stock_item.refresh_from_db()
         # Net check: unallocated or physical quantity decreased
-        self.assertTrue(
-            remaining == 0 or self.ctx.stock_item.quantity < 10
-        )
+        self.assertEqual(remaining, 1)  # allocation is retained and repointed to shipped child
+        self.alloc.refresh_from_db()
+        self.assertEqual(self.alloc.item.quantity, 4)
+        self.assertEqual(self.alloc.item.customer_id, self.ctx.customer.pk)
+        self.assertEqual(self.alloc.item.sales_order_id, self.ctx.order.pk)
+        self.assertIsNone(self.alloc.item.location_id)
+        self.assertEqual(self.ctx.stock_item.quantity, 6)
 
     def test_br3_04_with_tracking_number(self):
         """
@@ -120,7 +127,7 @@ class TestBR3ShipmentComplete(TestCase):
         self.ctx.stock_item.refresh_from_db()
         stock2.refresh_from_db()
         total_remaining = self.ctx.stock_item.quantity + stock2.quantity
-        self.assertLessEqual(total_remaining, 15 - 4 - 2 + 1)  # generous upper bound
+        self.assertEqual(total_remaining, 9)
 
 
 class TestBR4ShipmentGuards(TestCase):
@@ -129,6 +136,9 @@ class TestBR4ShipmentGuards(TestCase):
     """
 
     def setUp(self):
+        worker = patch('InvenTree.status.is_worker_running', return_value=False)
+        worker.start()
+        self.addCleanup(worker.stop)
         self.ctx = SalesOrderFactory().build(stock_quantity=10)
 
     def test_br4_01_cannot_complete_twice(self):
@@ -140,7 +150,8 @@ class TestBR4ShipmentGuards(TestCase):
         self.ctx.shipment.complete_shipment(user=None)
 
         # Second completion must fail
-        with self.assertRaises((ValidationError, Exception)):
+        self.ctx.shipment.refresh_from_db()
+        with self.assertRaises(ValidationError):
             self.ctx.shipment.complete_shipment(user=None)
 
     def test_br4_02_complete_empty_shipment_rejected(self):
@@ -148,7 +159,7 @@ class TestBR4ShipmentGuards(TestCase):
         UT-BR4-02 | BR-4 | Completing a shipment with zero allocations raises error.
         """
         # No allocation was made
-        with self.assertRaises((ValidationError, Exception)):
+        with self.assertRaises(ValidationError):
             self.ctx.shipment.complete_shipment(user=None)
 
     def test_br4_03_no_duplicate_stock_effect_on_double_completion(self):
@@ -161,10 +172,9 @@ class TestBR4ShipmentGuards(TestCase):
         self.ctx.stock_item.refresh_from_db()
         stock_after_first = self.ctx.stock_item.quantity
 
-        try:
+        self.ctx.shipment.refresh_from_db()
+        with self.assertRaises(ValidationError):
             self.ctx.shipment.complete_shipment(user=None)
-        except Exception:
-            pass  # expected; we just want to verify stock is unchanged
 
         self.ctx.stock_item.refresh_from_db()
         self.assertEqual(self.ctx.stock_item.quantity, stock_after_first)
@@ -174,10 +184,8 @@ class TestBR4ShipmentGuards(TestCase):
         UT-BR4-04 | BR-4 | After a rejected completion, shipment status is unchanged.
         """
         # Attempt to complete with no allocations
-        try:
+        with self.assertRaises(ValidationError):
             self.ctx.shipment.complete_shipment(user=None)
-        except Exception:
-            pass
 
         self.ctx.shipment.refresh_from_db()
         # Shipment must NOT be marked complete

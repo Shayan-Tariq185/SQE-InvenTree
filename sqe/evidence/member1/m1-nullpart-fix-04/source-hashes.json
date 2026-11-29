@@ -1,0 +1,16 @@
+{
+  "tests/team/m1/browser/fixtures.ts": "e0a5f0f236e1ab8c8e88b80e6991982395ac9150b4e02f8bf025576f5cdaeaf0",
+  "tests/team/m1/browser/test_uc_m1_1_allocate.spec.ts": "d4ee5edd1db576c3d2980fc039657f2ac7a99c7ac66b54aa4670a14a497dfc43",
+  "tests/team/m1/browser/test_uc_m1_2_complete_shipment.spec.ts": "527ba7e26682be41400d3e2fd4dbb841e3cb6287d8a4ed5584e12ce33a8d08e2",
+  "tests/team/m1/helpers/factories.py": "6d42e208b8a369586c0f096749e40d47c0f3931ed86c3d93f06179713f9462b3",
+  "tests/team/m1/helpers/__init__.py": "982475d8468d5eb580815deda45753a5d15043bca694050c802ede7cef2abb6b",
+  "tests/team/m1/unit/test_allocation_rules.py": "051895e7576312c93d4d2e3ca230d3020e41dd271c3e2068b451f0fc231002d7",
+  "tests/team/m1/unit/test_br2_part_validation.py": "ee5986944f00b096545a8bd0dd3557e94ee41742d730ba84eaa3d7735e6e6cbd",
+  "tests/team/m1/unit/test_mcc_mcdc_allocation.py": "8471f0952c662529adcd6eaced068ca9d079b60a9f8d46513158479cc3db3c33",
+  "tests/team/m1/unit/test_shipment_complete_rules.py": "8e474b3fe9dc3140019327df814f3cd7c2f28da9268463c611b68c1ab2e301aa",
+  "tests/team/m1/unit/test_source_decisions.py": "1316ca9a52b355fd38f84a6b417d362615e3b7ea3e8f019477caeafd34f5760d",
+  "tests/team/m1/unit/__init__.py": "9bd528fa4274083cf65b496d10ce8530ba6cde04a93b5600c612ed31146b36bc",
+  "tests/team/m1/__init__.py": "e1a8c397ae4f92599dc9124693dccf61798c08807a357026714c14d904780f27",
+  "src/backend/InvenTree/order/models.py": "29f27650397a41428a92f7ff0b9e8651600cda3b6a14f57c5a5666fce960455d",
+  "src/backend/InvenTree/stock/models.py": "9e170700c5f5397033a9dc72af43e05ea23ce1a398f0f5edbf505bce0888e869"
+}

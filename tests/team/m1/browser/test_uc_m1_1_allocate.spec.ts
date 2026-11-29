@@ -15,7 +15,7 @@ test.describe('UC-M1-1: Allocate stock to pending shipment', () => {
 
     // 1. Open Sales Order details page
     await page.goto(`/order/sales-order/${order.pk}/`);
-    
+
     // 2. Locate line item and trigger allocate modal
     const allocateBtn = page.getByRole('button', { name: /allocate|assign stock/i }).first();
     await expect(allocateBtn).toBeVisible();

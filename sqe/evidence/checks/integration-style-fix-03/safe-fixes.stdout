@@ -1,0 +1,36 @@
+[
+  {
+    "cell": null,
+    "code": "D415",
+    "end_location": {
+      "column": 4,
+      "row": 23
+    },
+    "filename": "/repo/tools/func_coverage.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": ".",
+          "end_location": {
+            "column": 26,
+            "row": 2
+          },
+          "location": {
+            "column": 26,
+            "row": 2
+          }
+        }
+      ],
+      "message": "Add closing punctuation"
+    },
+    "location": {
+      "column": 1,
+      "row": 2
+    },
+    "message": "First line should end with a period, question mark, or exclamation point",
+    "noqa_row": 23,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/missing-terminal-punctuation"
+  }
+]

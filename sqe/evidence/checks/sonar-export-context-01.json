@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-11-29T15:53:06.254Z",
+  "method": "Unit regression using an explicit simulated HTTP service; not real Sonar execution evidence. All fake responses remain in ignored .runtime.",
+  "cases": [
+    {
+      "name": "feature-push",
+      "requestsChecked": 15,
+      "expectedExit": 0,
+      "observedExit": 0,
+      "passed": true
+    },
+    {
+      "name": "main-push",
+      "requestsChecked": 15,
+      "expectedExit": 0,
+      "observedExit": 0,
+      "passed": true
+    },
+    {
+      "name": "pull-request",
+      "requestsChecked": 15,
+      "expectedExit": 0,
+      "observedExit": 0,
+      "passed": true
+    },
+    {
+      "name": "missing-gate-fails-closed",
+      "requestsChecked": 15,
+      "expectedExit": 1,
+      "observedExit": 1,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

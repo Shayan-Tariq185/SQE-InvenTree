@@ -12,13 +12,18 @@ import django
 
 django.setup()
 
+from django.conf import settings
 from django.contrib.auth.models import Group, User
+
 from allauth.account.models import EmailAddress
+
 from common.models import InvenTreeSetting
 from users.models import RuleSet, TipResult
-from django.conf import settings
 
-if settings.DATABASES['default']['NAME'] != 'sqe' or settings.DATABASES['default']['HOST'] != 'db':
+if (
+    settings.DATABASES['default']['NAME'] != 'sqe'
+    or settings.DATABASES['default']['HOST'] != 'db'
+):
     raise SystemExit('Bootstrap is restricted to the isolated SQE database')
 
 accounts = json.loads((root / 'sqe/.runtime/accounts.json').read_text())
@@ -31,20 +36,30 @@ for role, account in accounts.items():
     if not user.check_password(account['password']):
         user.set_password(account['password'])
     user.save()
-    EmailAddress.objects.update_or_create(user=user, email=user.email,
-                                         defaults={'verified': True, 'primary': True})
+    EmailAddress.objects.update_or_create(
+        user=user, email=user.email, defaults={'verified': True, 'primary': True}
+    )
     if role != 'seed':
         group, _ = Group.objects.get_or_create(name=f'SQE {role}')
         for name in ('sales_order', 'part', 'part_category', 'stock', 'stock_location'):
             editable = role == 'operator' and name == 'sales_order'
-            RuleSet.objects.update_or_create(group=group, name=name, defaults={
-                'can_view': True, 'can_add': editable,
-                'can_change': editable, 'can_delete': False,
-            })
+            RuleSet.objects.update_or_create(
+                group=group,
+                name=name,
+                defaults={
+                    'can_view': True,
+                    'can_add': editable,
+                    'can_change': editable,
+                    'can_delete': False,
+                },
+            )
         user.groups.set([group])
-    TipResult.objects.update_or_create(user=user, tip_id='org.inventree.i.tip.ftug',
-                                       defaults={'finished': True})
+    TipResult.objects.update_or_create(
+        user=user, tip_id='org.inventree.i.tip.ftug', defaults={'finished': True}
+    )
 
 InvenTreeSetting.set_setting('SALESORDER_SHIPMENT_REQUIRES_CHECK', True)
 InvenTreeSetting.set_setting('SALESORDER_DEFAULT_SHIPMENT', False)
-print('SQE accounts ready: two non-staff roles and a separate seed account; check-before-send enabled.')
+print(
+    'SQE accounts ready: two non-staff roles and a separate seed account; check-before-send enabled.'
+)

@@ -1,7 +1,10 @@
+> INTEGRATION REVIEW: historical submitted narrative; numerical results and example IDs below are not accepted execution evidence.
+> The original 84-mutant/92.3% narrative is unsupported. Use ../../sqe/docs/member1-mutation-review.md: complete custom inventory 55/62 detected, separate targeted retest, and scoped Cosmic Ray 13/13.
+
 # Mutation Testing Report & Survivor Analysis
 
-**Role:** Member 1 (M1)  
-**Tools Used:** Cosmic Ray + Custom AST Transformation Harness (`tools/mutation/custom_ops.py`)  
+**Role:** Member 1 (M1)
+**Tools Used:** Cosmic Ray + Custom AST Transformation Harness (`tools/mutation/custom_ops.py`)
 **Target File:** `src/backend/InvenTree/order/models.py` (Scoped Functions)
 
 ---

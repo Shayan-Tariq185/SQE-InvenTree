@@ -1,0 +1,22 @@
+{
+  "command": "docker",
+  "args": [
+    "compose",
+    "-f",
+    "compose.yml",
+    "exec",
+    "-T",
+    "server",
+    "/sqe-data/team-lint-deps/bin/ruff",
+    "format",
+    "--no-cache",
+    "--check",
+    "--preview",
+    "sqe/scripts/measure-scoped-density.py"
+  ],
+  "cwd": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\",
+  "started": "2026-11-29T12:58:45.063Z",
+  "finished": "2026-11-29T12:58:45.359Z",
+  "exitCode": 0,
+  "signal": null
+}

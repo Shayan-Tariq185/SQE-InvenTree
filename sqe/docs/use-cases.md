@@ -90,6 +90,7 @@ screenshots, HTTP response bodies, focus observations and database snapshots. Th
 response initially said `pending: true`; the final snapshot and UI established actual completion.
 The formal test runs and access checks are separate from this exploratory evidence.
 
-Members 1 and 2 must supply their own two distinct user goals and complete flow automation.
-The shared runner automatically includes their files under `sqe/tests/`; this contribution
-does not claim six integrated use cases before those files and results exist.
+During team integration, Member 1 shipment creation/readiness checking and Member 2
+reservation/shipment-details editing provide the other four supporting goals.
+The shared runner includes all six under `sqe/tests/`. Historical Member 3 evidence
+remains separate from the final combined acceptance run and does not prove it passed.

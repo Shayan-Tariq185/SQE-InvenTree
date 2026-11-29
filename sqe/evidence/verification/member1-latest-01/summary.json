@@ -1,0 +1,1008 @@
+{
+  "method": "Latest explicit execution per Member 1 flow ID across the supplied runs. Retains failed history; not a single clean full run. The reviewer exception was corrected after a real UI permission fix.",
+  "runs": [
+    {
+      "run": "m1-preparation-01",
+      "execution": {
+        "finished": "2026-11-29T07:36:09.193Z",
+        "exitCode": 1,
+        "signal": null
+      },
+      "stats": {
+        "startTime": "2026-11-29T07:10:24.439Z",
+        "duration": 1544623.5180000002,
+        "expected": 9,
+        "skipped": 0,
+        "unexpected": 1,
+        "flaky": 0
+      },
+      "records": [
+        {
+          "id": "UC-M1-02-M",
+          "title": "UC-M1-02-M: mark an unchecked pending shipment as checked",
+          "run": "m1-preparation-01",
+          "status": "passed",
+          "attempts": 1,
+          "role": {
+            "role": "operator",
+            "username": "sqe_operator",
+            "is_staff": false,
+            "is_superuser": false,
+            "roles": {
+              "admin": null,
+              "part_category": [
+                "view"
+              ],
+              "part": [
+                "view"
+              ],
+              "pricing": null,
+              "bom": null,
+              "stock_location": [
+                "view"
+              ],
+              "stock": [
+                "view"
+              ],
+              "build": null,
+              "purchase_order": null,
+              "sales_order": [
+                "view",
+                "add",
+                "change"
+              ],
+              "return_order": null,
+              "transfer_order": null
+            }
+          },
+          "cleanup": {
+            "name": "SQE-a972e49d60d163424dd68bbd",
+            "remaining": 0
+          },
+          "errors": [],
+          "sourceTest": "member1/check-shipment.spec.ts"
+        },
+        {
+          "id": "UC-M1-02-A1",
+          "title": "UC-M1-02-A1: check after stock has been allocated",
+          "run": "m1-preparation-01",
+          "status": "passed",
+          "attempts": 1,
+          "role": {
+            "role": "operator",
+            "username": "sqe_operator",
+            "is_staff": false,
+            "is_superuser": false,
+            "roles": {
+              "admin": null,
+              "part_category": [
+                "view"
+              ],
+              "part": [
+                "view"
+              ],
+              "pricing": null,
+              "bom": null,
+              "stock_location": [
+                "view"
+              ],
+              "stock": [
+                "view"
+              ],
+              "build": null,
+              "purchase_order": null,
+              "sales_order": [
+                "view",
+                "add",
+                "change"
+              ],
+              "return_order": null,
+              "transfer_order": null
+            }
+          },
+          "cleanup": {
+            "name": "SQE-e1f0790a7248e4424cbe7e43",
+            "remaining": 0
+          },
+          "errors": [],
+          "sourceTest": "member1/check-shipment.spec.ts"
+        },
+        {
+          "id": "UC-M1-02-A2",
+          "title": "UC-M1-02-A2: uncheck and verify again before dispatch",
+          "run": "m1-preparation-01",
+          "status": "passed",
+          "attempts": 1,
+          "role": {
+            "role": "operator",
+            "username": "sqe_operator",
+            "is_staff": false,
+            "is_superuser": false,
+            "roles": {
+              "admin": null,
+              "part_category": [
+                "view"
+              ],
+              "part": [
+                "view"
+              ],
+              "pricing": null,
+              "bom": null,
+              "stock_location": [
+                "view"
+              ],
+              "stock": [
+                "view"
+              ],
+              "build": null,
+              "purchase_order": null,
+              "sales_order": [
+                "view",
+                "add",
+                "change"
+              ],
+              "return_order": null,
+              "transfer_order": null
+            }
+          },
+          "cleanup": {
+            "name": "SQE-3824ab1ee904b7c08d560242",
+            "remaining": 0
+          },
+          "errors": [],
+          "sourceTest": "member1/check-shipment.spec.ts"
+        },
+        {
+          "id": "UC-M1-02-E2",
+          "title": "UC-M1-02-E2: a shipped shipment cannot enter the checking flow",
+          "run": "m1-preparation-01",
+          "status": "passed",
+          "attempts": 1,
+          "role": {
+            "role": "operator",
+            "username": "sqe_operator",
+            "is_staff": false,
+            "is_superuser": false,
+            "roles": {
+              "admin": null,
+              "part_category": [
+                "view"
+              ],
+              "part": [
+                "view"
+              ],
+              "pricing": null,
+              "bom": null,
+              "stock_location": [
+                "view"
+              ],
+              "stock": [
+                "view"
+              ],
+              "build": null,
+              "purchase_order": null,
+              "sales_order": [
+                "view",
+                "add",
+                "change"
+              ],
+              "return_order": null,
+              "transfer_order": null
+            }
+          },
+          "cleanup": {
+            "name": "SQE-f12a9c402733e44d12c956f8",
+            "remaining": 0
+          },
+          "errors": [],
+          "sourceTest": "member1/check-shipment.spec.ts"
+        },
+        {
+          "id": "UC-M1-02-E1",
+          "title": "UC-M1-02-E1: deny a reviewer attempting to mark a shipment checked",
+          "run": "m1-preparation-01",
+          "status": "timedOut",
+          "attempts": 1,
+          "role": {
+            "role": "reviewer",
+            "username": "sqe_reviewer",
+            "is_staff": false,
+            "is_superuser": false,
+            "roles": {
+              "admin": null,
+              "part_category": [
+                "view"
+              ],
+              "part": [
+                "view"
+              ],
+              "pricing": null,
+              "bom": null,
+              "stock_location": [
+                "view"
+              ],
+              "stock": [
+                "view"
+              ],
+              "build": null,
+              "purchase_order": null,
+              "sales_order": [
+                "view"
+              ],
+              "return_order": null,
+              "transfer_order": null
+            }
+          },
+          "cleanup": {
+            "name": "SQE-0b2460ed6726542b9e2e8bea",
+            "remaining": 0
+          },
+          "errors": [
+            {
+              "message": "\u001b[31mTest timeout of 360000ms exceeded.\u001b[39m"
+            },
+            {
+              "location": {
+                "file": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\tests\\member1\\check-shipment.spec.ts",
+                "column": 36,
+                "line": 43
+              },
+              "message": "Error: page.waitForResponse: Test timeout of 360000ms exceeded.\n\n  41 |       const before = snapshot(caseData);\n  42 |       const dialog = await openShipmentCheck(page, caseData);\n> 43 |       const responsePromise = page.waitForResponse(response => response.url().endsWith(`/api/order/so/shipment/${caseData.shipment}/`)\n     |                                    ^\n  44 |         && ['PATCH', 'PUT'].includes(response.request().method()));\n  45 |       await dialog.getByRole('button', { name: 'Submit', exact: true }).click();\n  46 |       const response = await responsePromise;\n    at C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\tests\\member1\\check-shipment.spec.ts:43:36"
+            },
+            {
+              "location": {
+                "file": "C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\tests\\member1\\check-shipment.spec.ts",
+                "column": 73,
+                "line": 45
+              },
+              "message": "Error: locator.click: Test timeout of 360000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('dialog').getByRole('button', { name: 'Submit', exact: true })\u001b[22m\n\n\n  43 |       const responsePromise = page.waitForResponse(response => response.url().endsWith(`/api/order/so/shipment/${caseData.shipment}/`)\n  44 |         && ['PATCH', 'PUT'].includes(response.request().method()));\n> 45 |       await dialog.getByRole('button', { name: 'Submit', exact: true }).click();\n     |                                                                         ^\n  46 |       const response = await responsePromise;\n  47 |       expect(response.status()).toBe(403);\n  48 |       await expect(dialog.getByText(/permission/i).first()).toBeVisible();\n    at C:\\Users\\PC\\Desktop\\5th Semester\\Software Quality Engineering\\Project\\SQE-InvenTree\\sqe\\tests\\member1\\check-shipment.spec.ts:45:73"
+            }
+          ],
+          "sourceTest": "member1/check-shipment.spec.ts"
+        },
+        {
+          "id": "UC-M1-01-M",
+          "title": "UC-M1-01-M: create a second pending shipment for the order",
+          "run": "m1-preparation-01",
+          "status": "passed",
+          "attempts": 1,
+          "role": {
+            "role": "operator",
+            "username": "sqe_operator",
+            "is_staff": false,
+            "is_superuser": false,
+            "roles": {
+              "admin": null,
+              "part_category": [
+                "view"
+              ],
+              "part": [
+                "view"
+              ],
+              "pricing": null,
+              "bom": null,
+              "stock_location": [
+                "view"
+              ],
+              "stock": [
+                "view"
+              ],
+              "build": null,
+              "purchase_order": null,
+              "sales_order": [
+                "view",
+                "add",
+                "change"
+              ],
+              "return_order": null,
+              "transfer_order": null
+            }
+          },
+          "cleanup": {
+            "name": "SQE-8d8fd577bd7e9d7c9398621c",
+            "remaining": 0
+          },
+          "errors": [],
+          "sourceTest": "member1/create-shipment.spec.ts"
+        },
+        {
+          "id": "UC-M1-01-A1",
+          "title": "UC-M1-01-A1: create with tracking and invoice details",
+          "run": "m1-preparation-01",
+          "status": "passed",
+          "attempts": 1,
+          "role": {
+            "role": "operator",
+            "username": "sqe_operator",
+            "is_staff": false,
+            "is_superuser": false,
+            "roles": {
+              "admin": null,
+              "part_category": [
+                "view"
+              ],
+              "part": [
+                "view"
+              ],
+              "pricing": null,
+              "bom": null,
+              "stock_location": [
+                "view"
+              ],
+              "stock": [
+                "view"
+              ],
+              "build": null,
+              "purchase_order": null,
+              "sales_order": [
+                "view",
+                "add",
+                "change"
+              ],
+              "return_order": null,
+              "transfer_order": null
+            }
+          },
+          "cleanup": {
+            "name": "SQE-0da1d258815df1258a2e8c55",
+            "remaining": 0
+          },
+          "errors": [],
+          "sourceTest": "member1/create-shipment.spec.ts"
+        },
+        {
+          "id": "UC-M1-01-A2",
+          "title": "UC-M1-01-A2: create with an HTTPS logistics link using keyboard submission",
+          "run": "m1-preparation-01",
+          "status": "passed",
+          "attempts": 1,
+          "role": {
+            "role": "operator",
+            "username": "sqe_operator",
+            "is_staff": false,
+            "is_superuser": false,
+            "roles": {
+              "admin": null,
+              "part_category": [
+                "view"
+              ],
+              "part": [
+                "view"
+              ],
+              "pricing": null,
+              "bom": null,
+              "stock_location": [
+                "view"
+              ],
+              "stock": [
+                "view"
+              ],
+              "build": null,
+              "purchase_order": null,
+              "sales_order": [
+                "view",
+                "add",
+                "change"
+              ],
+              "return_order": null,
+              "transfer_order": null
+            }
+          },
+          "cleanup": {
+            "name": "SQE-04652966b8531b2fe551051b",
+            "remaining": 0
+          },
+          "errors": [],
+          "sourceTest": "member1/create-shipment.spec.ts"
+        },
+        {
+          "id": "UC-M1-01-E1",
+          "title": "UC-M1-01-E1: reject a reference already used within the order",
+          "run": "m1-preparation-01",
+          "status": "passed",
+          "attempts": 1,
+          "role": {
+            "role": "operator",
+            "username": "sqe_operator",
+            "is_staff": false,
+            "is_superuser": false,
+            "roles": {
+              "admin": null,
+              "part_category": [
+                "view"
+              ],
+              "part": [
+                "view"
+              ],
+              "pricing": null,
+              "bom": null,
+              "stock_location": [
+                "view"
+              ],
+              "stock": [
+                "view"
+              ],
+              "build": null,
+              "purchase_order": null,
+              "sales_order": [
+                "view",
+                "add",
+                "change"
+              ],
+              "return_order": null,
+              "transfer_order": null
+            }
+          },
+          "cleanup": {
+            "name": "SQE-1f53b145a35407d6e4898c00",
+            "remaining": 0
+          },
+          "errors": [],
+          "sourceTest": "member1/create-shipment.spec.ts"
+        },
+        {
+          "id": "UC-M1-01-E2",
+          "title": "UC-M1-01-E2: reject an empty required reference",
+          "run": "m1-preparation-01",
+          "status": "passed",
+          "attempts": 1,
+          "role": {
+            "role": "operator",
+            "username": "sqe_operator",
+            "is_staff": false,
+            "is_superuser": false,
+            "roles": {
+              "admin": null,
+              "part_category": [
+                "view"
+              ],
+              "part": [
+                "view"
+              ],
+              "pricing": null,
+              "bom": null,
+              "stock_location": [
+                "view"
+              ],
+              "stock": [
+                "view"
+              ],
+              "build": null,
+              "purchase_order": null,
+              "sales_order": [
+                "view",
+                "add",
+                "change"
+              ],
+              "return_order": null,
+              "transfer_order": null
+            }
+          },
+          "cleanup": {
+            "name": "SQE-32e292a708738343bc1ca5e6",
+            "remaining": 0
+          },
+          "errors": [],
+          "sourceTest": "member1/create-shipment.spec.ts"
+        }
+      ]
+    },
+    {
+      "run": "m1-check-permission-02",
+      "execution": {
+        "finished": "2026-11-29T07:41:18.009Z",
+        "exitCode": 0,
+        "signal": null
+      },
+      "stats": {
+        "startTime": "2026-11-29T07:39:23.393Z",
+        "duration": 114561.091,
+        "expected": 1,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "records": [
+        {
+          "id": "UC-M1-02-E1",
+          "title": "UC-M1-02-E1: prevent reviewer checking and deny a forged write",
+          "run": "m1-check-permission-02",
+          "status": "passed",
+          "attempts": 1,
+          "role": {
+            "role": "reviewer",
+            "username": "sqe_reviewer",
+            "is_staff": false,
+            "is_superuser": false,
+            "roles": {
+              "admin": null,
+              "part_category": [
+                "view"
+              ],
+              "part": [
+                "view"
+              ],
+              "pricing": null,
+              "bom": null,
+              "stock_location": [
+                "view"
+              ],
+              "stock": [
+                "view"
+              ],
+              "build": null,
+              "purchase_order": null,
+              "sales_order": [
+                "view"
+              ],
+              "return_order": null,
+              "transfer_order": null
+            }
+          },
+          "cleanup": {
+            "name": "SQE-d37f10c11faac6e1e7d523fd",
+            "remaining": 0
+          },
+          "errors": [],
+          "sourceTest": "member1/check-shipment.spec.ts"
+        }
+      ]
+    }
+  ],
+  "total": 10,
+  "passed": 10,
+  "allActorsNonStaff": true,
+  "allCleanupVerified": true,
+  "missing": [],
+  "cases": [
+    {
+      "id": "UC-M1-02-M",
+      "title": "UC-M1-02-M: mark an unchecked pending shipment as checked",
+      "run": "m1-preparation-01",
+      "status": "passed",
+      "attempts": 1,
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-a972e49d60d163424dd68bbd",
+        "remaining": 0
+      },
+      "errors": [],
+      "sourceTest": "member1/check-shipment.spec.ts"
+    },
+    {
+      "id": "UC-M1-02-A1",
+      "title": "UC-M1-02-A1: check after stock has been allocated",
+      "run": "m1-preparation-01",
+      "status": "passed",
+      "attempts": 1,
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-e1f0790a7248e4424cbe7e43",
+        "remaining": 0
+      },
+      "errors": [],
+      "sourceTest": "member1/check-shipment.spec.ts"
+    },
+    {
+      "id": "UC-M1-02-A2",
+      "title": "UC-M1-02-A2: uncheck and verify again before dispatch",
+      "run": "m1-preparation-01",
+      "status": "passed",
+      "attempts": 1,
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-3824ab1ee904b7c08d560242",
+        "remaining": 0
+      },
+      "errors": [],
+      "sourceTest": "member1/check-shipment.spec.ts"
+    },
+    {
+      "id": "UC-M1-02-E2",
+      "title": "UC-M1-02-E2: a shipped shipment cannot enter the checking flow",
+      "run": "m1-preparation-01",
+      "status": "passed",
+      "attempts": 1,
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-f12a9c402733e44d12c956f8",
+        "remaining": 0
+      },
+      "errors": [],
+      "sourceTest": "member1/check-shipment.spec.ts"
+    },
+    {
+      "id": "UC-M1-02-E1",
+      "title": "UC-M1-02-E1: prevent reviewer checking and deny a forged write",
+      "run": "m1-check-permission-02",
+      "status": "passed",
+      "attempts": 1,
+      "role": {
+        "role": "reviewer",
+        "username": "sqe_reviewer",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-d37f10c11faac6e1e7d523fd",
+        "remaining": 0
+      },
+      "errors": [],
+      "sourceTest": "member1/check-shipment.spec.ts"
+    },
+    {
+      "id": "UC-M1-01-M",
+      "title": "UC-M1-01-M: create a second pending shipment for the order",
+      "run": "m1-preparation-01",
+      "status": "passed",
+      "attempts": 1,
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-8d8fd577bd7e9d7c9398621c",
+        "remaining": 0
+      },
+      "errors": [],
+      "sourceTest": "member1/create-shipment.spec.ts"
+    },
+    {
+      "id": "UC-M1-01-A1",
+      "title": "UC-M1-01-A1: create with tracking and invoice details",
+      "run": "m1-preparation-01",
+      "status": "passed",
+      "attempts": 1,
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-0da1d258815df1258a2e8c55",
+        "remaining": 0
+      },
+      "errors": [],
+      "sourceTest": "member1/create-shipment.spec.ts"
+    },
+    {
+      "id": "UC-M1-01-A2",
+      "title": "UC-M1-01-A2: create with an HTTPS logistics link using keyboard submission",
+      "run": "m1-preparation-01",
+      "status": "passed",
+      "attempts": 1,
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-04652966b8531b2fe551051b",
+        "remaining": 0
+      },
+      "errors": [],
+      "sourceTest": "member1/create-shipment.spec.ts"
+    },
+    {
+      "id": "UC-M1-01-E1",
+      "title": "UC-M1-01-E1: reject a reference already used within the order",
+      "run": "m1-preparation-01",
+      "status": "passed",
+      "attempts": 1,
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-1f53b145a35407d6e4898c00",
+        "remaining": 0
+      },
+      "errors": [],
+      "sourceTest": "member1/create-shipment.spec.ts"
+    },
+    {
+      "id": "UC-M1-01-E2",
+      "title": "UC-M1-01-E2: reject an empty required reference",
+      "run": "m1-preparation-01",
+      "status": "passed",
+      "attempts": 1,
+      "role": {
+        "role": "operator",
+        "username": "sqe_operator",
+        "is_staff": false,
+        "is_superuser": false,
+        "roles": {
+          "admin": null,
+          "part_category": [
+            "view"
+          ],
+          "part": [
+            "view"
+          ],
+          "pricing": null,
+          "bom": null,
+          "stock_location": [
+            "view"
+          ],
+          "stock": [
+            "view"
+          ],
+          "build": null,
+          "purchase_order": null,
+          "sales_order": [
+            "view",
+            "add",
+            "change"
+          ],
+          "return_order": null,
+          "transfer_order": null
+        }
+      },
+      "cleanup": {
+        "name": "SQE-32e292a708738343bc1ca5e6",
+        "remaining": 0
+      },
+      "errors": [],
+      "sourceTest": "member1/create-shipment.spec.ts"
+    }
+  ],
+  "accepted": true
+}
