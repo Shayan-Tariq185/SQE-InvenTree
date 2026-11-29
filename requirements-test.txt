@@ -1,0 +1,10 @@
+# Test dependencies for SQE project M1
+coverage>=7.3
+pytest>=7.4
+pytest-django>=4.7
+parameterized>=0.9
+cosmic-ray>=8.3
+mutmut>=2.4
+pyyaml>=6.0
+playwright>=1.40
+pytest-playwright>=0.4
